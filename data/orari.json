@@ -1,0 +1,436 @@
+{
+ "aggiornato": "2026-12-02",
+ "fonte": "copiati dall'app Emergent",
+ "lezioni": [
+  {
+   "anno": 1,
+   "semestre": 1,
+   "giorno": "Lunedì",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Matematica",
+   "docente": "Prof. M. Tumminello",
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 1,
+   "semestre": 1,
+   "giorno": "Martedì",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "R per Data Science",
+   "docente": "Prof.ssa M. Sciandra",
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "semestre": 1,
+   "giorno": "Mercoledì",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Matematica",
+   "docente": "Prof. M. Tumminello",
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 1,
+   "semestre": 1,
+   "giorno": "Giovedì",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Programmazione e Basi di Dati",
+   "docente": "Prof. G. Cervone",
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "semestre": 1,
+   "giorno": "Lunedì",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Esplorativa",
+   "docente": "Prof.ssa A. Plaia",
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 1,
+   "semestre": 1,
+   "giorno": "Martedì",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Esplorativa",
+   "docente": "Prof.ssa A. Plaia",
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 1,
+   "semestre": 1,
+   "giorno": "Mercoledì",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "R per Data Science",
+   "docente": "Prof.ssa M. Sciandra",
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "semestre": 1,
+   "giorno": "Giovedì",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "R per Data Science",
+   "docente": "Prof.ssa M. Sciandra",
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "semestre": 1,
+   "giorno": "Martedì",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Matematica",
+   "docente": "Prof. M. Tumminello",
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 1,
+   "semestre": 1,
+   "giorno": "Mercoledì",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Esplorativa",
+   "docente": "Prof.ssa A. Plaia",
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 1,
+   "semestre": 1,
+   "giorno": "Giovedì",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Matematica",
+   "docente": "Prof. M. Tumminello",
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 1,
+   "semestre": 1,
+   "giorno": "Mercoledì",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Programmazione e Basi di Dati",
+   "docente": "Prof. G. Cervone",
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "semestre": 1,
+   "giorno": "Martedì",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Algebra Lineare",
+   "docente": "Prof. M. Tumminello",
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "semestre": 1,
+   "giorno": "Mercoledì",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "docente": "Prof. V. Muggeo",
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "semestre": 1,
+   "giorno": "Giovedì",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Python per Data Science",
+   "docente": "Prof. C. Di Maria",
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "semestre": 1,
+   "giorno": "Venerdì",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "docente": "Prof. V. Muggeo",
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "semestre": 1,
+   "giorno": "Lunedì",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "docente": "Prof. V. Muggeo",
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "semestre": 1,
+   "giorno": "Martedì",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "docente": "Prof. V. Muggeo",
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 2,
+   "semestre": 1,
+   "giorno": "Mercoledì",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Algebra Lineare",
+   "docente": "Prof. M. Tumminello",
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "semestre": 1,
+   "giorno": "Giovedì",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Algebra Lineare",
+   "docente": "Prof. M. Tumminello",
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "semestre": 1,
+   "giorno": "Giovedì",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "docente": "Prof. V. Genova",
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "semestre": 1,
+   "giorno": "Venerdì",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Economica 1",
+   "docente": "Prof.ssa M. Cracolici",
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "semestre": 1,
+   "giorno": "Lunedì",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "docente": "Prof.ssa M. Cracolici",
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "semestre": 1,
+   "giorno": "Martedì",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "docente": "Prof.ssa M. Cracolici",
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 2,
+   "semestre": 1,
+   "giorno": "Giovedì",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "docente": "Prof.ssa M. Cracolici",
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "semestre": 1,
+   "giorno": "Giovedì",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "docente": "Prof. O. Giambalvo",
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "semestre": 1,
+   "giorno": "Venerdì",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Python per Data Science",
+   "docente": "Prof. C. Di Maria",
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "semestre": 1,
+   "giorno": "Mercoledì",
+   "inizio": "14:00",
+   "fine": "17:00",
+   "insegnamento": "Python per Data Science",
+   "docente": "Prof. C. Di Maria",
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "semestre": 1,
+   "giorno": "Martedì",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "docente": "Prof. O. Giambalvo",
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "semestre": 1,
+   "giorno": "Mercoledì",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "docente": "Prof. E. Vassallo",
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "semestre": 1,
+   "giorno": "Giovedì",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "docente": "Prof. O. Giambalvo",
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 3,
+   "semestre": 1,
+   "giorno": "Venerdì",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "docente": "Prof. E. Vassallo",
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "semestre": 1,
+   "giorno": "Lunedì",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "docente": "Prof. F. Di Salvo",
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "semestre": 1,
+   "giorno": "Martedì",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale 2",
+   "docente": "Prof. M. Attanasio",
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "semestre": 1,
+   "giorno": "Mercoledì",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "docente": "Prof. O. Giambalvo",
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "semestre": 1,
+   "giorno": "Giovedì",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "docente": "Prof. F. Di Salvo",
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "semestre": 1,
+   "giorno": "Venerdì",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "docente": "Prof. F. Di Salvo",
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "semestre": 1,
+   "giorno": "Lunedì",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "docente": "Prof. M. Attanasio",
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "semestre": 1,
+   "giorno": "Martedì",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "docente": "Prof. E. Vassallo",
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "semestre": 1,
+   "giorno": "Mercoledì",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "docente": "Prof. M. Attanasio",
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "semestre": 1,
+   "giorno": "Giovedì",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "docente": "Prof. D. Piacentino",
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "semestre": 1,
+   "giorno": "Venerdì",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "docente": "Prof. M. Attanasio",
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "semestre": 1,
+   "giorno": "Lunedì",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "docente": "Prof. D. Piacentino",
+   "aula": "Aula Informatica - E.13"
+  }
+ ]
+}

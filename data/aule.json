@@ -1,0 +1,46 @@
+{
+ "aule": [
+  {
+   "nome": "Aula 2 - E.13",
+   "edificio": "Edificio 13",
+   "indirizzo": "Viale delle Scienze, Edificio 13, 90128 Palermo",
+   "note": ""
+  },
+  {
+   "nome": "Aula 5 \"Miranda Cuffaro\" - E.13",
+   "edificio": "Edificio 13",
+   "indirizzo": "Viale delle Scienze, Edificio 13, 90128 Palermo",
+   "note": ""
+  },
+  {
+   "nome": "Aula 6 - Informatica - E.13",
+   "edificio": "Edificio 13",
+   "indirizzo": "Viale delle Scienze, Edificio 13, 90128 Palermo",
+   "note": "Aula informatica"
+  },
+  {
+   "nome": "Aula B -1 - E.13",
+   "edificio": "Edificio 13",
+   "indirizzo": "Viale delle Scienze, Edificio 13, 90128 Palermo",
+   "note": "Piano -1"
+  },
+  {
+   "nome": "Aula Informatica - E.13",
+   "edificio": "Edificio 13",
+   "indirizzo": "Viale delle Scienze, Edificio 13, 90128 Palermo",
+   "note": "Aula informatica"
+  },
+  {
+   "nome": "Aula Informatica ex DSSM - E.13",
+   "edificio": "Edificio 13",
+   "indirizzo": "Viale delle Scienze, Edificio 13, 90128 Palermo",
+   "note": "Aula informatica (ex DSSM)"
+  },
+  {
+   "nome": "Nuova Aula Informatica - E.13",
+   "edificio": "Edificio 13",
+   "indirizzo": "Viale delle Scienze, Edificio 13, 90128 Palermo",
+   "note": "Aula informatica"
+  }
+ ]
+}
