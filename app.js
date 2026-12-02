@@ -414,13 +414,13 @@
     const persona = (p) => {
       const nome = p.replace(/\s*\(.*\)\s*$/, "");
       const extra = p.slice(nome.length).trim();
-      return docenti.has(nome) ? '<a href="#/docente/' + slug(nome) + '" style="color:var(--brand);font-weight:600">' + esc(nome) + "</a>" + (extra ? " " + esc(extra) : "") : esc(p);
+      return docenti.has(nome) ? '<a href="#/docente/' + slug(nome) + '" style="color:var(--brand);font-weight:500;text-decoration:underline;text-underline-offset:2px">' + esc(nome) + "</a>" + (extra ? " " + esc(extra) : "") : esc(p);
     };
     return testata("Consiglio di Corso di Studi", "Organigramma", "#/esplora") +
       '<section class="section"><div class="list">' +
-      (O.voci || []).map((v) => '<div class="card"><div class="ci" style="font-size:12.5px;font-weight:700;color:var(--brand);text-transform:uppercase;letter-spacing:.03em">' + esc(v.funzione) + "</div>" +
-        (v.persone || []).map((p) => '<p style="margin:4px 0;color:var(--ink)">' + persona(p) + "</p>").join("") +
-        (v.email ? '<p style="margin:4px 0"><a href="mailto:' + esc(v.email) + '" style="color:var(--brand);font-weight:600">' + esc(v.email) + "</a></p>" : "") +
+      (O.voci || []).map((v) => '<div class="card"><div style="font-size:15px;font-weight:800;color:var(--ink);margin-bottom:4px">' + esc(v.funzione) + "</div>" +
+        (v.persone || []).map((p) => '<p style="margin:4px 0;color:var(--ink-2)">' + persona(p) + "</p>").join("") +
+        (v.email ? '<p style="margin:4px 0"><a href="mailto:' + esc(v.email) + '" style="color:var(--brand);font-weight:500">' + esc(v.email) + "</a></p>" : "") +
         (v.nota ? '<p style="margin-top:4px;font-size:12.5px;color:var(--ink-3)">' + esc(v.nota) + "</p>" : "") + "</div>").join("") +
       (O.voci && O.voci.length ? "" : vuoto("Organigramma non disponibile.")) +
       "</div></section>" +
