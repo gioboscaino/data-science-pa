@@ -77,7 +77,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "19840",
    "insegnamento": "Statistica Sociale 2 C.I.",
    "cfu": 15,
@@ -107,7 +107,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "01736",
    "insegnamento": "Calcolo delle Probabilità",
    "cfu": 9,
@@ -137,7 +137,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06674",
    "insegnamento": "Statistica Economica 1",
    "cfu": 8,
@@ -152,7 +152,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06674",
    "insegnamento": "Statistica Economica 1",
    "cfu": 9,
@@ -167,7 +167,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06674",
    "insegnamento": "Statistica Economica 1",
    "cfu": 10,
@@ -182,7 +182,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "02469",
    "insegnamento": "Diritto Dell'Informatica e del Trattamento dei Dati",
    "cfu": 6,
@@ -197,7 +197,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "04274",
    "insegnamento": "Laboratorio di Statistica Sociale",
    "cfu": 6,
@@ -212,7 +212,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06706",
    "insegnamento": "Statistica Sociale I",
    "cfu": 10,
@@ -227,7 +227,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "18159",
    "insegnamento": "Statistica Sociale I C.I.",
    "cfu": 12,
@@ -242,7 +242,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "01525",
    "insegnamento": "Basi di Dati",
    "cfu": 6,
@@ -257,7 +257,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "01525",
    "insegnamento": "Basi di Dati",
    "cfu": 6,
@@ -272,7 +272,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06647",
    "insegnamento": "Statistica 1",
    "cfu": 9,
@@ -287,7 +287,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "19598",
    "insegnamento": "Statistica Descrittiva",
    "cfu": 6,
@@ -302,7 +302,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "20581",
    "insegnamento": "Statistica Esplorativa",
    "cfu": 6,
@@ -347,7 +347,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "22605",
    "insegnamento": "Statistica Esplorativa con Laboratorio C.I.",
    "cfu": 12,
@@ -362,7 +362,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "04677",
    "insegnamento": "Lingua Inglese",
    "cfu": 6,
@@ -377,7 +377,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "04677",
    "insegnamento": "Lingua Inglese",
    "cfu": 6,
@@ -407,7 +407,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "17358",
    "insegnamento": "Lingua Inglese Livello B 1",
    "cfu": 3,
@@ -422,7 +422,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "17358",
    "insegnamento": "Lingua Inglese Livello B 1",
    "cfu": 6,
@@ -437,7 +437,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "17358",
    "insegnamento": "Lingua Inglese Livello B 1",
    "cfu": 6,
@@ -452,7 +452,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "17358",
    "insegnamento": "Lingua Inglese Livello B 1",
    "cfu": 3,
@@ -542,7 +542,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "19840",
    "insegnamento": "Statistica Sociale 2 C.I.",
    "cfu": 15,
@@ -587,7 +587,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "02796",
    "insegnamento": "Economia Politica",
    "cfu": 9,
@@ -602,7 +602,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "19596",
    "insegnamento": "Inferenza Statistica",
    "cfu": 9,
@@ -632,7 +632,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "20580",
    "insegnamento": "Modelli Lineari",
    "cfu": 9,
@@ -647,7 +647,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "23136",
    "insegnamento": "Modelli Statistici Lineari",
    "cfu": 9,
@@ -662,7 +662,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06650",
    "insegnamento": "Statistica 3",
    "cfu": 10,
@@ -677,7 +677,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "19595",
    "insegnamento": "Statistica Multivariata",
    "cfu": 9,
@@ -692,7 +692,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "03892",
    "insegnamento": "Indagini Campion.e Sond.demoscopici",
    "cfu": 6,
@@ -737,7 +737,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "20578",
    "insegnamento": "Laboratorio Python",
    "cfu": 6,
@@ -752,7 +752,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "20578",
    "insegnamento": "Laboratorio Python",
    "cfu": 3,
@@ -767,7 +767,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "21918",
    "insegnamento": "Programmazione e Laboratorio Python",
    "cfu": 6,
@@ -827,7 +827,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "02285",
    "insegnamento": "Demografia",
    "cfu": 6,
@@ -842,7 +842,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "05282",
    "insegnamento": "Modelli Statist.comportamenti Econ.",
    "cfu": 6,
@@ -857,7 +857,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "21917",
    "insegnamento": "Laboratorio di Comunicazione Tecnico Scientifica",
    "cfu": 3,
@@ -872,7 +872,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06578",
    "insegnamento": "Sociologia Generale",
    "cfu": 6,
@@ -947,7 +947,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06651",
    "insegnamento": "Statistica 4",
    "cfu": 8,
@@ -962,7 +962,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06659",
    "insegnamento": "Statistica Computazionale",
    "cfu": 6,
@@ -977,7 +977,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "20579",
    "insegnamento": "Statistica Multivariata e Computazionale",
    "cfu": 6,
@@ -1007,7 +1007,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "01736",
    "insegnamento": "Calcolo delle Probabilità",
    "cfu": 9,
@@ -1037,7 +1037,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06674",
    "insegnamento": "Statistica Economica 1",
    "cfu": 8,
@@ -1052,7 +1052,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06674",
    "insegnamento": "Statistica Economica 1",
    "cfu": 9,
@@ -1067,7 +1067,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06674",
    "insegnamento": "Statistica Economica 1",
    "cfu": 10,
@@ -1082,7 +1082,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "02469",
    "insegnamento": "Diritto Dell'Informatica e del Trattamento dei Dati",
    "cfu": 6,
@@ -1097,7 +1097,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "04274",
    "insegnamento": "Laboratorio di Statistica Sociale",
    "cfu": 6,
@@ -1112,7 +1112,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06706",
    "insegnamento": "Statistica Sociale I",
    "cfu": 10,
@@ -1127,7 +1127,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "18159",
    "insegnamento": "Statistica Sociale I C.I.",
    "cfu": 12,
@@ -1142,7 +1142,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "01525",
    "insegnamento": "Basi di Dati",
    "cfu": 6,
@@ -1157,7 +1157,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "01525",
    "insegnamento": "Basi di Dati",
    "cfu": 6,
@@ -1172,7 +1172,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06647",
    "insegnamento": "Statistica 1",
    "cfu": 9,
@@ -1187,7 +1187,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "19598",
    "insegnamento": "Statistica Descrittiva",
    "cfu": 6,
@@ -1202,7 +1202,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "20581",
    "insegnamento": "Statistica Esplorativa",
    "cfu": 6,
@@ -1247,7 +1247,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "22605",
    "insegnamento": "Statistica Esplorativa con Laboratorio C.I.",
    "cfu": 12,
@@ -1337,7 +1337,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "19840",
    "insegnamento": "Statistica Sociale 2 C.I.",
    "cfu": 15,
@@ -1382,7 +1382,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "02796",
    "insegnamento": "Economia Politica",
    "cfu": 9,
@@ -1397,7 +1397,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "19596",
    "insegnamento": "Inferenza Statistica",
    "cfu": 9,
@@ -1427,7 +1427,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "20580",
    "insegnamento": "Modelli Lineari",
    "cfu": 9,
@@ -1442,7 +1442,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "23136",
    "insegnamento": "Modelli Statistici Lineari",
    "cfu": 9,
@@ -1457,7 +1457,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06650",
    "insegnamento": "Statistica 3",
    "cfu": 10,
@@ -1472,7 +1472,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "19595",
    "insegnamento": "Statistica Multivariata",
    "cfu": 9,
@@ -1487,7 +1487,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "03892",
    "insegnamento": "Indagini Campion.e Sond.demoscopici",
    "cfu": 6,
@@ -1532,7 +1532,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "20578",
    "insegnamento": "Laboratorio Python",
    "cfu": 6,
@@ -1547,7 +1547,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "20578",
    "insegnamento": "Laboratorio Python",
    "cfu": 3,
@@ -1562,7 +1562,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "21918",
    "insegnamento": "Programmazione e Laboratorio Python",
    "cfu": 6,
@@ -1622,7 +1622,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "02285",
    "insegnamento": "Demografia",
    "cfu": 6,
@@ -1637,7 +1637,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "05282",
    "insegnamento": "Modelli Statist.comportamenti Econ.",
    "cfu": 6,
@@ -1652,7 +1652,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "21917",
    "insegnamento": "Laboratorio di Comunicazione Tecnico Scientifica",
    "cfu": 3,
@@ -1667,7 +1667,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06578",
    "insegnamento": "Sociologia Generale",
    "cfu": 6,
@@ -1712,7 +1712,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "04677",
    "insegnamento": "Lingua Inglese",
    "cfu": 6,
@@ -1727,7 +1727,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "04677",
    "insegnamento": "Lingua Inglese",
    "cfu": 6,
@@ -1757,7 +1757,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "17358",
    "insegnamento": "Lingua Inglese Livello B 1",
    "cfu": 3,
@@ -1772,7 +1772,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "17358",
    "insegnamento": "Lingua Inglese Livello B 1",
    "cfu": 6,
@@ -1787,7 +1787,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "17358",
    "insegnamento": "Lingua Inglese Livello B 1",
    "cfu": 6,
@@ -1802,7 +1802,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "17358",
    "insegnamento": "Lingua Inglese Livello B 1",
    "cfu": 3,
@@ -1847,7 +1847,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06651",
    "insegnamento": "Statistica 4",
    "cfu": 8,
@@ -1862,7 +1862,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06659",
    "insegnamento": "Statistica Computazionale",
    "cfu": 6,
@@ -1877,7 +1877,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "20579",
    "insegnamento": "Statistica Multivariata e Computazionale",
    "cfu": 6,
@@ -1937,7 +1937,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "01736",
    "insegnamento": "Calcolo delle Probabilità",
    "cfu": 9,
@@ -1967,7 +1967,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06674",
    "insegnamento": "Statistica Economica 1",
    "cfu": 8,
@@ -1982,7 +1982,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06674",
    "insegnamento": "Statistica Economica 1",
    "cfu": 9,
@@ -1997,7 +1997,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06674",
    "insegnamento": "Statistica Economica 1",
    "cfu": 10,
@@ -2012,7 +2012,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "02469",
    "insegnamento": "Diritto Dell'Informatica e del Trattamento dei Dati",
    "cfu": 6,
@@ -2027,7 +2027,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "04274",
    "insegnamento": "Laboratorio di Statistica Sociale",
    "cfu": 6,
@@ -2042,7 +2042,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06706",
    "insegnamento": "Statistica Sociale I",
    "cfu": 10,
@@ -2057,7 +2057,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "18159",
    "insegnamento": "Statistica Sociale I C.I.",
    "cfu": 12,
@@ -2072,7 +2072,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "01525",
    "insegnamento": "Basi di Dati",
    "cfu": 6,
@@ -2087,7 +2087,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "01525",
    "insegnamento": "Basi di Dati",
    "cfu": 6,
@@ -2102,7 +2102,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06647",
    "insegnamento": "Statistica 1",
    "cfu": 9,
@@ -2117,7 +2117,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "19598",
    "insegnamento": "Statistica Descrittiva",
    "cfu": 6,
@@ -2132,7 +2132,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "20581",
    "insegnamento": "Statistica Esplorativa",
    "cfu": 6,
@@ -2177,7 +2177,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "22605",
    "insegnamento": "Statistica Esplorativa con Laboratorio C.I.",
    "cfu": 12,
@@ -2267,7 +2267,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "19840",
    "insegnamento": "Statistica Sociale 2 C.I.",
    "cfu": 15,
@@ -2312,7 +2312,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "02796",
    "insegnamento": "Economia Politica",
    "cfu": 9,
@@ -2327,7 +2327,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "19596",
    "insegnamento": "Inferenza Statistica",
    "cfu": 9,
@@ -2357,7 +2357,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "20580",
    "insegnamento": "Modelli Lineari",
    "cfu": 9,
@@ -2372,7 +2372,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "23136",
    "insegnamento": "Modelli Statistici Lineari",
    "cfu": 9,
@@ -2387,7 +2387,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06650",
    "insegnamento": "Statistica 3",
    "cfu": 10,
@@ -2402,7 +2402,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "19595",
    "insegnamento": "Statistica Multivariata",
    "cfu": 9,
@@ -2417,7 +2417,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "03892",
    "insegnamento": "Indagini Campion.e Sond.demoscopici",
    "cfu": 6,
@@ -2462,7 +2462,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "20578",
    "insegnamento": "Laboratorio Python",
    "cfu": 6,
@@ -2477,7 +2477,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "20578",
    "insegnamento": "Laboratorio Python",
    "cfu": 3,
@@ -2492,7 +2492,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "21918",
    "insegnamento": "Programmazione e Laboratorio Python",
    "cfu": 6,
@@ -2552,7 +2552,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "02285",
    "insegnamento": "Demografia",
    "cfu": 6,
@@ -2567,7 +2567,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "05282",
    "insegnamento": "Modelli Statist.comportamenti Econ.",
    "cfu": 6,
@@ -2582,7 +2582,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "21917",
    "insegnamento": "Laboratorio di Comunicazione Tecnico Scientifica",
    "cfu": 3,
@@ -2597,7 +2597,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06578",
    "insegnamento": "Sociologia Generale",
    "cfu": 6,
@@ -2642,7 +2642,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06651",
    "insegnamento": "Statistica 4",
    "cfu": 8,
@@ -2657,7 +2657,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "06659",
    "insegnamento": "Statistica Computazionale",
    "cfu": 6,
@@ -2672,7 +2672,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "20579",
    "insegnamento": "Statistica Multivariata e Computazionale",
    "cfu": 6,
@@ -2687,7 +2687,7 @@
   },
   {
    "corso": "2131",
-   "anno": 3,
+   "anno": null,
    "codice": "01525",
    "insegnamento": "Basi di Dati",
    "cfu": 6,
@@ -2701,5 +2701,5 @@
    "note": ""
   }
  ],
- "aggiornato": "2026-12-02 12:22"
+ "aggiornato": "2026-12-02 12:24"
 }
