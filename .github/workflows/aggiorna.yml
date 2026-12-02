@@ -1,0 +1,48 @@
+name: Aggiorna lezioni ed esami
+
+on:
+  schedule:
+    - cron: "0 5 * * 1"   # ogni lunedì alle 5:00 UTC (6:00 in Italia d'inverno, 7:00 d'estate)
+  workflow_dispatch:       # avvio a mano dalla scheda Actions
+  push:
+    paths:
+      - "scripts/**"
+      - ".github/workflows/aggiorna.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aggiorna
+  cancel-in-progress: false
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installa le librerie
+        run: pip install requests beautifulsoup4
+
+      - name: Scarica orari ed esami da Unipa
+        env:
+          TZ: Europe/Rome
+        run: python scripts/aggiorna.py
+
+      - name: Salva i dati nel repository
+        if: always()
+        run: |
+          git config user.name "aggiornamento-automatico"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/lezioni.json data/esami.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Nessuna novità."
+          else
+            git commit -m "Aggiornamento automatico di lezioni ed esami"
+            git push
+          fi
