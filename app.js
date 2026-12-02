@@ -193,7 +193,7 @@
     let hero;
     if (p) {
       hero = '<a class="hero" href="#/orari">' +
-        '<div class="label"><span>Prossima lezione · ' + esc(quandoRelativo(p.data)) + "</span>" + I.arrow + "</div>" +
+        '<div class="label"><span>' + (p.data === iso(oggi()) && p.inizio <= ora() ? "Lezione in corso · fino alle " + esc(p.fine) : "Prossima lezione · " + esc(quandoRelativo(p.data))) + "</span>" + I.arrow + "</div>" +
         '<div class="title">' + esc(p.insegnamento) + "</div>" +
         '<div class="pills"><span class="pill">' + I.clock + esc(p.inizio + "-" + p.fine) + '</span><span class="pill">' + I.pin + esc(p.aula) + "</span></div>" +
         (p.docenti && p.docenti.length ? '<div class="who">' + esc(p.docenti.map(nomeDocente).join(", ")) + "</div>" : "") +
