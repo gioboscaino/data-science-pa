@@ -180,12 +180,12 @@
       "</div>";
   }
 
-  function piede() {
+  function piede(conFirma) {
     const a = D.agg.lezioni || D.agg.esami;
     return '<div class="foot">' +
       (a ? "Orari ed esami aggiornati il " + esc(dataBreve(a.slice(0, 10))) + " dalle pagine ufficiali UniPa.<br>" : "") +
       "In caso di dubbio fa fede il sito dell'Università." +
-      '<div class="by">Created by Giovanni Boscaino</div></div>';
+      (conFirma ? '<div class="by">Created by Giovanni Boscaino</div>' : "") + "</div>";
   }
 
   function vuoto(msg) { return '<div class="empty-msg">' + msg + "</div>"; }
@@ -282,7 +282,7 @@
     return testata("Tutte le informazioni del corso", "Esplora") +
       '<section class="section"><div class="list nav-list">' +
       voci.map((v) => '<a href="' + v[0] + '"><span class="ic">' + v[1] + "</span><div><b>" + v[2] + "</b><small>" + v[3] + '</small></div><span class="go">' + I.right + "</span></a>").join("") +
-      "</div></section>" + piede();
+      "</div></section>" + piede(true);
   }
 
   const statoEsami = { anno: null, q: "", passati: false };
