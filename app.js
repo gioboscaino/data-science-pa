@@ -289,7 +289,7 @@
     const t = iso(oggi());
     const q = statoEsami.q.toLowerCase();
     const lista = D.esami.filter((e) =>
-      (statoEsami.passati || e.data >= t) &&
+      e.data >= t &&
       esameDellAnno(e, statoEsami.anno) &&
       (!q || (e.insegnamento + " " + e.presidente).toLowerCase().includes(q)));
     let corpo = "", mese = "";
@@ -302,7 +302,7 @@
     return testata("Calendario appelli", "Esami", "#/esplora") +
       chipsAnno(statoEsami.anno, true) +
       '<label class="search">' + I.search + '<input type="search" id="q" placeholder="Cerca un insegnamento o un docente" value="' + esc(statoEsami.q) + '"></label>' +
-      '<div class="chips tight"><button class="chip small' + (statoEsami.passati ? " on" : "") + '" data-passati="1">Mostra anche gli appelli passati</button></div>' +
+      '<p class="avviso">Il calendario degli esami può subire variazioni. Controlla sempre la prenotazione e gli avvisi sull\'app UniPa dello studente.</p>' +
       '<section class="section"><div class="list">' + corpo + "</div></section>" +
       '<section class="section"><div class="list">' +
       '<a class="btn" href="' + PAGINA_ESAMI["2467"] + '" target="_blank" rel="noopener">' + I.ext + "Pagina esami UniPa (1° e 2° anno)</a>" +
