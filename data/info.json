@@ -8,5 +8,55 @@
    "titolo": "Università di Palermo",
    "url": "https://www.unipa.it"
   }
- ]
+ ],
+ "social": [
+  {
+   "nome": "Instagram",
+   "account": "@statistica_unipa",
+   "url": "https://www.instagram.com/statistica_unipa"
+  },
+  {
+   "nome": "Telegram",
+   "account": "StadStat",
+   "url": "https://t.me/StadStat"
+  },
+  {
+   "nome": "LinkedIn",
+   "account": "Università degli Studi di Palermo",
+   "url": "https://www.linkedin.com/school/universita-degli-studi-di-palermo/"
+  }
+ ],
+ "tirocinio": {
+  "fonte": "https://www.unipa.it/dipartimenti/seas/cds/statisticaedatascience2467/didattica/tirocini.html",
+  "intro": "La procedura per attivare il tirocinio è descritta nella pagina Tirocini del Dipartimento SEAS.",
+  "consigli": [
+   "Informarsi sul tirocinio almeno 6 mesi prima della sessione di laurea prevista.",
+   "Contattare il possibile tutor universitario prima di compilare il progetto formativo.",
+   "Leggere tutte le sezioni del sito dei tirocini, per verificare di avere i requisiti curriculari e usare la modulistica corretta.",
+   "Compilare anche il modulo Google indicato nella pagina Tirocini del Dipartimento SEAS (obbligatorio da aprile 2019)."
+  ],
+  "referenti": [
+   "Massimo Attanasio (referente)",
+   "Michele Tumminello"
+  ],
+  "tutor_interni": "Per i tutor aziendali dei tirocini interni: il codice ATECO di Unipa è 85.42.00; il responsabile del Servizio di Prevenzione e Protezione è Guido Lacca.",
+  "link": [
+   {
+    "titolo": "Pagina Tirocini del Dipartimento SEAS",
+    "url": "https://www.unipa.it/dipartimenti/seas/didattica/stage.html"
+   },
+   {
+    "titolo": "Aziende convenzionate (AlmaLaurea)",
+    "url": "https://almalaurea.unipa.it/it/lau/lau_aziendeconvenzionate/"
+   },
+   {
+    "titolo": "Offerte di tirocinio (AlmaLaurea)",
+    "url": "https://almalaurea.unipa.it/lau/annunci/bachecaannunci.aspx"
+   },
+   {
+    "titolo": "Pagina Tirocini del corso",
+    "url": "https://www.unipa.it/dipartimenti/seas/cds/statisticaedatascience2467/didattica/tirocini.html"
+   }
+  ]
+ }
 }

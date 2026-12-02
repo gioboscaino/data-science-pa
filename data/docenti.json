@@ -1,140 +1,275 @@
 {
- "fonte": "unipa.it, Cerca > Persone",
+ "fonte": "unipa.it, pagina Docenti dei corsi 2467 e 2131 e schede personali",
  "aggiornato": "2026-12-02",
  "docenti": [
   {
-   "nome": "Michele Tumminello",
-   "ruolo": "Professore ordinario (STAT-04/A)",
-   "email": "michele.tumminello@unipa.it",
-   "telefono": "+39 091 2389 5354",
+   "nome": "Massimo Attanasio",
+   "ruolo": "Professore ordinario (STAT-03/B)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "massimo.attanasio@unipa.it",
+   "telefono": "+39 091 2389 5301",
    "ricevimento": [
-    "Lunedì 14:00-16:00, studio al primo piano (ex DSSM)",
-    "Martedì 14:00-16:00, studio al primo piano (ex DSSM)"
+    "Mercoledì 10:00-12:00 · DSEAS, Edificio 13, studio 104"
    ],
-   "pagina": "https://www.unipa.it/persone/docenti/t/michele.tumminello"
+   "pagina": "https://www.unipa.it/persone/docenti/a/massimo.attanasio/"
   },
   {
-   "nome": "Antonella Plaia",
-   "ruolo": "Professoressa ordinaria (STAT-01/A)",
-   "email": "antonella.plaia@unipa.it",
-   "telefono": "+39 091 2389 5244",
+   "nome": "Giovanni Boscaino",
+   "ruolo": "Ricercatore (STAT-03/B)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "giovanni.boscaino@unipa.it",
+   "telefono": "+39 091 2389 5239",
    "ricevimento": [
-    "Martedì 14:30-16:30 su Microsoft Teams, con prenotazione dal Portale Studenti"
+    "Lunedì 12:00-14:00 · Dipartimento SEAS, Edificio 13, II piano, lato ascensore",
+    "Meglio concordare giorno e ora via email"
    ],
-   "pagina": "https://www.unipa.it/persone/docenti/p/antonella.plaia"
+   "pagina": "https://www.unipa.it/persone/docenti/b/giovanni.boscaino/"
   },
   {
-   "nome": "Mariangela Sciandra",
-   "ruolo": "Professoressa associata (STAT-01/A)",
-   "email": "mariangela.sciandra@unipa.it",
-   "telefono": "+39 091 2389 5235",
+   "nome": "Valerio Brizzolari",
+   "ruolo": "Professore associato (GIUR-01/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "valerio.brizzolari@unipa.it",
+   "telefono": "",
    "ricevimento": [
-    "Mercoledì 12:00-14:00, DSEAS, secondo piano"
+    "Martedì 10:00-10:45 · stanza 143, primo piano, Edificio 13",
+    "Contattare il docente con anticipo su Teams o per email"
    ],
-   "pagina": "https://www.unipa.it/persone/docenti/s/mariangela.sciandra"
+   "pagina": "https://www.unipa.it/persone/docenti/b/valerio.brizzolari/"
+  },
+  {
+   "nome": "Annalisa Busetta",
+   "ruolo": "Professoressa associata (STAT-03/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "annalisa.busetta@unipa.it",
+   "telefono": "+39 091 2389 5287",
+   "ricevimento": [
+    "Venerdì 9:00-12:00 · online su Teams (codice oziwi34) oppure in presenza su appuntamento, stanza 93a, II piano, Edificio 13",
+    "Prenotazione dal Portale Studenti"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/b/annalisa.busetta/"
   },
   {
    "nome": "Giampaolo Cervone",
    "ruolo": "Docente a contratto",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
    "email": "giampaolo.cervone@unipa.it",
    "telefono": "",
    "ricevimento": [],
-   "pagina": "https://www.unipa.it/persone/docenti/c/giampaolo.cervone"
+   "pagina": "https://www.unipa.it/persone/docenti/c/giampaolo.cervone/"
+  },
+  {
+   "nome": "Marcello Chiodi",
+   "ruolo": "Professore ordinario (STAT-01/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "marcello.chiodi@unipa.it",
+   "telefono": "+39 091 2389 5236",
+   "ricevimento": [
+    "Martedì 15:00-17:00 · stanza del docente, Edificio 13",
+    "Venerdì 12:00-13:00 · stanza del docente, Edificio 13"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/c/marcello.chiodi/"
   },
   {
    "nome": "Maria Francesca Cracolici",
    "ruolo": "Professoressa ordinaria (STAT-02/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
    "email": "mariafrancesca.cracolici@unipa.it",
    "telefono": "+39 091 2389 5342",
    "ricevimento": [
-    "Lunedì 15:00-16:30 online su Teams"
+    "Lunedì 15:00-16:30 · online su Teams"
    ],
-   "pagina": "https://www.unipa.it/persone/docenti/c/maria_francesca.cracolici"
+   "pagina": "https://www.unipa.it/persone/docenti/c/maria_francesca.cracolici/"
   },
   {
    "nome": "Chiara Di Maria",
    "ruolo": "Ricercatrice (STAT-01/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
    "email": "chiara.dimaria@unipa.it",
    "telefono": "",
    "ricevimento": [
-    "Martedì 10:00-12:00, stanza 222, secondo piano, Edificio 13",
-    "Giovedì 10:00-12:00, stanza 222, secondo piano, Edificio 13"
+    "Martedì 10:00-12:00 · stanza 222, II piano, Edificio 13",
+    "Giovedì 10:00-12:00 · stanza 222, II piano, Edificio 13"
    ],
-   "pagina": "https://www.unipa.it/persone/docenti/d/chiara.dimaria"
+   "pagina": "https://www.unipa.it/persone/docenti/d/chiara.dimaria/"
   },
   {
-   "nome": "Vito Muggeo",
-   "ruolo": "Professore ordinario (STAT-01/A)",
-   "email": "vito.muggeo@unipa.it",
-   "telefono": "+39 091 2389 5240",
+   "nome": "Francesca Di Salvo",
+   "ruolo": "Ricercatrice (STAT-01/A)",
+   "dipartimento": "Scienze Agrarie, Alimentari e Forestali",
+   "email": "francesca.disalvo@unipa.it",
+   "telefono": "+39 091 2389 5243",
    "ricevimento": [
-    "Martedì 10:00-12:00, stanza 217, secondo piano"
+    "Mercoledì 12:00-14:00 · Dipartimento SEAS, su prenotazione via email"
    ],
-   "pagina": "https://www.unipa.it/persone/docenti/m/vito.muggeo"
+   "pagina": "https://www.unipa.it/persone/docenti/d/francesca.disalvo/"
+  },
+  {
+   "nome": "Gioacchino Fazio",
+   "ruolo": "Professore associato (ECON-04/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "gioacchino.fazio@unipa.it",
+   "telefono": "+39 091 2389 5312",
+   "ricevimento": [
+    "Martedì 9:00-13:00 · DSEAS, Edificio 13, quinto piano, ufficio 7",
+    "Mercoledì 12:00-13:30 · online su Teams",
+    "Venerdì 12:30-13:00 · Polo Universitario di Trapani"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/f/gioacchino.fazio/"
+  },
+  {
+   "nome": "Vincenzo Giuseppe Genova",
+   "ruolo": "Ricercatore (STAT-03/B)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "vincenzogiuseppe.genova@unipa.it",
+   "telefono": "+39 091 2389 5296",
+   "ricevimento": [
+    "Lunedì 15:00-17:00 · studio 207, II piano",
+    "Meglio concordare giorno e ora via email"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/g/vincenzogiuseppe.genova/"
   },
   {
    "nome": "Ornella Giambalvo",
    "ruolo": "Professoressa ordinaria (STAT-03/B)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
    "email": "ornella.giambalvo@unipa.it",
    "telefono": "+39 091 2389 5346",
    "ricevimento": [
     "Martedì 10:00-12:00 e mercoledì 12:00-13:00",
     "La prenotazione online è sospesa: per un appuntamento scrivere a ornella.giambalvo@unipa.it"
    ],
-   "pagina": "https://www.unipa.it/persone/docenti/g/ornella.giambalvo"
+   "pagina": "https://www.unipa.it/persone/docenti/g/ornella.giambalvo/"
   },
   {
-   "nome": "Vincenzo Giuseppe Genova",
-   "ruolo": "Ricercatore (STAT-03/B)",
-   "email": "vincenzogiuseppe.genova@unipa.it",
-   "telefono": "+39 091 2389 5296",
+   "nome": "Michela Magliacani",
+   "ruolo": "Professoressa ordinaria (ECON-06/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "michela.magliacani@unipa.it",
+   "telefono": "+39 091 2389 5313",
    "ricevimento": [
-    "Lunedì 15:00-17:00, studio 207, secondo piano",
-    "Meglio concordare giorno e ora via email"
+    "Lunedì 15:00-17:00 · Polo Universitario di Trapani",
+    "Mercoledì 9:00-11:00 · Dipartimento SEAS, Edificio 13, III piano, stanza 3.9",
+    "Dal 2 aprile su Teams, prenotando via email"
    ],
-   "pagina": "https://www.unipa.it/persone/docenti/g/vincenzogiuseppe.genova"
+   "pagina": "https://www.unipa.it/persone/docenti/m/michela.magliacani/"
   },
   {
-   "nome": "Massimo Attanasio",
-   "ruolo": "Professore ordinario (STAT-03/B)",
-   "email": "massimo.attanasio@unipa.it",
-   "telefono": "+39 091 2389 5301",
+   "nome": "Vito Muggeo",
+   "ruolo": "Professore ordinario (STAT-01/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "vito.muggeo@unipa.it",
+   "telefono": "+39 091 2389 5240",
    "ricevimento": [
-    "Mercoledì 10:00-12:00, DSEAS, Edificio 13, studio 104"
+    "Martedì 10:00-12:00 · stanza 217, II piano"
    ],
-   "pagina": "https://www.unipa.it/persone/docenti/a/massimo.attanasio"
-  },
-  {
-   "nome": "Francesca Di Salvo",
-   "ruolo": "Ricercatrice (STAT-01/A)",
-   "email": "francesca.disalvo@unipa.it",
-   "telefono": "+39 091 2389 5243",
-   "ricevimento": [
-    "Mercoledì 12:00-14:00, Dipartimento SEAS, su prenotazione via email"
-   ],
-   "pagina": "https://www.unipa.it/persone/docenti/d/francesca.disalvo"
+   "pagina": "https://www.unipa.it/persone/docenti/m/vito.muggeo/"
   },
   {
    "nome": "Davide Piacentino",
    "ruolo": "Professore ordinario (STAT-02/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
    "email": "davide.piacentino@unipa.it",
    "telefono": "+39 091 2389 5230",
    "ricevimento": [
-    "Martedì 10:00-12:00, Edificio 13, secondo piano, stanza 85; contattare il docente via email"
+    "Martedì 10:00-12:00 · Edificio 13, II piano, stanza 85",
+    "Contattare il docente per email"
    ],
-   "pagina": "https://www.unipa.it/persone/docenti/p/davide.piacentino"
+   "pagina": "https://www.unipa.it/persone/docenti/p/davide.piacentino/"
+  },
+  {
+   "nome": "Antonella Plaia",
+   "ruolo": "Professoressa ordinaria (STAT-01/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "antonella.plaia@unipa.it",
+   "telefono": "+39 091 2389 5244",
+   "ricevimento": [
+    "Martedì 14:30-16:30 · online su Microsoft Teams",
+    "Prenotazione dal Portale Studenti"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/p/antonella.plaia/"
+  },
+  {
+   "nome": "Davide Provenzano",
+   "ruolo": "Professore associato (STAT-04/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "davide.provenzano@unipa.it",
+   "telefono": "+39 091 2389 5367",
+   "ricevimento": [
+    "Mercoledì 10:00-12:00 · Dipartimento SEAS, I piano, stanza 106"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/p/davide.provenzano/"
+  },
+  {
+   "nome": "Mariantonietta Ruggieri",
+   "ruolo": "Professoressa associata (STAT-01/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "mariantonietta.ruggieri@unipa.it",
+   "telefono": "+39 091 2389 5368",
+   "ricevimento": [
+    "Martedì 10:00-12:00 · DSEAS (ex DSSM), II piano, stanza 18",
+    "Giovedì 10:00-12:00 · DSEAS (ex DSSM), II piano, stanza 18"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/r/mariantonietta.ruggieri/"
+  },
+  {
+   "nome": "Giuseppe Sanfilippo",
+   "ruolo": "Professore ordinario (MATH-03/B)",
+   "dipartimento": "Matematica e Informatica",
+   "email": "giuseppe.sanfilippo@unipa.it",
+   "telefono": "+39 091 2389 5317",
+   "ricevimento": [
+    "Giovedì 9:00-11:00 · DMI, via Archirafi 34, II piano, stanza 213",
+    "Prenotare via email"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/s/giuseppe.sanfilippo/"
+  },
+  {
+   "nome": "Mariangela Sciandra",
+   "ruolo": "Professoressa associata (STAT-01/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "mariangela.sciandra@unipa.it",
+   "telefono": "+39 091 2389 5235",
+   "ricevimento": [
+    "Mercoledì 12:00-14:00 · DSEAS, II piano"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/s/mariangela.sciandra/"
+  },
+  {
+   "nome": "Michele Tumminello",
+   "ruolo": "Professore ordinario (STAT-04/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "michele.tumminello@unipa.it",
+   "telefono": "+39 091 2389 5354",
+   "ricevimento": [
+    "Lunedì 14:00-16:00 · primo piano, ex DSSM",
+    "Martedì 14:00-16:00 · primo piano, ex DSSM"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/t/michele.tumminello/"
   },
   {
    "nome": "Erasmo Vassallo",
    "ruolo": "Professore associato (STAT-02/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
    "email": "erasmo.vassallo@unipa.it",
    "telefono": "+39 091 2386 4709",
    "ricevimento": [
-    "Martedì 10:00-11:00",
-    "Mercoledì 12:00-13:00",
-    "Venerdì 10:00-11:00"
+    "Martedì 10:00-11:00 · ufficio",
+    "Mercoledì 12:00-13:00 · ufficio",
+    "Venerdì 10:00-11:00 · ufficio"
    ],
-   "pagina": "https://www.unipa.it/persone/docenti/v/erasmo.vassallo"
+   "pagina": "https://www.unipa.it/persone/docenti/v/erasmo.vassallo/"
+  },
+  {
+   "nome": "Elli Vassiliadis",
+   "ruolo": "Ricercatrice (STAT-02/A)",
+   "dipartimento": "Scienze Economiche, Aziendali e Statistiche",
+   "email": "elli.vassiliadis@unipa.it",
+   "telefono": "+39 091 2389 5286",
+   "ricevimento": [
+    "Giovedì 12:00-14:00 · stanza della docente, II piano, sopra l'aula 2"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/v/elli.vassiliadis/"
   }
  ]
 }

@@ -33,6 +33,10 @@
     star: '<svg viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9z"/></svg>',
     search: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
     cal: '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
+    insta: '<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>',
+    tg: '<svg viewBox="0 0 24 24"><path d="M21 4 3 11l6 2 2 6 3-4 5 4z"/><path d="m9 13 8-6"/></svg>',
+    lin: '<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>',
+    share: '<svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8.2 10.8 7.6-3.6M8.2 13.2l7.6 3.6"/></svg>',
     mail: '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
   };
 
@@ -50,7 +54,7 @@
   };
 
   /* ---------- dati ---------- */
-  const D = { lezioni: [], esami: [], docenti: [], aule: [], avvisi: [], rappresentanti: [], info: {}, agg: {} };
+  const D = { lezioni: [], esami: [], docenti: [], aule: [], rappresentanti: {}, info: {}, agg: {} };
 
   async function carica(nome) {
     try {
@@ -61,15 +65,14 @@
   }
 
   async function caricaTutto() {
-    const [lez, esa, doc, aul, avv, rap, info] = await Promise.all(
-      ["lezioni", "esami", "docenti", "aule", "avvisi", "rappresentanti", "info"].map(carica));
+    const [lez, esa, doc, aul, rap, info] = await Promise.all(
+      ["lezioni", "esami", "docenti", "aule", "rappresentanti", "info"].map(carica));
     D.lezioni = (lez && lez.lezioni) || [];
     D.annoAccademico = lez && lez.anno_accademico;
     D.esami = (esa && esa.esami) || [];
     D.docenti = (doc && doc.docenti) || [];
     D.aule = (aul && aul.aule) || [];
-    D.avvisi = (avv && avv.avvisi) || [];
-    D.rappresentanti = (rap && rap.rappresentanti) || [];
+    D.rappresentanti = rap || {};
     D.info = info || {};
     D.agg = { lezioni: lez && lez.aggiornato, esami: esa && esa.aggiornato };
   }
@@ -104,9 +107,10 @@
     store.set("preferiti", p);
   }
 
+  const iniziale = (n) => (n || "").replace(/^(prof\.ssa|prof\.|dott\.ssa|dott\.)\s*/i, "").trim().charAt(0).toLowerCase();
   function infoDocente(nome) {
-    const c = cognome(nome);
-    return D.docenti.find((d) => cognome(d.nome) === c) || null;
+    const c = cognome(nome), i = iniziale(nome);
+    return D.docenti.find((d) => cognome(d.nome) === c && iniziale(d.nome) === i) || D.docenti.find((d) => cognome(d.nome) === c) || null;
   }
   function nomeDocente(nome) {
     const i = infoDocente(nome);
@@ -203,10 +207,6 @@
         '<a class="btn" style="margin-top:6px" href="' + esc(linkOffweb(anno)) + '" target="_blank" rel="noopener">' + I.ext + "Calendario ufficiale UniPa</a></div>";
     }
 
-    const t = iso(oggi());
-    const esami = D.esami.filter((e) => e.data >= t && esameDellAnno(e, anno)).slice(0, 3);
-    const avvisi = D.avvisi.slice().sort((a, b) => (b.pinned - a.pinned) || (b.data || "").localeCompare(a.data || "")).slice(0, 3);
-    const tel = D.info.telefono;
     const links = (D.info.link_utili || []);
 
     return '<header class="top"><div><div class="eyebrow">L-41 · Statistica e Data Science</div><h1>' + saluto + "</h1></div></header>" +
@@ -217,21 +217,9 @@
       '<a class="tile" href="#/esami"><span class="ic">' + I.doc + "</span>Esami</a>" +
       '<a class="tile" href="#/rappresentanti"><span class="ic">' + I.people + "</span>Rappr.</a>" +
       "</div>" +
-      (avvisi.length ? '<section class="section"><div class="section-head"><h2>Avvisi</h2><a href="#/avvisi">Tutti</a></div><div class="list">' +
-        avvisi.map(schedaAvviso).join("") + "</div></section>" : "") +
-      '<section class="section"><div class="section-head"><h2>Prossimi esami</h2><a href="#/esami">Tutti</a></div><div class="list">' +
-      (esami.length ? esami.map(schedaEsame).join("") : vuoto("Nessun appello in programma per il " + anno + "° anno.")) + "</div></section>" +
       '<section class="section"><div class="section-head"><h2>Link utili</h2></div><div class="list">' +
       links.map((l) => '<a class="card linkrow" href="' + esc(l.url) + '" target="_blank" rel="noopener"><span class="ic">' + I.globe + "</span><div><b>" + esc(l.titolo) + "</b><small>" + esc(l.url.replace(/^https?:\/\/(www\.)?/, "")) + '</small></div><span class="go">' + I.ext + "</span></a>").join("") +
-      (tel && tel.numero ? '<a class="card linkrow" href="tel:+39' + esc(tel.numero) + '"><span class="ic">' + I.phone + "</span><div><b>" + esc(tel.numero.replace(/^(\d{3})(\d{3})(\d+)$/, "$1 $2 $3")) + "</b><small>" + esc(tel.etichetta || "Tocca per chiamare") + '</small></div><span class="go">' + I.right + "</span></a>" : "") +
       "</div></section>" + piede();
-  }
-
-  function schedaAvviso(a) {
-    return '<div class="card"><div class="row"><span class="tag">' + esc(a.categoria || "Avviso") + "</span>" +
-      '<span class="date">' + (a.data ? esc(dataBreve(a.data)) : "") + "</span></div>" +
-      "<h3>" + esc(a.titolo) + "</h3><p>" + esc(a.testo) + "</p>" +
-      (a.link ? '<a class="btn" style="margin-top:10px" href="' + esc(a.link) + '" target="_blank" rel="noopener">' + I.ext + "Apri</a>" : "") + "</div>";
   }
 
   const statoOrari = { settimana: null, giorno: null };
@@ -285,8 +273,8 @@
       ["#/aule", I.pin, "Aule", "Edifici e laboratori"],
       ["#/esami", I.doc, "Esami", "Calendario appelli"],
       ["#/tirocinio", I.brief, "Tirocinio", "Guida e procedure"],
-      ["#/rappresentanti", I.people, "Rappresentanti", "Contatti degli studenti"],
-      ["#/avvisi", I.bell, "Avvisi", "News e comunicazioni"],
+      ["#/rappresentanti", I.people, "Rappresentanti", "Gli studenti nel Consiglio di Corso"],
+      ["#/social", I.share, "Social", "Instagram, Telegram e LinkedIn"],
     ];
     return testata("Tutte le informazioni del corso", "Esplora") +
       '<section class="section"><div class="list nav-list">' +
@@ -323,23 +311,27 @@
   }
 
   function elencoDocenti() {
-    const m = new Map();
+    const lista = D.docenti.map((d) => ({ nome: d.nome, info: d, corsi: new Map() }));
+    const trova = (n) => {
+      const c = cognome(n), i = iniziale(n);
+      return lista.find((x) => cognome(x.nome) === c && iniziale(x.nome) === i) || lista.find((x) => cognome(x.nome) === c);
+    };
     for (const l of D.lezioni) {
-      for (const d of l.docenti || []) {
-        const k = cognome(d) + "|" + d.split(" ")[0];
-        if (!m.has(k)) m.set(k, { nome: d, corsi: new Map() });
-        m.get(k).corsi.set(l.insegnamento, { anno: l.anno, cfu: l.cfu });
+      for (const n of l.docenti || []) {
+        let x = trova(n);
+        if (!x) { x = { nome: n, info: null, corsi: new Map() }; lista.push(x); }
+        x.corsi.set(l.insegnamento, { anno: l.anno, cfu: l.cfu });
       }
     }
-    return [...m.values()].sort((a, b) => cognome(a.nome).localeCompare(cognome(b.nome)));
+    return lista.sort((a, b) => cognome(a.nome).localeCompare(cognome(b.nome), "it") || a.nome.localeCompare(b.nome, "it"));
   }
 
   function vistaDocenti() {
     const lista = elencoDocenti();
     return testata("Contatti, ricevimento, insegnamenti", "Docenti", "#/esplora") +
       '<section class="section"><div class="list">' +
-      (lista.length ? lista.map((d) => '<a class="card linkrow" href="#/docente/' + slug(d.nome) + '"><span class="ic">' + I.user + "</span><div><b>" + esc(nomeDocente(d.nome)) + "</b><small>" +
-        esc([...d.corsi.entries()].map(([c, v]) => c + " (" + v.anno + "° anno)").join(" · ")) + '</small></div><span class="go">' + I.right + "</span></a>").join("")
+      (lista.length ? lista.map((d) => '<a class="card linkrow" href="#/docente/' + slug(d.nome) + '"><span class="ic">' + I.user + "</span><div><b>" + esc(d.nome) + "</b><small>" +
+        esc(d.corsi.size ? [...d.corsi.entries()].map(([c, v]) => c + " (" + v.anno + "° anno)").join(" · ") : (d.info && d.info.ruolo) || "") + '</small></div><span class="go">' + I.right + "</span></a>").join("")
         : vuoto("Elenco non disponibile.")) +
       "</div></section>" + piede();
   }
@@ -347,13 +339,15 @@
   function vistaDocente(s) {
     const d = elencoDocenti().find((x) => slug(x.nome) === s);
     if (!d) return testata("Docenti", "Docente non trovato", "#/docenti") + piede();
-    const info = infoDocente(d.nome) || {};
+    const info = d.info || {};
+    const nomiLezione = new Set();
+    for (const l of D.lezioni) for (const n of l.docenti || []) if (cognome(n) === cognome(d.nome) && iniziale(n) === iniziale(d.nome)) nomiLezione.add(n);
     const t = iso(oggi());
     // orario tipo: le combinazioni giorno/ora/aula delle prossime due settimane
     const fino = iso(piuGiorni(oggi(), 14));
     const visti = new Set(); const orario = [];
     for (const l of D.lezioni) {
-      if (l.data < t || l.data > fino || !(l.docenti || []).includes(d.nome)) continue;
+      if (l.data < t || l.data > fino || !(l.docenti || []).some((n) => nomiLezione.has(n))) continue;
       const g = daIso(l.data).getDay();
       const k = g + l.inizio + l.insegnamento;
       if (visti.has(k)) continue;
@@ -362,23 +356,23 @@
     orario.sort((a, b) => a.g - b.g || a.l.inizio.localeCompare(b.l.inizio));
     const kv = [];
     if (info.ruolo) kv.push(["Ruolo", esc(info.ruolo)]);
+    if (info.dipartimento) kv.push(["Dipartimento", esc(info.dipartimento)]);
     if (info.email) kv.push(["Email", '<a href="mailto:' + esc(info.email) + '" style="color:var(--brand)">' + esc(info.email) + "</a>"]);
     if (info.telefono) kv.push(["Telefono", '<a href="tel:' + esc(info.telefono.replace(/\s/g, "")) + '" style="color:var(--brand)">' + esc(info.telefono) + "</a>"]);
     if (info.ufficio) kv.push(["Ufficio", esc(info.ufficio)]);
     const ric = Array.isArray(info.ricevimento) ? info.ricevimento : (info.ricevimento ? [info.ricevimento] : []);
-    return testata("Docente", nomeDocente(d.nome), "#/docenti") +
-      '<section class="section"><div class="section-head"><h2>Insegnamenti</h2></div><div class="list">' +
+    return testata("Docente", d.nome, "#/docenti") +
+      (d.corsi.size ? '<section class="section"><div class="section-head"><h2>Insegnamenti in calendario</h2></div><div class="list">' : "") +
       [...d.corsi.entries()].map(([c, v]) => '<div class="card"><h3 style="margin-top:0">' + esc(c) + '</h3><div class="meta"><span>' + v.anno + "° anno</span>" + (v.cfu ? "<span>" + v.cfu + " CFU</span>" : "") + "</div></div>").join("") +
-      "</div></section>" +
+      (d.corsi.size ? "</div></section>" : "") +
       (kv.length ? '<section class="section"><div class="section-head"><h2>Contatti</h2></div><div class="card"><dl class="kv">' + kv.map((x) => "<dt>" + x[0] + "</dt><dd>" + x[1] + "</dd>").join("") + "</dl></div></section>" : "") +
       '<section class="section"><div class="section-head"><h2>Ricevimento</h2></div><div class="list">' +
       (ric.length ? '<div class="card">' + ric.map((r) => '<p style="margin:4px 0">' + esc(r) + "</p>").join("") + "</div>" : vuoto("Orari di ricevimento non indicati sul sito UniPa.")) +
       (info.pagina ? '<a class="btn" href="' + esc(info.pagina) + '" target="_blank" rel="noopener">' + I.ext + "Scheda del docente su unipa.it (prenotazione ricevimento)</a>" : "") +
       "</div></section>" +
-      '<section class="section"><div class="section-head"><h2>Orario di lezione</h2></div><div class="list">' +
-      (orario.length ? orario.map((o) => '<div class="card"><div class="row"><b>' + GIORNI[o.g] + " " + esc(o.l.inizio + "-" + o.l.fine) + "</b></div><p>" + esc(o.l.insegnamento) + '</p><div class="meta"><span>' + I.pin + esc(o.l.aula) + "</span></div></div>").join("")
-        : vuoto("Nessuna lezione nelle prossime due settimane.")) +
-      "</div></section>" + piede();
+      (orario.length ? '<section class="section"><div class="section-head"><h2>Orario di lezione</h2></div><div class="list">' +
+      orario.map((o) => '<div class="card"><div class="row"><b>' + GIORNI[o.g] + " " + esc(o.l.inizio + "-" + o.l.fine) + "</b></div><p>" + esc(o.l.insegnamento) + '</p><div class="meta"><span>' + I.pin + esc(o.l.aula) + "</span></div></div>").join("")
+        + "</div></section>" : "") + piede();
   }
 
   function vistaAule() {
@@ -402,34 +396,39 @@
       "</div></section>" + piede();
   }
 
-  function vistaAvvisi() {
-    const lista = D.avvisi.slice().sort((a, b) => (b.pinned - a.pinned) || (b.data || "").localeCompare(a.data || ""));
-    return testata("News e comunicazioni", "Avvisi", "#/esplora") +
+  function vistaSocial() {
+    const ic = { Instagram: I.insta, Telegram: I.tg, LinkedIn: I.lin };
+    const lista = D.info.social || [];
+    return testata("Segui il corso", "Social", "#/esplora") +
       '<section class="section"><div class="list">' +
-      (lista.length ? lista.map(schedaAvviso).join("") : vuoto("Al momento non ci sono avvisi.<br>Gli avvisi ufficiali sono anche sulla <a href=\"https://www.unipa.it/dipartimenti/seas/cds/statisticaedatascience2467/\" target=\"_blank\" rel=\"noopener\">pagina del corso</a>.")) +
+      lista.map((x) => '<a class="card linkrow" href="' + esc(x.url) + '" target="_blank" rel="noopener"><span class="ic">' + (ic[x.nome] || I.globe) + "</span><div><b>" + esc(x.nome) + "</b><small>" + esc(x.account) + '</small></div><span class="go">' + I.ext + "</span></a>").join("") +
       "</div></section>" + piede();
   }
 
   function vistaRappresentanti() {
-    const lista = D.rappresentanti;
-    return testata("Contatti degli studenti", "Rappresentanti", "#/esplora") +
-      '<section class="section"><div class="list">' +
-      (lista.length ? lista.map((r) => '<div class="card"><span class="tag">' + esc(r.anno || "") + "</span><h3>" + esc(r.nome) + "</h3><p>" + esc(r.ruolo || "") + "</p>" +
-        '<div class="meta">' + (r.email ? '<span>' + I.mail + '<a href="mailto:' + esc(r.email) + '">' + esc(r.email) + "</a></span>" : "") +
-        (r.telefono ? '<span>' + I.phone + '<a href="tel:' + esc(r.telefono) + '">' + esc(r.telefono) + "</a></span>" : "") + "</div></div>").join("")
-        : vuoto("L'elenco dei rappresentanti degli studenti è pubblicato dal Dipartimento SEAS.")) +
-      '<a class="btn" href="' + PAGINA_RAPPRESENTANTI + '" target="_blank" rel="noopener">' + I.ext + "Rappresentanti degli studenti (sito SEAS)</a>" +
-      "</div></section>" + piede();
+    const R = D.rappresentanti || {};
+    const lista = R.rappresentanti || [];
+    return testata("Studenti nel Consiglio di Corso di Studi", "Rappresentanti", "#/esplora") +
+      (R.nota ? '<section class="section"><div class="card" style="background:var(--brand-softer);border-color:var(--brand-soft)"><span class="tag">Elezioni</span><p style="margin-top:8px">' + esc(R.nota) + "</p>" +
+        (R.link_elezioni ? '<a class="btn" style="margin-top:10px" href="' + esc(R.link_elezioni) + '" target="_blank" rel="noopener">' + I.ext + "Bando e informazioni sul voto</a>" : "") + "</div></section>" : "") +
+      '<section class="section"><div class="section-head"><h2>Corso di laurea L-41</h2></div><div class="list">' +
+      (lista.length ? lista.map((r) => '<div class="card linkrow"><span class="ic">' + I.user + "</span><div><b>" + esc(r.nome) + "</b><small>" +
+        esc(r.incarichi && r.incarichi.length ? r.incarichi.join(" · ") : "Rappresentante degli studenti") + "</small></div></div>").join("")
+        : vuoto("Elenco non disponibile.")) +
+      "</div></section>" +
+      '<section class="section"><a class="btn" href="' + esc(R.fonte || PAGINA_RAPPRESENTANTI) + '" target="_blank" rel="noopener">' + I.ext + "Consiglio di Corso di Studi su unipa.it</a></section>" + piede();
   }
 
   function vistaTirocinio() {
-    const t = D.info.tirocinio || [];
+    const t = D.info.tirocinio || {};
     return testata("Guida e procedure", "Tirocinio", "#/esplora") +
       '<section class="section"><div class="list">' +
-      (t.length ? t.map((x) => '<div class="card"><h3 style="margin-top:0">' + esc(x.titolo) + '</h3><p style="white-space:pre-line">' + esc(x.testo) + "</p>" +
-        (x.link ? '<a class="btn" style="margin-top:10px" href="' + esc(x.link) + '" target="_blank" rel="noopener">' + I.ext + "Apri</a>" : "") + "</div>").join("")
-        : vuoto("Le informazioni sul tirocinio sono sulla pagina del corso di studi.")) +
-      '<a class="btn" href="' + PAGINA_TIROCINI + '" target="_blank" rel="noopener">' + I.ext + "Pagina del corso di studi</a>" +
+      (t.intro ? '<div class="card"><p>' + esc(t.intro) + "</p></div>" : "") +
+      (t.consigli && t.consigli.length ? '<div class="card"><h3 style="margin-top:0">Consigli</h3>' + t.consigli.map((c, i) => '<p style="margin:6px 0"><b>' + (i + 1) + ".</b> " + esc(c) + "</p>").join("") + "</div>" : "") +
+      (t.referenti && t.referenti.length ? '<div class="card"><h3 style="margin-top:0">Referenti tirocini e stage</h3>' + t.referenti.map((r) => '<p style="margin:4px 0">' + esc(r) + "</p>").join("") + "</div>" : "") +
+      (t.tutor_interni ? '<div class="card"><h3 style="margin-top:0">Tutor aziendali interni</h3><p>' + esc(t.tutor_interni) + "</p></div>" : "") +
+      (t.link || []).map((l) => '<a class="card linkrow" href="' + esc(l.url) + '" target="_blank" rel="noopener"><span class="ic">' + I.globe + "</span><div><b>" + esc(l.titolo) + '</b></div><span class="go">' + I.ext + "</span></a>").join("") +
+      (!t.intro ? '<a class="btn" href="' + PAGINA_TIROCINI + '" target="_blank" rel="noopener">' + I.ext + "Pagina del corso di studi</a>" : "") +
       "</div></section>" + piede();
   }
 
@@ -469,7 +468,7 @@
       case "docenti": html = vistaDocenti(); tab = "esplora"; break;
       case "docente": html = vistaDocente(parti[1]); tab = "esplora"; break;
       case "aule": html = vistaAule(); tab = "esplora"; break;
-      case "avvisi": html = vistaAvvisi(); tab = "esplora"; break;
+      case "social": case "avvisi": html = vistaSocial(); tab = "esplora"; break;
       case "rappresentanti": html = vistaRappresentanti(); tab = "esplora"; break;
       case "tirocinio": html = vistaTirocinio(); tab = "esplora"; break;
       default: html = vistaHome(); tab = "home";

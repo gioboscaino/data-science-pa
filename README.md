@@ -8,6 +8,6 @@ Indirizzo: https://gioboscaino.github.io/data-science-pa/
 
 - **Esami**: ogni lunedì la GitHub Action `Aggiorna esami` legge gli appelli dalle pagine ufficiali dei corsi 2467 e 2131 e aggiorna `data/esami.json`.
 - **Lezioni**: Offweb è protetto da Cloudflare e non risponde ai server. Le lezioni si leggono da un browser con `scripts/offweb_snippet.js` e si importano con `python scripts/importa_lezioni.py testo.txt`, che scrive `data/lezioni.json`.
-- **Docenti, aule, avvisi, link**: file in `data/` modificabili a mano.
+- **Docenti, aule, rappresentanti, tirocinio, social, link**: file in `data/` presi dal sito unipa.it e modificabili a mano.
 
 Created by Giovanni Boscaino
