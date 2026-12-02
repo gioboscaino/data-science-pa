@@ -1,136 +1,140 @@
 {
+ "fonte": "unipa.it, Cerca > Persone",
+ "aggiornato": "2026-12-02",
  "docenti": [
   {
-   "nome": "Prof. C. Di Maria",
-   "insegnamenti": [
-    "Python per Data Science (6 CFU) - 2° anno"
+   "nome": "Michele Tumminello",
+   "ruolo": "Professore ordinario (STAT-04/A)",
+   "email": "michele.tumminello@unipa.it",
+   "telefono": "+39 091 2389 5354",
+   "ricevimento": [
+    "Lunedì 14:00-16:00, studio al primo piano (ex DSSM)",
+    "Martedì 14:00-16:00, studio al primo piano (ex DSSM)"
    ],
-   "email": "",
-   "telefono": "",
-   "ufficio": "",
-   "ricevimento": ""
+   "pagina": "https://www.unipa.it/persone/docenti/t/michele.tumminello"
   },
   {
-   "nome": "Prof. D. Piacentino",
-   "insegnamenti": [
-    "Analisi Statistica dei Comportamenti Economici (6 CFU) - 3° anno"
+   "nome": "Antonella Plaia",
+   "ruolo": "Professoressa ordinaria (STAT-01/A)",
+   "email": "antonella.plaia@unipa.it",
+   "telefono": "+39 091 2389 5244",
+   "ricevimento": [
+    "Martedì 14:30-16:30 su Microsoft Teams, con prenotazione dal Portale Studenti"
    ],
-   "email": "",
-   "telefono": "",
-   "ufficio": "",
-   "ricevimento": ""
+   "pagina": "https://www.unipa.it/persone/docenti/p/antonella.plaia"
   },
   {
-   "nome": "Prof. E. Vassallo",
-   "insegnamenti": [
-    "Modelli e Previsioni di Serie Storiche Economiche (6 CFU) - mod. di Statistica Economica 2 C.I. - 3° anno"
+   "nome": "Mariangela Sciandra",
+   "ruolo": "Professoressa associata (STAT-01/A)",
+   "email": "mariangela.sciandra@unipa.it",
+   "telefono": "+39 091 2389 5235",
+   "ricevimento": [
+    "Mercoledì 12:00-14:00, DSEAS, secondo piano"
    ],
-   "email": "",
-   "telefono": "",
-   "ufficio": "",
-   "ricevimento": ""
+   "pagina": "https://www.unipa.it/persone/docenti/s/mariangela.sciandra"
   },
   {
-   "nome": "Prof. F. Di Salvo",
-   "insegnamenti": [
-    "Analisi delle Serie Spaziali e Temporali (6 CFU) - 3° anno"
-   ],
-   "email": "",
+   "nome": "Giampaolo Cervone",
+   "ruolo": "Docente a contratto",
+   "email": "giampaolo.cervone@unipa.it",
    "telefono": "",
-   "ufficio": "",
-   "ricevimento": ""
+   "ricevimento": [],
+   "pagina": "https://www.unipa.it/persone/docenti/c/giampaolo.cervone"
   },
   {
-   "nome": "Prof. G. Cervone",
-   "insegnamenti": [
-    "Programmazione e Basi di Dati (6 CFU) - 1° anno"
+   "nome": "Maria Francesca Cracolici",
+   "ruolo": "Professoressa ordinaria (STAT-02/A)",
+   "email": "mariafrancesca.cracolici@unipa.it",
+   "telefono": "+39 091 2389 5342",
+   "ricevimento": [
+    "Lunedì 15:00-16:30 online su Teams"
    ],
-   "email": "",
-   "telefono": "",
-   "ufficio": "",
-   "ricevimento": ""
+   "pagina": "https://www.unipa.it/persone/docenti/c/maria_francesca.cracolici"
   },
   {
-   "nome": "Prof. M. Attanasio",
-   "insegnamenti": [
-    "Statistica Sociale 2 (9 CFU) - 3° anno"
-   ],
-   "email": "",
+   "nome": "Chiara Di Maria",
+   "ruolo": "Ricercatrice (STAT-01/A)",
+   "email": "chiara.dimaria@unipa.it",
    "telefono": "",
-   "ufficio": "",
-   "ricevimento": ""
+   "ricevimento": [
+    "Martedì 10:00-12:00, stanza 222, secondo piano, Edificio 13",
+    "Giovedì 10:00-12:00, stanza 222, secondo piano, Edificio 13"
+   ],
+   "pagina": "https://www.unipa.it/persone/docenti/d/chiara.dimaria"
   },
   {
-   "nome": "Prof. M. Tumminello",
-   "insegnamenti": [
-    "Matematica (9 CFU) - 1° anno",
-    "Algebra Lineare (6 CFU) - 2° anno"
+   "nome": "Vito Muggeo",
+   "ruolo": "Professore ordinario (STAT-01/A)",
+   "email": "vito.muggeo@unipa.it",
+   "telefono": "+39 091 2389 5240",
+   "ricevimento": [
+    "Martedì 10:00-12:00, stanza 217, secondo piano"
    ],
-   "email": "",
-   "telefono": "",
-   "ufficio": "",
-   "ricevimento": ""
+   "pagina": "https://www.unipa.it/persone/docenti/m/vito.muggeo"
   },
   {
-   "nome": "Prof. O. Giambalvo",
-   "insegnamenti": [
-    "Statistica Sociale per la Misura delle Disuguaglianze (6 CFU) - 2° anno",
-    "Indagini Campionarie e Sondaggi Demoscopici (6 CFU) - 3° anno"
+   "nome": "Ornella Giambalvo",
+   "ruolo": "Professoressa ordinaria (STAT-03/B)",
+   "email": "ornella.giambalvo@unipa.it",
+   "telefono": "+39 091 2389 5346",
+   "ricevimento": [
+    "Martedì 10:00-12:00 e mercoledì 12:00-13:00",
+    "La prenotazione online è sospesa: per un appuntamento scrivere a ornella.giambalvo@unipa.it"
    ],
-   "email": "",
-   "telefono": "",
-   "ufficio": "",
-   "ricevimento": ""
+   "pagina": "https://www.unipa.it/persone/docenti/g/ornella.giambalvo"
   },
   {
-   "nome": "Prof. V. Genova",
-   "insegnamenti": [
-    "Statistica Sociale per la Misura delle Disuguaglianze (6 CFU) - 2° anno"
+   "nome": "Vincenzo Giuseppe Genova",
+   "ruolo": "Ricercatore (STAT-03/B)",
+   "email": "vincenzogiuseppe.genova@unipa.it",
+   "telefono": "+39 091 2389 5296",
+   "ricevimento": [
+    "Lunedì 15:00-17:00, studio 207, secondo piano",
+    "Meglio concordare giorno e ora via email"
    ],
-   "email": "",
-   "telefono": "",
-   "ufficio": "",
-   "ricevimento": ""
+   "pagina": "https://www.unipa.it/persone/docenti/g/vincenzogiuseppe.genova"
   },
   {
-   "nome": "Prof. V. Muggeo",
-   "insegnamenti": [
-    "Inferenza Statistica e Simulazioni (9 CFU) - 2° anno"
+   "nome": "Massimo Attanasio",
+   "ruolo": "Professore ordinario (STAT-03/B)",
+   "email": "massimo.attanasio@unipa.it",
+   "telefono": "+39 091 2389 5301",
+   "ricevimento": [
+    "Mercoledì 10:00-12:00, DSEAS, Edificio 13, studio 104"
    ],
-   "email": "",
-   "telefono": "",
-   "ufficio": "",
-   "ricevimento": ""
+   "pagina": "https://www.unipa.it/persone/docenti/a/massimo.attanasio"
   },
   {
-   "nome": "Prof.ssa A. Plaia",
-   "insegnamenti": [
-    "Statistica Esplorativa (6 CFU) - mod. di Statistica Esplorativa con Laboratorio C.I. - 1° anno"
+   "nome": "Francesca Di Salvo",
+   "ruolo": "Ricercatrice (STAT-01/A)",
+   "email": "francesca.disalvo@unipa.it",
+   "telefono": "+39 091 2389 5243",
+   "ricevimento": [
+    "Mercoledì 12:00-14:00, Dipartimento SEAS, su prenotazione via email"
    ],
-   "email": "",
-   "telefono": "",
-   "ufficio": "",
-   "ricevimento": ""
+   "pagina": "https://www.unipa.it/persone/docenti/d/francesca.disalvo"
   },
   {
-   "nome": "Prof.ssa M. Cracolici",
-   "insegnamenti": [
-    "Statistica Economica 1 (9 CFU) - 2° anno"
+   "nome": "Davide Piacentino",
+   "ruolo": "Professore ordinario (STAT-02/A)",
+   "email": "davide.piacentino@unipa.it",
+   "telefono": "+39 091 2389 5230",
+   "ricevimento": [
+    "Martedì 10:00-12:00, Edificio 13, secondo piano, stanza 85; contattare il docente via email"
    ],
-   "email": "",
-   "telefono": "",
-   "ufficio": "",
-   "ricevimento": ""
+   "pagina": "https://www.unipa.it/persone/docenti/p/davide.piacentino"
   },
   {
-   "nome": "Prof.ssa M. Sciandra",
-   "insegnamenti": [
-    "R per Data Science (6 CFU) - mod. di Statistica Esplorativa con Laboratorio C.I. - 1° anno"
+   "nome": "Erasmo Vassallo",
+   "ruolo": "Professore associato (STAT-02/A)",
+   "email": "erasmo.vassallo@unipa.it",
+   "telefono": "+39 091 2386 4709",
+   "ricevimento": [
+    "Martedì 10:00-11:00",
+    "Mercoledì 12:00-13:00",
+    "Venerdì 10:00-11:00"
    ],
-   "email": "",
-   "telefono": "",
-   "ufficio": "",
-   "ricevimento": ""
+   "pagina": "https://www.unipa.it/persone/docenti/v/erasmo.vassallo"
   }
  ]
 }

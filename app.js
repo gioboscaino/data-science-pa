@@ -281,7 +281,7 @@
 
   function vistaEsplora() {
     const voci = [
-      ["#/docenti", I.cap, "Docenti", "Insegnamenti e orari di lezione"],
+      ["#/docenti", I.cap, "Docenti", "Contatti, ricevimento e insegnamenti"],
       ["#/aule", I.pin, "Aule", "Edifici e laboratori"],
       ["#/esami", I.doc, "Esami", "Calendario appelli"],
       ["#/tirocinio", I.brief, "Tirocinio", "Guida e procedure"],
@@ -336,7 +336,7 @@
 
   function vistaDocenti() {
     const lista = elencoDocenti();
-    return testata("Uffici, contatti, insegnamenti", "Docenti", "#/esplora") +
+    return testata("Contatti, ricevimento, insegnamenti", "Docenti", "#/esplora") +
       '<section class="section"><div class="list">' +
       (lista.length ? lista.map((d) => '<a class="card linkrow" href="#/docente/' + slug(d.nome) + '"><span class="ic">' + I.user + "</span><div><b>" + esc(nomeDocente(d.nome)) + "</b><small>" +
         esc([...d.corsi.entries()].map(([c, v]) => c + " (" + v.anno + "° anno)").join(" · ")) + '</small></div><span class="go">' + I.right + "</span></a>").join("")
@@ -361,15 +361,20 @@
     }
     orario.sort((a, b) => a.g - b.g || a.l.inizio.localeCompare(b.l.inizio));
     const kv = [];
+    if (info.ruolo) kv.push(["Ruolo", esc(info.ruolo)]);
     if (info.email) kv.push(["Email", '<a href="mailto:' + esc(info.email) + '" style="color:var(--brand)">' + esc(info.email) + "</a>"]);
-    if (info.telefono) kv.push(["Telefono", '<a href="tel:' + esc(info.telefono) + '">' + esc(info.telefono) + "</a>"]);
+    if (info.telefono) kv.push(["Telefono", '<a href="tel:' + esc(info.telefono.replace(/\s/g, "")) + '" style="color:var(--brand)">' + esc(info.telefono) + "</a>"]);
     if (info.ufficio) kv.push(["Ufficio", esc(info.ufficio)]);
-    if (info.ricevimento) kv.push(["Ricevimento", esc(info.ricevimento)]);
+    const ric = Array.isArray(info.ricevimento) ? info.ricevimento : (info.ricevimento ? [info.ricevimento] : []);
     return testata("Docente", nomeDocente(d.nome), "#/docenti") +
       '<section class="section"><div class="section-head"><h2>Insegnamenti</h2></div><div class="list">' +
       [...d.corsi.entries()].map(([c, v]) => '<div class="card"><h3 style="margin-top:0">' + esc(c) + '</h3><div class="meta"><span>' + v.anno + "° anno</span>" + (v.cfu ? "<span>" + v.cfu + " CFU</span>" : "") + "</div></div>").join("") +
       "</div></section>" +
-      (kv.length ? '<section class="section"><div class="card"><dl class="kv">' + kv.map((x) => "<dt>" + x[0] + "</dt><dd>" + x[1] + "</dd>").join("") + "</dl></div></section>" : "") +
+      (kv.length ? '<section class="section"><div class="section-head"><h2>Contatti</h2></div><div class="card"><dl class="kv">' + kv.map((x) => "<dt>" + x[0] + "</dt><dd>" + x[1] + "</dd>").join("") + "</dl></div></section>" : "") +
+      '<section class="section"><div class="section-head"><h2>Ricevimento</h2></div><div class="list">' +
+      (ric.length ? '<div class="card">' + ric.map((r) => '<p style="margin:4px 0">' + esc(r) + "</p>").join("") + "</div>" : vuoto("Orari di ricevimento non indicati sul sito UniPa.")) +
+      (info.pagina ? '<a class="btn" href="' + esc(info.pagina) + '" target="_blank" rel="noopener">' + I.ext + "Scheda del docente su unipa.it (prenotazione ricevimento)</a>" : "") +
+      "</div></section>" +
       '<section class="section"><div class="section-head"><h2>Orario di lezione</h2></div><div class="list">' +
       (orario.length ? orario.map((o) => '<div class="card"><div class="row"><b>' + GIORNI[o.g] + " " + esc(o.l.inizio + "-" + o.l.fine) + "</b></div><p>" + esc(o.l.insegnamento) + '</p><div class="meta"><span>' + I.pin + esc(o.l.aula) + "</span></div></div>").join("")
         : vuoto("Nessuna lezione nelle prossime due settimane.")) +
