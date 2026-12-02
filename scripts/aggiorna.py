@@ -1,9 +1,8 @@
-"""Aggiorna lezioni ed esami del corso L-41 dalle pagine ufficiali Unipa.
+"""Aggiorna gli esami del corso L-41 dalle pagine ufficiali Unipa (gira su GitHub ogni lunedì).
 
 Uso: python scripts/aggiorna.py
-Scrive data/lezioni.json e data/esami.json. Se una fonte non risponde o cambia
-formato, il file corrispondente resta quello della volta precedente e lo script
-termina con errore, così GitHub manda una email.
+Scrive data/esami.json. Se la pagina non risponde o cambia formato, il file resta
+quello della volta precedente e lo script termina con errore, così GitHub manda una email.
 """
 
 import datetime as dt
@@ -196,28 +195,24 @@ def scrivi(nome, contenuto):
     (DATA / nome).write_text(json.dumps(contenuto, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
-def main():
-    errori = []
+def anni_dalle_lezioni():
     anni = {}
-    try:
-        lez = scarica_lezioni()
-        scrivi("lezioni.json", lez)
-        for l in lez["lezioni"]:
+    f = DATA / "lezioni.json"
+    if f.exists():
+        for l in json.loads(f.read_text(encoding="utf-8")).get("lezioni", []):
             anni.setdefault(l["insegnamento"].lower(), l["anno"])
-            if l["corso_integrato"]:
+            if l.get("corso_integrato"):
                 anni.setdefault(l["corso_integrato"].lower(), l["anno"])
-    except Exception as e:  # noqa: BLE001
-        errori.append(f"Lezioni: {e}")
-        vecchio = DATA / "lezioni.json"
-        if vecchio.exists():
-            for l in json.loads(vecchio.read_text(encoding="utf-8")).get("lezioni", []):
-                anni.setdefault(l["insegnamento"].lower(), l["anno"])
+    return anni
+
+
+def main():
+    # Le lezioni non si scaricano da qui: Offweb blocca le richieste dai server
+    # (protezione Cloudflare). Vengono lette dal browser e importate con importa_lezioni.py.
     try:
-        scrivi("esami.json", scarica_esami(anni))
+        scrivi("esami.json", scarica_esami(anni_dalle_lezioni()))
     except Exception as e:  # noqa: BLE001
-        errori.append(f"Esami: {e}")
-    if errori:
-        print("ERRORI:\n" + "\n".join(errori), file=sys.stderr)
+        print(f"ERRORE esami: {e}", file=sys.stderr)
         sys.exit(1)
 
 

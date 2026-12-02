@@ -1,4 +1,4 @@
-name: Aggiorna lezioni ed esami
+name: Aggiorna esami
 
 on:
   schedule:
@@ -29,7 +29,7 @@ jobs:
       - name: Installa le librerie
         run: pip install requests beautifulsoup4
 
-      - name: Scarica orari ed esami da Unipa
+      - name: Scarica il calendario esami da Unipa
         env:
           TZ: Europe/Rome
         run: python scripts/aggiorna.py
@@ -39,10 +39,10 @@ jobs:
         run: |
           git config user.name "aggiornamento-automatico"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/lezioni.json data/esami.json 2>/dev/null || true
+          for f in data/esami.json; do [ -f "$f" ] && git add "$f"; done
           if git diff --cached --quiet; then
             echo "Nessuna novità."
           else
-            git commit -m "Aggiornamento automatico di lezioni ed esami"
+            git commit -m "Aggiornamento automatico degli esami"
             git push
           fi

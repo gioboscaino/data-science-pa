@@ -1,0 +1,6220 @@
+{
+ "anno_accademico": "2026/2027",
+ "lezioni": [
+  {
+   "anno": 2,
+   "data": "2026-09-21",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-09-21",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-21",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-09-21",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-09-21",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-22",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-09-22",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-09-22",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-22",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-09-22",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-23",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-09-23",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-23",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-09-23",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-09-24",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-24",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-09-24",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-24",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-24",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-09-24",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-25",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-09-25",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-25",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-28",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-28",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-28",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-28",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-09-28",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-28",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-09-28",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-09-28",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-29",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-29",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-09-29",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-29",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-29",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-09-29",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-29",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-29",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-09-29",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-30",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-30",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-09-30",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-30",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-30",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-09-30",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-30",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-09-30",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-09-30",
+   "inizio": "14:00",
+   "fine": "16:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-09-30",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Programmazione e Basi di Dati",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Cervone"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-01",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Programmazione e Basi di Dati",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Cervone"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-01",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-01",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-01",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-01",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-01",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-01",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-01",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-01",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-01",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-02",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-02",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-02",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-02",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-02",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-02",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-05",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-05",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-05",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-05",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-05",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-05",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-05",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-05",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-06",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-06",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-06",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-06",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-06",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-06",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-06",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-06",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-06",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-07",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-07",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-07",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-07",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-07",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-07",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-07",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-07",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-07",
+   "inizio": "14:00",
+   "fine": "16:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-08",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-08",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-08",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-08",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-08",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-08",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-08",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-08",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-08",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-08",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Programmazione e Basi di Dati",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Cervone"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-09",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-09",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-09",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-09",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-09",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-09",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-12",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-12",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-12",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-12",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-12",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-12",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-12",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-13",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-13",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-13",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-13",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-13",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-13",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-13",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-13",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-13",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-14",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-14",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-14",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-14",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-14",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-14",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-14",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-14",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-14",
+   "inizio": "14:00",
+   "fine": "16:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-14",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Programmazione e Basi di Dati",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Cervone"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-15",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Programmazione e Basi di Dati",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Cervone"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-15",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-15",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-15",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-15",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-15",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-15",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-15",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-15",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-15",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-16",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-16",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-16",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-16",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-16",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-16",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-19",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-19",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-19",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-19",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-19",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-19",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-19",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-19",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-20",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-20",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-20",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-20",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-20",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-20",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-20",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-20",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-21",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-21",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-21",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-21",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-21",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-21",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-21",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-21",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-21",
+   "inizio": "14:00",
+   "fine": "16:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-21",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Programmazione e Basi di Dati",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Cervone"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-22",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Programmazione e Basi di Dati",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Cervone"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-22",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-22",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-22",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-22",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-22",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-22",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-22",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-22",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-22",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-22",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-23",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-23",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-23",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-23",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-23",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-23",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-26",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-26",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-26",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-26",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-26",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-26",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-26",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-26",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-27",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-27",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-27",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-27",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-27",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-27",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-27",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-27",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-27",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-28",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-28",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-28",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-28",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-28",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-28",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-28",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-28",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-28",
+   "inizio": "14:00",
+   "fine": "16:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-28",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Programmazione e Basi di Dati",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Cervone"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-29",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Programmazione e Basi di Dati",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Cervone"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-29",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-29",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-29",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-29",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-29",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-29",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-10-29",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-29",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-29",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-29",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-30",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-30",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-30",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-10-30",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-10-30",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-02",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-02",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-02",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-02",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-02",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-02",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-02",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-02",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-03",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-03",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-03",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-03",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-03",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-03",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-03",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-03",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-04",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-04",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-04",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-04",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-04",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-04",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-04",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-04",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-04",
+   "inizio": "14:00",
+   "fine": "16:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-04",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Programmazione e Basi di Dati",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Cervone"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-05",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Programmazione e Basi di Dati",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Cervone"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-05",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-05",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-05",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-05",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-05",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-05",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-05",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-05",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-05",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-05",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-06",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-06",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-06",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-06",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-06",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-06",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-18",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-18",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-18",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-18",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-18",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-18",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-18",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-18",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-18",
+   "inizio": "14:00",
+   "fine": "16:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-18",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Programmazione e Basi di Dati",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Cervone"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-19",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Programmazione e Basi di Dati",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Cervone"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-19",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-19",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-19",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-19",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "V. Genova"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-19",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-19",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-19",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-19",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-19",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-20",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-20",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-20",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-20",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-23",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-23",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-23",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-23",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-23",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-23",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-23",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-24",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-24",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-24",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-24",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-24",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-24",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Colletti"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-24",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-24",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-24",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-24",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-25",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-25",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-25",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-25",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-25",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-25",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-25",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-25",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-25",
+   "inizio": "14:00",
+   "fine": "16:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-25",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Programmazione e Basi di Dati",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Cervone"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-26",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Programmazione e Basi di Dati",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Cervone"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-26",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-26",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-26",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-26",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-26",
+   "inizio": "10:00",
+   "fine": "11:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-26",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-26",
+   "inizio": "11:00",
+   "fine": "13:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-26",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-26",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-26",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-27",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-27",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-27",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-27",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-27",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-27",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-30",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-30",
+   "inizio": "09:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-11-30",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-30",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-30",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-11-30",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-30",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-11-30",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-01",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-01",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-01",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-01",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-01",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-01",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-01",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-01",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-01",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-02",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-02",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-02",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-02",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-02",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-02",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-02",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-02",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-02",
+   "inizio": "14:00",
+   "fine": "17:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-02",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Programmazione e Basi di Dati",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Cervone"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-03",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Programmazione e Basi di Dati",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Cervone"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-03",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-03",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-03",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-03",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-03",
+   "inizio": "10:00",
+   "fine": "13:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-03",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-03",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-03",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-03",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-04",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-04",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-04",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-04",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-04",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-04",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-07",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-07",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-07",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-07",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-07",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-07",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-07",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-09",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-09",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-09",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-09",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-09",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-09",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-09",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-09",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-09",
+   "inizio": "14:00",
+   "fine": "17:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-09",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Programmazione e Basi di Dati",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Cervone"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-10",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Programmazione e Basi di Dati",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Cervone"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-10",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-10",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-10",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-10",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-10",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-10",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-10",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-10",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-11",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-11",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-11",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-11",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-11",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-11",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-14",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-14",
+   "inizio": "09:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-14",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-14",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-14",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula 6 - Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-14",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-14",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-14",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-15",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-15",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-15",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-15",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-15",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-15",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-15",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-15",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-15",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-16",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-16",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-16",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-16",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-16",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-16",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-16",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-16",
+   "inizio": "14:00",
+   "fine": "17:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-16",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Programmazione e Basi di Dati",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Cervone"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-17",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Programmazione e Basi di Dati",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Cervone"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-17",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-17",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-17",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-17",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-17",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-17",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-17",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-17",
+   "inizio": "12:00",
+   "fine": "15:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-18",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-18",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-18",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-18",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Analisi delle Serie Spaziali e Temporali",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "F. Di Salvo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-18",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Python per Data Science",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "C. Di Maria"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-18",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-21",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-21",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 2 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-21",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-21",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-21",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-21",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-21",
+   "inizio": "15:00",
+   "fine": "18:00",
+   "insegnamento": "Analisi Statistica dei Comportamenti Economici",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "D. Piacentino"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-22",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "R per Data Science",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "M. Sciandra"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-22",
+   "inizio": "08:00",
+   "fine": "10:00",
+   "insegnamento": "Algebra Lineare",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-22",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Esplorativa",
+   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
+   "cfu": 6,
+   "docenti": [
+    "A. Plaia"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-22",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Inferenza Statistica e Simulazioni",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "V. Muggeo"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-22",
+   "inizio": "10:00",
+   "fine": "12:00",
+   "insegnamento": "Statistica Sociale 2",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Attanasio"
+   ],
+   "aula": "Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-22",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Matematica",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Tumminello"
+   ],
+   "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-22",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Economica 1",
+   "corso_integrato": null,
+   "cfu": 9,
+   "docenti": [
+    "M. Cracolici"
+   ],
+   "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 3,
+   "data": "2026-12-22",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Modelli e Previsioni di Serie Storiche Economiche",
+   "corso_integrato": "Statistica Economica 2 C.I.",
+   "cfu": 6,
+   "docenti": [
+    "E. Vassallo"
+   ],
+   "aula": "Aula Informatica - E.13"
+  }
+ ],
+ "aggiornato": "2026-12-02 12:22"
+}
