@@ -75,13 +75,39 @@ def leggi_titolo_lezione(t):
     return titolo(nome), cfu, docenti, corso_integrato
 
 
+BROWSER = {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "it-IT,it;q=0.9,en;q=0.8",
+}
+OFFWEB_HOSTS = [
+    "https://offertaformativa.unipa.it/offweb/public/aula/weekCalendar.seam",
+    OFFWEB,
+]
+
+
+def pagina_offweb(sessione, params):
+    ultimo = None
+    for url in OFFWEB_HOSTS:
+        try:
+            sessione.get(url, headers=BROWSER, timeout=60)  # apre la sessione (cookie)
+            r = sessione.get(url, params=params, headers=BROWSER, timeout=60)
+            print(f"  {url.split('/')[2]} -> {r.status_code}")
+            if r.ok and "var events" in r.text:
+                return r.text
+            ultimo = f"HTTP {r.status_code}"
+        except requests.RequestException as e:
+            ultimo = str(e)
+    raise RuntimeError(f"Offweb non raggiungibile ({ultimo})")
+
+
 def scarica_lezioni():
     aa = anno_accademico(dt.date.today())
     lezioni = []
+    sessione = requests.Session()
     for anno, (cc, aci) in CORSI_LEZIONI.items():
-        r = requests.get(OFFWEB, params={"aa": aa, "cc": cc, "aci": aci}, headers=HEADERS, timeout=60)
-        r.raise_for_status()
-        m = re.search(r"var events = (\{.*?\});\s*\n", r.text, re.S)
+        html = pagina_offweb(sessione, {"aa": aa, "cc": cc, "aci": aci})
+        m = re.search(r"var events = (\{.*?\});\s*\n", html, re.S)
         if not m:
             raise RuntimeError(f"Offweb: elenco lezioni non trovato (corso {cc}, anno {aci})")
         eventi = json.loads(m.group(1))["result"]
