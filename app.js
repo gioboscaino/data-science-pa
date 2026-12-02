@@ -220,7 +220,7 @@
       '<a class="tile" href="#/rappresentanti"><span class="ic">' + I.people + "</span>Rappr.</a>" +
       "</div>" +
       '<section class="section"><div class="section-head"><h2>Link utili</h2></div><div class="list">' +
-      links.map((l) => '<a class="card linkrow" href="' + esc(l.url) + '" target="_blank" rel="noopener"><span class="ic">' + I.globe + "</span><div><b>" + esc(l.titolo) + "</b><small>" + esc(l.url.replace(/^https?:\/\/(www\.)?/, "")) + '</small></div><span class="go">' + I.ext + "</span></a>").join("") +
+      links.map((l) => '<a class="card linkrow" href="' + esc(l.url) + '" target="_blank" rel="noopener"><span class="ic">' + I.globe + "</span><div><b>" + esc(l.titolo) + "</b>" + (l.nascondi_url ? "" : "<small>" + esc(l.url.replace(/^https?:\/\/(www\.)?/, "")) + "</small>") + '</div><span class="go">' + I.ext + "</span></a>").join("") +
       "</div></section>" + piede();
   }
 

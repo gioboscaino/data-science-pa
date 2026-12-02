@@ -1,16 +1,17 @@
 {
  "link_utili": [
   {
-   "titolo": "App della magistrale LM-82 e LM-Data",
-   "url": "https://gioboscaino.github.io/data-science-pa-lm82/"
-  },
-  {
    "titolo": "Dipartimento SEAS",
    "url": "https://seas.unipa.it"
   },
   {
    "titolo": "Università di Palermo",
    "url": "https://www.unipa.it"
+  },
+  {
+   "titolo": "App della magistrale LM-82 e LM-Data",
+   "url": "https://gioboscaino.github.io/data-science-pa-lm82/",
+   "nascondi_url": true
   }
  ],
  "social": [
