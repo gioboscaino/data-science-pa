@@ -114,6 +114,13 @@
   }
   const slug = (s) => (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
+  // 1° e 2° anno: corso 2467; 3° anno: corso 2131 (vecchio ordinamento, tutti i suoi appelli)
+  function esameDellAnno(e, anno) {
+    if (anno === 0) return true;
+    if (anno === 3) return e.corso === "2131";
+    return e.corso !== "2131" && (e.anno === anno || e.anno == null);
+  }
+
   function prossimaLezione(anno) {
     const t = iso(oggi()), h = ora();
     return D.lezioni.find((l) => l.anno === anno && (l.data > t || (l.data === t && l.fine > h))) || null;
@@ -157,7 +164,7 @@
     const pren = e.prenotazione_dal && e.prenotazione_al ? dataBreve(e.prenotazione_dal) + " – " + dataBreve(e.prenotazione_al) : "";
     return '<div class="card">' +
       '<div class="row"><span class="tag">' + esc(e.sessione || "Appello") + "</span>" +
-      '<span class="date">' + (e.anno ? e.anno + "° anno" : "") + "</span></div>" +
+      '<span class="date">' + (e.anno ? e.anno + "° anno" : e.corso === "2131" ? "Corso 2131" : "") + "</span></div>" +
       "<h3>" + esc(e.insegnamento) + (e.cfu ? ' <span class="date">· ' + e.cfu + " CFU</span>" : "") + "</h3>" +
       '<div class="meta"><span>' + I.cal + esc(dataLunga(e.data)) + (e.ora ? ", ore " + esc(e.ora) : "") + "</span></div>" +
       '<div class="meta">' + (e.aula ? "<span>" + I.pin + esc(e.aula) + "</span>" : "") +
@@ -197,7 +204,7 @@
     }
 
     const t = iso(oggi());
-    const esami = D.esami.filter((e) => e.data >= t && (e.anno === anno || e.anno == null)).slice(0, 3);
+    const esami = D.esami.filter((e) => e.data >= t && esameDellAnno(e, anno)).slice(0, 3);
     const avvisi = D.avvisi.slice().sort((a, b) => (b.pinned - a.pinned) || (b.data || "").localeCompare(a.data || "")).slice(0, 3);
     const tel = D.info.telefono;
     const links = (D.info.link_utili || []);
@@ -295,7 +302,7 @@
     const q = statoEsami.q.toLowerCase();
     const lista = D.esami.filter((e) =>
       (statoEsami.passati || e.data >= t) &&
-      (statoEsami.anno === 0 || e.anno === statoEsami.anno || (e.anno == null && statoEsami.anno !== 3)) &&
+      esameDellAnno(e, statoEsami.anno) &&
       (!q || (e.insegnamento + " " + e.presidente).toLowerCase().includes(q)));
     let corpo = "", mese = "";
     for (const e of lista) {

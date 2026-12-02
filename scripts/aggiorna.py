@@ -166,10 +166,9 @@ def scarica_esami(anni_per_insegnamento):
                     continue
                 pren = re.findall(r"\d{2}/\d{2}/\d{4}", vals[1])
                 iso = lambda s: f"{s[6:10]}-{s[3:5]}-{s[0:2]}"
-                if cc == "2131":
-                    anno = 3
-                else:
-                    anno = anni_per_insegnamento.get(nome.lower())
+                anno = anni_per_insegnamento.get(nome.lower())
+                if cc == "2131" and anno != 3:
+                    anno = None  # esami del vecchio ordinamento 2131, non solo del 3° anno
                 esami.append({
                     "corso": cc,
                     "anno": anno,
