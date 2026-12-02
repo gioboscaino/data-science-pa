@@ -37,6 +37,7 @@
     tg: '<svg viewBox="0 0 24 24"><path d="M21 4 3 11l6 2 2 6 3-4 5 4z"/><path d="m9 13 8-6"/></svg>',
     lin: '<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>',
     share: '<svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8.2 10.8 7.6-3.6M8.2 13.2l7.6 3.6"/></svg>',
+    org: '<svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-2h12v2"/></svg>',
     mail: '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
   };
 
@@ -54,7 +55,7 @@
   };
 
   /* ---------- dati ---------- */
-  const D = { lezioni: [], esami: [], docenti: [], aule: [], rappresentanti: {}, info: {}, agg: {} };
+  const D = { lezioni: [], esami: [], docenti: [], aule: [], rappresentanti: {}, organigramma: {}, info: {}, agg: {} };
 
   async function carica(nome) {
     try {
@@ -65,14 +66,15 @@
   }
 
   async function caricaTutto() {
-    const [lez, esa, doc, aul, rap, info] = await Promise.all(
-      ["lezioni", "esami", "docenti", "aule", "rappresentanti", "info"].map(carica));
+    const [lez, esa, doc, aul, rap, org, info] = await Promise.all(
+      ["lezioni", "esami", "docenti", "aule", "rappresentanti", "organigramma", "info"].map(carica));
     D.lezioni = (lez && lez.lezioni) || [];
     D.annoAccademico = lez && lez.anno_accademico;
     D.esami = (esa && esa.esami) || [];
     D.docenti = (doc && doc.docenti) || [];
     D.aule = (aul && aul.aule) || [];
     D.rappresentanti = rap || {};
+    D.organigramma = org || {};
     D.info = info || {};
     D.agg = { lezioni: lez && lez.aggiornato, esami: esa && esa.aggiornato };
   }
@@ -273,6 +275,7 @@
       ["#/aule", I.pin, "Aule", "Edifici e laboratori"],
       ["#/esami", I.doc, "Esami", "Calendario appelli"],
       ["#/tirocinio", I.brief, "Tirocinio", "Guida e procedure"],
+      ["#/organigramma", I.org, "Organigramma", "Coordinamento, commissioni e referenti"],
       ["#/rappresentanti", I.people, "Rappresentanti", "Gli studenti nel Consiglio di Corso"],
       ["#/social", I.share, "Social", "Instagram, Telegram e LinkedIn"],
     ];
@@ -405,6 +408,25 @@
       "</div></section>" + piede();
   }
 
+  function vistaOrganigramma() {
+    const O = D.organigramma || {};
+    const docenti = new Set(D.docenti.map((d) => d.nome));
+    const persona = (p) => {
+      const nome = p.replace(/\s*\(.*\)\s*$/, "");
+      const extra = p.slice(nome.length).trim();
+      return docenti.has(nome) ? '<a href="#/docente/' + slug(nome) + '" style="color:var(--brand);font-weight:600">' + esc(nome) + "</a>" + (extra ? " " + esc(extra) : "") : esc(p);
+    };
+    return testata("Consiglio di Corso di Studi", "Organigramma", "#/esplora") +
+      '<section class="section"><div class="list">' +
+      (O.voci || []).map((v) => '<div class="card"><div class="ci" style="font-size:12.5px;font-weight:700;color:var(--brand);text-transform:uppercase;letter-spacing:.03em">' + esc(v.funzione) + "</div>" +
+        (v.persone || []).map((p) => '<p style="margin:4px 0;color:var(--ink)">' + persona(p) + "</p>").join("") +
+        (v.email ? '<p style="margin:4px 0"><a href="mailto:' + esc(v.email) + '" style="color:var(--brand);font-weight:600">' + esc(v.email) + "</a></p>" : "") +
+        (v.nota ? '<p style="margin-top:4px;font-size:12.5px;color:var(--ink-3)">' + esc(v.nota) + "</p>" : "") + "</div>").join("") +
+      (O.voci && O.voci.length ? "" : vuoto("Organigramma non disponibile.")) +
+      "</div></section>" +
+      '<section class="section"><a class="btn" href="' + esc(O.fonte || "") + '" target="_blank" rel="noopener">' + I.ext + "Consiglio di Corso di Studi su unipa.it</a></section>" + piede();
+  }
+
   function vistaRappresentanti() {
     const R = D.rappresentanti || {};
     const lista = R.rappresentanti || [];
@@ -469,6 +491,7 @@
       case "docente": html = vistaDocente(parti[1]); tab = "esplora"; break;
       case "aule": html = vistaAule(); tab = "esplora"; break;
       case "social": case "avvisi": html = vistaSocial(); tab = "esplora"; break;
+      case "organigramma": html = vistaOrganigramma(); tab = "esplora"; break;
       case "rappresentanti": html = vistaRappresentanti(); tab = "esplora"; break;
       case "tirocinio": html = vistaTirocinio(); tab = "esplora"; break;
       default: html = vistaHome(); tab = "home";
