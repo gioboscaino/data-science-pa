@@ -149,7 +149,13 @@
     aula3: "Aula III, piano terra",
     p1_aula2: "Aula II, primo piano",
     p1_aula5: "Aula 5, primo piano",
-    p2_seas: "Aula Informatica ex DSSM, secondo piano"
+    p2_seas: "Aula Informatica ex DSSM, secondo piano",
+    p1_aula4: "Aula IV, primo piano",
+    p1_seas: "Auletta SEAS 1, primo piano",
+    p2_mineo: "Aula Mineo, secondo piano",
+    p3_seas3: "Auletta SEAS 3, terzo piano",
+    p4_b132: "Aula SEAS IV, quarto piano",
+    p5_seas5: "Auletta SEAS 5, quinto piano"
   };
   function locMappa(nome) {
     const n = String(nome || "").toLowerCase().replace(/\s+/g, " ");
@@ -163,6 +169,12 @@
     if (/^aula 2\b/.test(n)) return "p1_aula2";
     if (/^aula 1\b/.test(n)) return "aula1";
     if (/^aula 3\b/.test(n)) return "aula3";
+    if (/^aula 4\b/.test(n)) return "p1_aula4";
+    if (/mineo/.test(n)) return "p2_mineo";
+    if (/^aula seas 1\b/.test(n)) return "p1_seas";
+    if (/^aula seas 3\b/.test(n)) return "p3_seas3";
+    if (/^aula seas 4\b/.test(n)) return "p4_b132";
+    if (/^aula seas 5\b/.test(n)) return "p5_seas5";
     return "";
   }
   function aulaMeta(nome) {
