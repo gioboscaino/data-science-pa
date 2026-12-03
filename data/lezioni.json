@@ -4932,7 +4932,7 @@
    "anno": 2,
    "data": "2026-12-03",
    "inizio": "10:00",
-   "fine": "13:00",
+   "fine": "12:00",
    "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
    "corso_integrato": null,
    "cfu": 6,
@@ -4979,6 +4979,19 @@
     "M. Cracolici"
    ],
    "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-03",
+   "inizio": "12:00",
+   "fine": "13:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Aula Informatica ex DSSM - E.13"
   },
   {
    "anno": 3,
@@ -5228,19 +5241,6 @@
    "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
   },
   {
-   "anno": 3,
-   "data": "2026-12-09",
-   "inizio": "10:00",
-   "fine": "12:00",
-   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
-   "corso_integrato": null,
-   "cfu": 6,
-   "docenti": [
-    "O. Giambalvo"
-   ],
-   "aula": "Aula Informatica - E.13"
-  },
-  {
    "anno": 1,
    "data": "2026-12-09",
    "inizio": "12:00",
@@ -5317,19 +5317,6 @@
     "C. Di Maria"
    ],
    "aula": "Nuova Aula Informatica - E.13"
-  },
-  {
-   "anno": 3,
-   "data": "2026-12-10",
-   "inizio": "08:00",
-   "fine": "10:00",
-   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
-   "corso_integrato": null,
-   "cfu": 6,
-   "docenti": [
-    "O. Giambalvo"
-   ],
-   "aula": "Aula Informatica ex DSSM - E.13"
   },
   {
    "anno": 1,
@@ -5618,19 +5605,6 @@
    "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
   },
   {
-   "anno": 3,
-   "data": "2026-12-15",
-   "inizio": "08:00",
-   "fine": "10:00",
-   "insegnamento": "Indagini Campionarie e Sondaggi Demoscopici",
-   "corso_integrato": null,
-   "cfu": 6,
-   "docenti": [
-    "O. Giambalvo"
-   ],
-   "aula": "Aula Informatica - E.13"
-  },
-  {
    "anno": 1,
    "data": "2026-12-15",
    "inizio": "10:00",
@@ -5694,6 +5668,19 @@
     "M. Cracolici"
    ],
    "aula": "Aula B -1 - E.13"
+  },
+  {
+   "anno": 2,
+   "data": "2026-12-15",
+   "inizio": "12:00",
+   "fine": "14:00",
+   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "O. Giambalvo"
+   ],
+   "aula": "Nuova Aula Informatica - E.13"
   },
   {
    "anno": 3,
@@ -6062,19 +6049,6 @@
   {
    "anno": 2,
    "data": "2026-12-21",
-   "inizio": "10:00",
-   "fine": "12:00",
-   "insegnamento": "Statistica Sociale per la Misura delle Disuguaglianze",
-   "corso_integrato": null,
-   "cfu": 6,
-   "docenti": [
-    "O. Giambalvo"
-   ],
-   "aula": "Aula Informatica ex DSSM - E.13"
-  },
-  {
-   "anno": 2,
-   "data": "2026-12-21",
    "inizio": "12:00",
    "fine": "14:00",
    "insegnamento": "Statistica Economica 1",
@@ -6216,5 +6190,5 @@
    "aula": "Aula Informatica - E.13"
   }
  ],
- "aggiornato": "2026-12-02 12:22"
+ "aggiornato": "2026-12-03 22:05"
 }
