@@ -404,8 +404,8 @@ function paint(){
  document.querySelectorAll('#fl button').forEach(b=>{const n=cnt[b.dataset.f]||0;b.classList.toggle('has',n>0);b.dataset.n=n||''});
  if(s&&!cnt[floor]){const f=Object.keys(cnt)[0];if(f){setFloor(f);return}}
  if(s&&s!==lastQ){const m=ALL.filter(r=>on.has(r[3])&&txt(r).includes(s)&&r[3]!=='corr');if(m.length===1&&m[0][0]!==sel){lastQ=s;pick(m[0][0]);focusRoom(m[0][0]);return}}
- const vis=(s?ALL:ALL.filter(r=>r[8]===floor)).filter(r=>on.has(r[3])&&(!s||txt(r).includes(s)));const V=new Set(vis.map(r=>r[0]));
- svg.querySelectorAll('[data-id]').forEach(g=>{const id=g.dataset.id;g.classList.toggle('dim',!V.has(id));g.classList.toggle('hit',!!s&&V.has(id));g.classList.toggle('sel',id===sel&&mode==='3d')});
+ const vis=(s?ALL:ALL.filter(r=>r[8]===floor)).filter(r=>on.has(r[3])&&(!s||txt(r).includes(s)));const V=new Set(vis.map(r=>r[0]));const ON=new Set(ALL.filter(r=>on.has(r[3])).map(r=>r[0]));
+ svg.querySelectorAll('[data-id]').forEach(g=>{const id=g.dataset.id;g.classList.toggle('dim',!ON.has(id));g.classList.toggle('hit',!!s&&V.has(id));g.classList.toggle('sel',id===sel&&mode==='3d')});
  svg.querySelectorAll('.r').forEach(g=>{if(mode==='2d')g.querySelector('.top').setAttribute('stroke-width',g.dataset.id===sel?4:1.2)});
  ls.innerHTML=vis.filter(r=>r[3]!=='corr'||s).map(r=>{const d=D[r[0]]||{};const w=d.w||OCC[r[0]];return `<button data-id="${r[0]}">${esc(r[1])}${w?` <small>· ${esc(w)}</small>`:''}${s?` <small>· ${FL[r[8]][0]}</small>`:''}</button>`}).join('')||'<p class="note">Nessun locale trovato.</p>';
  pinSel();

@@ -185,8 +185,8 @@
   }
   function vistaMappa(id) {
     const nome = LOCALI[id];
-    return '<header class="top"><a class="back" href="#/aule" data-indietro aria-label="Indietro">' + I.left + "</a>" +
-      '<div><div class="eyebrow">Mappa dSEAS</div><h1>' + esc(nome ? nome.split(",")[0] : "Il dipartimento") + "</h1></div></header>" +
+    return '<header class="top"><a class="back" href="#/esplora" data-indietro aria-label="Indietro">' + I.left + "</a>" +
+      '<div><div class="eyebrow">' + (nome ? "Mappa del dSEAS" : "Aule e Uffici del Dipartimento") + "</div><h1>" + esc(nome ? nome.split(",")[0] : "Mappa del dSEAS") + "</h1></div></header>" +
       (nome ? '<p class="mappa-dove">' + esc(nome) + "</p>" : "") +
       '<iframe class="mappa" src="mappa.html' + (nome ? "#l-" + id : "") + '" title="Mappa del dipartimento" loading="eager"></iframe>';
   }
@@ -325,8 +325,7 @@
   function vistaEsplora() {
     const voci = [
       ["#/docenti", I.cap, "Docenti", "Contatti, ricevimento e insegnamenti"],
-      ["#/aule", I.pin, "Aule", "Edifici e laboratori"],
-      ["#/mappa", I.pin, "Mappa dSEAS", "Piani, aule e studi dei docenti"],
+      ["#/mappa", I.pin, "Mappa del dSEAS", "Aule e Uffici del Dipartimento"],
       ["#/esami", I.doc, "Esami", "Calendario appelli"],
       ["#/tirocinio", I.brief, "Tirocinio", "Guida e procedure"],
       ["#/organigramma", I.org, "Organigramma", "Coordinamento, commissioni e referenti"],
