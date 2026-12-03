@@ -134,3 +134,8 @@ a.card:active, button.card:active { background: var(--brand-softer); }
 .tabbar a.on svg { fill: var(--brand-soft); }
 
 .avviso { margin: 12px 20px 0; padding: 10px 12px; border-radius: 12px; background: var(--brand-softer); color: var(--ink-2); font-size: 12.5px; line-height: 1.45; }
+
+/* mappa dSEAS */
+.meta a.aula-map { display: inline-flex; align-items: center; gap: 6px; color: var(--brand); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.mappa-dove { margin: 0; padding: 12px 20px 10px; color: var(--ink-2); font-size: 14px; }
+iframe.mappa { display: block; width: calc(100% - 24px); margin: 0 12px; height: calc(100dvh - 190px); min-height: 460px; border: 0; border-radius: 16px; background: #eef3f6; }

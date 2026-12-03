@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="it" data-mode="light">
+<head>
+<script>try{if(localStorage.getItem("mappaTema")==="dark")document.documentElement.dataset.mode="dark"}catch(e){}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mappa piano terra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: amichevole e chiaro, come una mappa illustrata per matricole
+   IDEA: il plastico isometrico del piano terra, alla Icograms
+   PICTURE: blocchi 3D color pastello, giardini con alberi, portici con colonne
+   COLOUR and TYPE: prato tenue, pastelli per tipo di locale, pareti in ombra; Nunito
+   LAYOUT: titolo, ricerca e filtri, plastico grande, scheda del locale a lato */
+:root{color-scheme:light dark;
+--bg:light-dark(#eef3f6,#141a21);--ink:light-dark(#22303c,#e8eef3);--mute:light-dark(#5d6b78,#9fb0bf);
+--card:light-dark(#ffffff,#1c242d);--edge:light-dark(#d6e0e7,#2d3945);
+--ground:light-dark(#d8ead0,#2b3d2f);--ground2:light-dark(#b9d4ae,#22322a);--floor:light-dark(#f4efe4,#3a3f46);
+--aula:#7ea6dc;--studio:#f3c56b;--uff:#ee9a9a;--serv:#c3cad3;--scala:#f4de72;--sala:#78ccbf;--corr:light-dark(#f7f1e3,#474d56);--verde:#a9d98a;
+--acc:#e2513a}
+html[data-mode=light],html[data-mode=light][data-theme]{color-scheme:light!important}html[data-mode=dark],html[data-mode=dark][data-theme]{color-scheme:dark!important}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,40px) max(4vw,14px)}
+header h1{font-size:clamp(28px,4vw,44px);line-height:1.05;margin:0 0 6px;font-weight:800;text-wrap:balance}
+header p{margin:0;color:var(--mute);max-width:70ch}
+.top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.sw{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 12px;border:1px solid var(--edge);border-radius:22px;background:var(--card);color:var(--mute);cursor:pointer}
+.sw svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sw .tr{width:40px;height:22px;border-radius:11px;background:var(--edge);position:relative;transition:background .2s}
+.sw .kn{position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:transform .2s}
+.sw[aria-checked=true] .tr{background:var(--acc)}.sw[aria-checked=true] .kn{transform:translateX(18px)}
+.sw[aria-checked=false] .sun,.sw[aria-checked=true] .moon{color:var(--ink)}
+.emb header.band{padding-top:12px;padding-bottom:12px}.emb header h1{font-size:22px}.emb header p{display:none}.emb .map{max-height:70vh}
+.pinb{animation:bob 1.4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-7px)}}
+@media(prefers-reduced-motion:reduce){.pinb{animation:none}}
+@media(prefers-reduced-motion:reduce){.sw .tr,.sw .kn{transition:none}}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+.tools input{font:inherit;font-size:16px;padding:10px 14px;min-height:44px;border:1px solid var(--edge);border-radius:12px;background:var(--card);color:var(--ink);flex:1 1 240px;max-width:360px}
+.chip{font:inherit;font-size:15px;font-weight:700;min-height:44px;padding:8px 14px;border-radius:22px;border:1px solid var(--edge);background:var(--card);color:var(--ink);cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.chip i{width:14px;height:14px;border-radius:4px;display:inline-block}
+.chip[aria-pressed=false]{opacity:.45}
+.seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--edge);border-radius:12px;overflow:hidden;background:var(--card)}
+.seg button{font:inherit;font-weight:700;min-height:44px;padding:8px 16px;border:0;background:none;color:var(--ink);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--card)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+svg [data-id]:focus{outline:none}.r:focus-visible .top{stroke:var(--acc);stroke-width:3}
+.wrap{display:block}
+.map{position:relative;background:radial-gradient(120% 90% at 50% 40%,var(--card),var(--bg));border:1px solid var(--edge);border-radius:18px;overflow:hidden}
+#m{display:block;width:100%;height:clamp(380px,72vh,860px);touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab}
+#m.drag{cursor:grabbing}
+.zm{position:absolute;right:12px;top:12px;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--edge);border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(20,40,60,.12)}
+.zm button{width:44px;height:44px;border:0;border-top:1px solid var(--edge);background:none;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.zm button:first-child{border-top:0}.zm button:disabled{opacity:.35;cursor:default}.zm svg{width:20px;height:20px;stroke:currentColor;stroke-width:2.2;fill:none;stroke-linecap:round}
+.hint{font-size:13px;color:var(--mute);margin:8px 2px 0}
+[data-id]{cursor:pointer}
+.r{transition:opacity .25s,transform .25s}
+.r.dim,.lb.dim{opacity:.15}
+.r.sel{transform:translateY(-10px)}
+.m3 .r.hit,.m3 .lb.hit{transform:translateY(-7px)}
+.r.hit .top{animation:pulse 1.3s ease-in-out infinite}
+@keyframes pulse{50%{stroke-width:7;stroke-opacity:.45}}
+.seg button.has{box-shadow:inset 0 0 0 3px var(--acc)}
+.seg button.has::after{content:attr(data-n);margin-left:8px;background:var(--acc);color:#fff;border-radius:10px;padding:0 7px;font-size:13px}
+.r.sel .top,.r.hit .top{stroke:var(--acc);stroke-width:3}
+.lb{pointer-events:none;font-weight:800;text-anchor:middle;dominant-baseline:middle;fill:#1f2a33;paint-order:stroke;stroke:rgba(255,255,255,.85);stroke-width:3px;stroke-linejoin:round;transition:opacity .25s,transform .25s}
+.lb.flat{fill:light-dark(#6b7682,#c3ccd5);stroke:light-dark(rgba(255,255,255,.85),rgba(20,26,33,.7));font-weight:700}
+.lb.sel{transform:translateY(-10px)}
+.ent text{font-weight:800;fill:#fff;text-anchor:middle;dominant-baseline:middle}
+.panel{background:var(--card);border:1px solid var(--edge);border-radius:18px;padding:18px;position:sticky;top:16px}
+.panel h2{font-size:24px;margin:0 0 2px;line-height:1.15;font-weight:800}
+.panel .t{color:var(--mute);margin:0 0 14px;display:flex;align-items:center;gap:8px}
+.panel .t i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.panel label{display:block;font-weight:700;margin:10px 0 4px;font-size:15px}
+.panel input,.panel textarea{width:100%;font:inherit;font-size:16px;padding:9px 12px;border:1px solid var(--edge);border-radius:10px;background:var(--bg);color:var(--ink)}
+.panel textarea{min-height:76px;resize:vertical}
+.btn{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:8px 14px;border-radius:12px;border:1px solid var(--edge);background:var(--bg);color:var(--ink);cursor:pointer;margin-top:12px}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+.list{margin-top:16px;border-top:1px solid var(--edge);padding-top:10px;max-height:300px;overflow:auto;font-size:15px}
+.list button{display:block;width:100%;text-align:left;background:none;border:0;color:var(--ink);font:inherit;padding:6px 6px;cursor:pointer;border-radius:8px}
+.list button:hover{background:var(--bg)}
+.list small{color:var(--mute)}
+.info{position:absolute;left:16px;top:16px;max-width:min(320px,calc(100% - 32px));background:var(--card);border:1px solid var(--edge);border-radius:14px;padding:12px 40px 12px 14px;box-shadow:0 6px 20px rgba(20,40,60,.15);display:flex;flex-direction:column;gap:2px}
+.info[hidden]{display:none}.info b{font-size:18px;line-height:1.2}.info span{color:var(--mute);font-size:15px}.info #io{color:var(--ink);font-weight:700}
+#ix{position:absolute;right:6px;top:6px;width:32px;height:32px;border:0;background:none;color:var(--mute);font-size:22px;cursor:pointer;border-radius:8px}
+footer{padding:8px max(4vw,14px) 24px;font-size:13px;color:var(--mute)}
+@media(max-width:600px){
+ header.band{padding:16px 12px 10px}header h1{font-size:24px;margin:0}header p{display:none}
+ .tools{gap:8px;margin-top:12px}.tools input{max-width:none;flex:1 1 100%}
+ #fl{flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:none}#fl button{flex:none;padding:6px 12px}
+ .seg button{min-height:42px}
+ #chips{flex-wrap:nowrap!important;overflow-x:auto;width:100%;scrollbar-width:none;padding-bottom:2px}.chip{flex:none;min-height:40px;font-size:14px;padding:6px 12px}
+ main.band{padding:0 8px 8px}.map{border-radius:14px}#m{height:64vh;min-height:340px}
+ .info{position:relative;left:auto;top:auto;margin:0;max-width:none;border:0;border-top:1px solid var(--edge);border-radius:0;box-shadow:none;padding:8px 40px 8px 12px;flex-direction:row;flex-wrap:wrap;align-items:baseline;column-gap:8px}.info b{font-size:16px}.info span{font-size:14px}#ix{top:50%;transform:translateY(-50%)}
+ .zm{right:8px;top:8px}
+ footer{padding:8px 12px 20px}}
+@media(prefers-reduced-motion:reduce){.r,.lb{transition:none}.r.hit .top{animation:none}}
+</style>
+</head>
+<body>
+<header class="band">
+<div class="top"><h1 id="h1">Facoltà di Economia, piano terra</h1><button type="button" class="sw" id="th" role="switch" aria-checked="false" aria-label="Modalità scura"><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><span class="tr"><span class="kn"></span></span><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button></div>
+<p>Clicca su un locale per vederne il nome e chi lo occupa. La ricerca trova aule, uffici, studi, scale, servizi e docenti su tutti i piani.</p>
+<div class="tools">
+<input id="q" type="search" placeholder="Cerca: Aula III, Direttore, studio 24…" aria-label="Cerca un locale">
+<div class="seg" role="group" aria-label="Piano" id="fl"></div>
+<div class="seg" role="group" aria-label="Tipo di vista"><button id="v3" aria-pressed="true">Vista 3D</button><button id="v2" aria-pressed="false">Pianta</button></div>
+<div id="chips" style="display:flex;flex-wrap:wrap;gap:8px"></div>
+</div>
+</header>
+<main class="band" style="padding-top:0">
+<div class="wrap">
+<div class="map"><svg id="m" role="img" aria-label="Mappa del piano terra"></svg><div class="zm" role="group" aria-label="Zoom"><button type="button" id="zi" aria-label="Ingrandisci"><svg viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></svg></button><button type="button" id="zo" aria-label="Riduci"><svg viewBox="0 0 20 20"><path d="M4 10h12"/></svg></button><button type="button" id="zr" aria-label="Vista intera"><svg viewBox="0 0 20 20"><path d="M3 8V3h5M17 8V3h-5M3 12v5h5M17 12v5h-5"/></svg></button></div><div class="info" id="info" hidden><button type="button" id="ix" aria-label="Chiudi">×</button><b id="in"></b><span id="it"></span><span id="io"></span></div></div><p class="hint">Trascina per spostarti; per lo zoom usa due dita, la rotellina, il doppio tocco o i pulsanti + e −.</p>
+<div hidden><h2 id="pn"></h2><p id="pt"></p><div id="pf"></div><input id="who"><textarea id="nt"></textarea><button id="cp"></button><div id="cpm"></div><div id="ls"></div></div>
+</div>
+</main>
+<footer>Mappa ricavata dalle planimetrie di evacuazione dei piani; posizioni e proporzioni sono indicative.</footer>
+<script>
+{
+const T={aula:['Aule','var(--aula)'],uff:['Uffici','var(--uff)'],studio:['Studi','var(--studio)'],sala:['Sale comuni','var(--sala)'],serv:['Servizi','var(--serv)'],scala:['Scale e ascensori','var(--scala)'],corr:['Corridoi','var(--corr)'],verde:['Giardini e portici','var(--verde)']};
+const N={aula:'Aula',studio:'Studio docente',serv:'Servizio / locale tecnico',scala:'Scala',corr:'Corridoio / disimpegno',verde:'Spazio aperto',sala:'Sala comune',uff:'Ufficio'};
+const HT={aula:30,uff:24,studio:24,serv:22,sala:26,scala:28,corr:0,verde:0};
+const R0=[
+['corA','Corridoio A','','corr',140,340,495,30],['corR','Corridoio studi 22–29','','corr',640,297,437,28],
+['salaB','Sala comune','Sala comune','sala',285,400,35,120],['corB','Corridoio B','Corr. B','corr',285,520,35,128],['corPRC','Corridoio PRC','Cor. PRC','corr',670,372,55,276],
+['corC','Corridoio C','Corridoio C','corr',118,648,170,30],['corPRA','Corridoio PRA','Cor. PRA','corr',288,648,329,30],
+['corPRB','Corridoio PRB','Cor. PRB','corr',617,648,385,28],['a30','Disimpegno presso Scala B','Disimpegno','corr',722,322,138,78],
+['ingA','Ingresso A','Ingr. A','corr',88,280,52,62],
+['villa1','Giardino ovest','Giardino','verde',322,372,195,276],['villa2','Giardino est','Giardino','verde',725,400,140,248],
+['portico','Portico','Portico','verde',617,676,328,66],['cest','Portico (lato ovest)','Portico','verde',48,393,40,350],
+['colletti','Aula Colletti','Aula Colletti','aula',88,400,197,248],['aula1','Aula I','Aula I','aula',520,415,150,145],
+['aula3','Aula III','Aula III','aula',868,328,162,240],['v36','Disimpegno presso Aula III','Disimpegno','corr',887,570,115,78],
+['14a','Locale 14a','14a','serv',88,168,70,32],['14b','Locale 14b','14b','serv',158,168,72,32],
+['13','Locale 13','13','studio',90,200,45,58],['13a','Locale 13a','13a','studio',135,200,25,58],['13b','Locale 13b','13b','studio',160,200,15,58],
+['14','Locale 14','14','studio',175,200,55,58],['13c','Locale 13c','13c','serv',90,258,92,16],
+['scA','Scala A (con ascensori)','Scala A','scala',140,274,90,66],['15b','Cabina regia','Cabina|regia','serv',88,342,52,32],
+['dir','Direttore','Direttore','uff',236,278,102,62],
+['s16','Segretario Amministrativo','Segretario|amm.vo','uff',338,278,54,62],['s17','Amministrazione','Amm.ne','uff',392,278,54,62],
+['s18','Amministrazione','Amm.ne','uff',446,278,56,62],['s19','Bagno','Bagno','serv',502,278,56,62],['s20','Magazzino','Magazzino','serv',558,278,54,62],
+['wc20a','WC 20a','20a','serv',612,278,28,34],['l21','Reception','Rec.','uff',642,298,30,42],
+['s22','Sala Riunioni','Sala Riunioni','sala',640,235,107,62],['s23','Studio 23','23','studio',747,235,55,62],['s24','Studio 24','24','studio',802,235,55,62],
+['s25','Studio 25','25','studio',857,235,55,62],['s26','Studio 26','26','studio',912,235,55,62],['wc27','WC e locale 27','27','serv',967,235,20,62],
+['s28','Studio 28','28','studio',987,235,40,62],['s29','Studio 29','29','studio',1027,235,50,62],
+['ascB','Ascensore presso Scala B','','scala',726,323,24,24],['scB','Scala B','Scala B','scala',784,326,72,46],['s20b','Stanza Amministrazione','Amministrazione','uff',520,372,95,40],
+['asc','Disimpegno presso Aula I','Disimp.','corr',615,372,55,40],['35a','Corridoio presso Aula I','Corridoio','corr',520,565,150,30],
+['35b','Locale presso Scala D','','serv',520,595,40,53],['scD','Scala D','Scala D','scala',560,595,110,53],
+['scE','Scala E','Scala E','scala',1002,575,55,105],
+['31b','Auletta Associazione','Auletta|Ass.','aula',88,678,42,32],['31c','Auletta Associazione','Auletta|Ass.','aula',88,710,42,32],
+['scC','Scala C','Scala C','scala',232,680,53,62],['31','Locale 31 (primo soccorso)','31','serv',285,680,18,62],['32','Bagno','Bagno','serv',303,680,35,62],
+['33a','Auletta Studio','Auletta|Studio','aula',338,678,55,64],['s33b','TAB','TAB','uff',393,678,55,64],
+['s33','TAB','TAB','uff',448,678,55,64],['s34','TAB','TAB','uff',503,678,55,64],['s35','Portineria','Portineria','uff',558,678,57,64],
+['37','Locale 37','37','serv',945,686,55,56],['37a','Locale 37a','37a','serv',1000,686,57,56]
+];
+const R1=[
+['p1_corN','Corridoio','','corr',137,340,535,32],['p1_corR','Corridoio','','corr',640,297,382,28],
+['p1_corM','Corridoio centrale','Corridoio','corr',672,372,52,276],['p1_corC','Corridoio presso Scala C','','corr',284,648,52,98],
+['p1_corS','Corridoio sud','','corr',336,648,280,30],['p1_corE','Corridoio sud-est','','corr',616,648,386,44],
+['p1_dIV','Disimpegno presso Aula IV','','corr',868,565,134,33],['p1_corII','Corridoio presso Aula II','','corr',520,562,150,28],
+['p1_ter1','Terrazzo 40b','Terrazzo 40b','verde',88,172,148,100],['p1_ter2','Terrazzo 40b (lato ovest)','','verde',88,272,49,121],
+['p1_villa1','Giardino ovest (visto dall\'alto)','Giardino','verde',322,372,198,276],['p1_villa2','Giardino est (visto dall\'alto)','Giardino','verde',725,410,138,238],
+['p1_scA','Scala A (con ascensori)','Scala A','scala',137,272,99,68],
+['p1_s40','Saletta docenti','Saletta|docenti','sala',236,278,49,62],['p1_s41','Prof. Consiglio','Consiglio','studio',285,278,55,62],['p1_s42','Studio 42','42','studio',340,278,51,62],
+['p1_s43','Studio 43','43','studio',391,278,54,62],['p1_s44','Studio 44','44','studio',445,278,55,62],['p1_s45','Studio 45','45','studio',500,278,55,62],
+['p1_s46','Prof. Attanasio','Attanasio','studio',555,278,57,62],['p1_wc47a','WC 47a','47a','serv',614,298,26,42],['p1_wc47','WC 47','47','serv',642,297,30,43],
+['p1_s48','Prof.ssa Giambalvo','Giambalvo','studio',640,235,52,62],['p1_s49','Prof. La Cagnina','La Cagnina','studio',692,235,54,62],['p1_s50','Studio 50','50','studio',746,235,55,62],
+['p1_s50a','Studio 50a','50a','studio',801,235,55,62],['p1_s51','Studio 51','51','studio',856,235,55,62],['p1_s51a','Studio 51a','51a','studio',911,235,55,62],
+['p1_wc51b','WC 51b','','serv',966,235,21,62],['p1_s51c','Studio 51c','51c','studio',987,235,35,62],
+['p1_seas','Auletta SEAS 1','Auletta|SEAS 1','aula',1022,222,58,103],
+['p1_dB','Disimpegno presso Scala B','','corr',722,322,138,78],['p1_ascB','Ascensore presso Scala B','','scala',726,323,24,24],['p1_scB','Scala B','Scala B','scala',784,326,72,46],['p1_aula4','Aula IV','Aula IV','aula',868,328,180,237],
+['p1_40b','Aula Dottorandi','Aula|Dottorandi','aula',285,372,37,148],['p1_40c','Corridoio presso Aula Colletti','Corridoio','corr',285,520,37,128],
+['p1_colletti','Aula Colletti','Aula Colletti','aula',88,400,197,120],['p1_galleria','Galleria Aula Colletti','Galleria|Aula Colletti','aula',88,520,197,128],
+['p1_s40d','Prof. Tumminello','Tumminello','studio',558,372,112,42],['p1_aula2','Aula II','Aula II','aula',520,415,150,147],
+['p1_scD','Scala D','Scala D','scala',585,590,85,58],['p1_regia','Sala Regia 63h','Sala Regia','sala',887,598,115,50],
+['p1_scE','Scala E','Scala E','scala',1002,575,55,113],
+['p1_aula5','Aula 5','Aula 5','aula',88,652,140,92],['p1_scC','Scala C','Scala C','scala',228,654,56,92],
+['p1_s56','Studio 56','56','studio',336,678,55,62],['p1_s57','Studio 57','57','studio',391,678,55,62],
+['p1_61b','Locale 61b','61b','serv',446,678,24,62],['p1_wc61a','WC presso Presidenza','WC','serv',470,678,32,31],['p1_wc61b','WC presso Presidenza','WC','serv',470,709,32,31],
+['p1_pres','Ufficio ex Presidenza','Ufficio|ex Presidenza','uff',502,678,108,62],
+['p1_s63f','Studio 63f','63f','studio',742,648,66,42],['p1_s63g','Studio 63g','63g','studio',808,648,66,42],
+['p1_s62a','Studio 62a','62a','studio',614,692,57,54],['p1_s62','Studio 62','62','studio',671,692,56,54],['p1_s63','Studio 63','63','studio',727,692,54,54],
+['p1_s63a','Studio 63a','63a','studio',781,692,56,54],['p1_s63b','Studio 63b','63b','studio',837,692,56,54],['p1_s63c','Studio 63c','63c','studio',893,692,52,54],
+['p1_s63d','Studio 63d','63d','studio',945,690,55,50],['p1_wc63d','WC 63d','WC','serv',1000,690,57,50]
+];
+
+const RS=[
+['sm_scivolo','Scivolo','Scivolo','verde',238,232,324,40],
+['sm_corSA','Corridoio SA','Corridoio SA','corr',238,348,316,24],['sm_corSAn','Corridoio verso lo scivolo','','corr',286,282,52,66],
+['sm_corN','Corridoio presso Scala A','','corr',132,372,206,30],['sm_corSB','Corridoio SB','SB','corr',205,402,27,186],
+['sm_atrio','Atrio','Atrio','corr',322,374,200,276],['sm_S31','Corridoio S31','S31','corr',522,374,32,192],
+['sm_S31b','Corridoio S31 (sud)','S31','corr',498,646,56,100],['sm_S21','Disimpegno S21','S21','corr',284,586,38,60],
+['sm_S1','Cabina Quadro in BT S1','S1','serv',94,214,70,64],['sm_S1a','Cabina S1a','S1a','serv',167,214,63,64],
+['sm_S3','Locale S3','S3','serv',94,282,54,74],['sm_scA','Scala A','Scala A','scala',150,282,88,44],['sm_ascA','Ascensori Scala A','','scala',184,327,52,20],
+['sm_wcS26','WC S26','','serv',240,282,22,44],['sm_wcS25','WC S25','','serv',262,282,24,44],['sm_S24','Locale S24','S24','serv',240,328,46,20],
+['sm_wcS27','WC S27','WC','serv',94,346,52,32],['sm_wcS27a','WC S27a','','serv',94,380,36,22],
+['sm_S20','Officina S20','Officina','serv',338,285,50,62],['sm_S19','Aula B-1','Aula B-1','aula',390,285,108,62],
+['sm_S18','Laboratorio Merceologia S18','Lab.|Merceologia','aula',500,285,105,62],
+['sm_S4','Sala lettura S4','Sala|lettura','sala',55,402,150,185],['sm_S22','Aula informatica','Aula|informatica','aula',232,402,90,183],
+['sm_S17','Locale autoclave S17','Autoclave','serv',554,348,55,118],['sm_S16','Locale caldaia S16','Caldaia','serv',610,288,57,178],
+['sm_S15b','Vasca idrica S15b','','serv',557,468,52,48],['sm_S15a','Vasca idrica S15a','','serv',557,516,52,48],
+['sm_S14','Deposito libri S14','Deposito|libri','serv',610,468,57,96],['sm_S13','Deposito libri S13','Deposito libri','serv',554,566,113,175],
+['sm_S7','Nuova Aula Informatica','Nuova Aula|Informatica','aula',55,587,150,208],['sm_scC','Scala C','Scala C','scala',230,586,54,150],
+['sm_S11','Sala prestiti S11','Sala|prestiti','uff',284,646,52,94],['sm_S12','Sala lettura S12','Sala lettura','sala',336,646,162,148],
+['sm_S28','Locale S28','S28','serv',228,740,34,54],['sm_S29','Locale S29','','serv',262,740,22,26],
+['sm_wc1','WC presso Sala prestiti','','serv',262,766,20,28],['sm_wc2','WC presso Sala prestiti','','serv',282,766,20,28],
+['sm_S30','Locale S30 e WC','S30','serv',498,746,56,48]
+];
+const ES=[['Verso Aula Magna',70,300,0]];
+const RM=[
+['am_dis','Disimpegno','','corr',612,450,425,190],['am_dis2','Disimpegno','Disimpegno','corr',700,582,200,56],
+['am_ing','Ingresso superiore','','corr',772,165,96,50],
+['am_aula','Aula Magna Li Donni','Aula Magna|Li Donni','aula',636,212,364,366],
+['am_rip','Ripostiglio','Ripost.','serv',612,450,40,74],
+['am_vs1','Vano scala (nord-est)','Scala','scala',944,478,88,84],['am_vs2','Vano scala (sud-est)','Scala','scala',944,604,88,86],
+['am_asc','Vano ascensore','','scala',922,612,40,40],
+['am_riun','Sala riunioni','Sala riunioni','sala',772,640,148,54],
+['am_wc1','Servizi igienici (ovest)','WC','serv',656,640,116,110],['am_wc2','Servizi igienici (est)','WC','serv',920,642,22,52],
+['am_cor','Corridoio','Corridoio','corr',720,694,244,24],
+['am_imp','Locale impianti','Impianti','serv',708,722,132,82],['am_vasca','Vasca idrica','Vasca|idrica','serv',840,722,92,82],
+['am_vs3','Vano scala (sud-ovest)','Scala','scala',612,698,88,106]
+];
+const EM=[['Verso il seminterrato',600,700,0]];
+const R2=[
+['p2_cor','Corridoio 2SA','Corridoio 2SA','corr',137,342,535,30],['p2_corB','Corridoio 2SB','Corridoio 2SB','corr',640,297,437,28],
+['p2_2sc','Disimpegno 2SC','2SC','corr',672,325,52,47],['p2_dB','Disimpegno presso Scala B','','corr',722,322,138,50],
+['p2_corM','Corridoio presso Scala D','','corr',557,562,113,33],['p2_corCB','Corridoio B','Corridoio B','corr',393,648,220,28],
+['p2_corCA','Corridoio A','Corridoio A','corr',612,648,390,42],
+['p2_villa','Giardino ovest (visto dall\'alto)','Giardino','verde',322,372,233,276],['p2_villa2','Giardino est (visto dall\'alto)','Giardino','verde',726,415,132,230],
+['p2_scA','Scala A','Scala A','scala',137,272,98,48],['p2_ascA','Ascensori Scala A','','scala',185,322,48,20],
+['p2_64','Locale 64','64','serv',238,280,20,62],['p2_65','Bagno','Bagno','serv',258,280,27,62],
+['p2_s66','Prof.ssa Ruggieri','Ruggieri','studio',285,272,55,70],['p2_s67','Prof.ssa Russino','Russino','studio',340,272,52,70],['p2_s68','Prof. Muggeo','Muggeo','studio',392,272,54,70],
+['p2_s69','Prof.ssa Plaia','Plaia','studio',446,272,54,70],['p2_s70','Prof. Mineo','Mineo','studio',500,272,55,70],['p2_s70a','Prof. Chiodi','Chiodi','studio',555,272,57,70],
+['p2_rip','Ripostiglio','','serv',612,280,14,62],['p2_wc70','Bagno','','serv',626,280,14,62],
+['p2_s72','Prof. Abbruzzo','Abbruzzo','studio',640,228,52,69],['p2_s73','Prof. Boscaino, Prof. Genova','Boscaino|Genova','studio',692,228,55,69],['p2_s74','Prof. Augugliaro','Augugliaro','studio',747,228,55,69],
+['p2_s75','Prof.ssa Sciandra','Sciandra','studio',802,228,55,69],['p2_s75a','Prof.ssa Adelfio','Adelfio','studio',857,228,55,69],['p2_s76','Prof.ssa Romeo','Romeo','studio',912,228,55,69],
+['p2_s76a','Prof. Parla','Parla','studio',967,228,55,69],['p2_s77','Prof. Sottile','Sottile','studio',1022,228,58,69],
+['p2_ascB','Ascensore presso Scala B','','scala',726,323,24,24],['p2_scB','Scala B','Scala B','scala',780,325,68,47],
+['p2_s77a',"Prof. Albano, Prof. D'Angelo, Prof. Di Maria","Albano, D'Angelo|Di Maria",'studio',557,372,113,42],['p2_s77d','Dottorandi','Dottorandi','studio',726,372,132,42],
+['p2_mineo','Aula Mineo','Aula|Mineo','aula',672,372,54,160],['p2_b92b','Sala Lettura "Vaccina"','Sala lettura|Vaccina','sala',672,532,54,116],
+['p2_scD','Scala D','Scala D','scala',557,595,113,50],
+['p2_gal','Galleria Aula Colletti','Galleria|Aula Colletti','aula',62,375,224,272],
+['p2_corLab','Corridoio','Corridoio','corr',286,372,36,276],
+['p2_cot','Centro orientamento e tutorato','Centro|orientamento','uff',82,652,148,92],['p2_scC','Scala C','Scala C','scala',230,655,55,90],
+['p2_seas','Aula Informatica Ex-DSSM','Aula inf.|Ex-DSSM','aula',285,652,108,92],
+['p2_s85','Studio 85','85','studio',393,676,53,68],['p2_s87','Studio 87','87','studio',446,676,24,68],['p2_s87b','Studio 87 (seconda stanza)','87','studio',470,676,30,68],
+['p2_s89','Studio 89','89','studio',500,676,57,68],['p2_s91','Studio 91','91','studio',557,676,55,68],
+['p2_s92','Studio 92','92','studio',614,690,74,70],['p2_s92as','St. 92a','','studio',688,690,36,70],['p2_s92a','Studio 92a','92a','studio',724,690,58,70],
+['p2_s93','Studio 93','93','studio',782,690,55,70],['p2_s93a','Studio 93a','93a','studio',837,690,52,70],['p2_s93b','Studio 93b','93b','studio',889,690,52,70],
+['p2_94a','Locale 94a','','serv',941,710,28,30],['p2_94b','Locale 94b','','serv',969,710,30,30],
+['p2_s94','Studio 94','94','studio',1000,690,58,55],['p2_s94d','Studio 94d','94d','studio',1000,660,58,30],
+['p2_scE','Scala E','Scala E','scala',1002,572,55,88]
+];
+const WING={
+ p3:[['p3_s96','Studio 96','96','studio',165,340,45,85],['p3_97','Locale 97','97','serv',210,345,22,80],
+  ['p3_s98','Studio 98','98','studio',232,340,72,85],['p3_s99','Studio 99','99','studio',304,340,72,85],['p3_s100','Studio 100','100','studio',376,340,72,85],
+  ['p3_s101','Studio 101','101','studio',448,340,72,85],['p3_b102','Biblioteca 102','Biblioteca|102','sala',520,340,75,85],['p3_s103','Studio 103','103','studio',595,340,75,65],
+  ['p3_att','Attesa 105','','corr',670,340,33,65],['p3_riun','Sala riunione 105','Sala riunione','sala',595,405,108,60],['p3_104','Locale 104','104','serv',703,380,22,85],
+  ['p3_ing','Ingresso','Ingresso','corr',725,405,95,60],
+  ['p3_s106','Studio 106','106','studio',705,272,70,93],['p3_s107','Studio 107','107','studio',775,272,72,93],['p3_s108','Studio 108','108','studio',847,272,72,93],
+  ['p3_s109','Studio 109','109','studio',919,272,73,93],['p3_s110','Studio 110','110','studio',992,272,73,93],['p3_s111','Studio 111','111','studio',1065,272,75,93],
+  ['p3_113a','Locale 113a','113a','serv',1140,290,32,30],['p3_112','Locale 112','112','serv',1140,320,32,45],['p3_s113','Studio 113','113','studio',1172,272,45,93],
+  ['p3_seas3','Auletta SEAS 3','Auletta|SEAS 3','aula',1217,272,80,135]],
+ p4:[['p4_s115','Studio 115-116','115|116','studio',165,340,68,85],
+  ['p4_s117','Studio 117','117','studio',233,340,70,85],['p4_s118','Studio 118','118','studio',303,340,72,85],['p4_s119','Studio 119','119','studio',375,340,72,85],
+  ['p4_s120','Studio 120','120','studio',447,340,73,85],['p4_s121','Studio 121','121','studio',520,340,77,85],['p4_s122','Studio 122','122','studio',597,340,73,85],
+  ['p4_wc124','WC 124','WC','serv',705,345,45,40],['p4_123','Locale 123','123','serv',710,385,40,45],['p4_123a','Locale 123a','123a','serv',778,405,42,60],
+  ['p4_s125','Studio 125','125','studio',705,272,73,93],['p4_s126','Studio 126','126','studio',778,272,74,93],['p4_s127','Studio 127','127','studio',852,272,70,93],
+  ['p4_s128','Studio 128','128','studio',922,272,76,93],['p4_s129','Studio 129','129','studio',998,272,73,93],['p4_s130','Studio 130','130','studio',1071,272,70,93],
+  ['p4_loc','Locale presso Studio 131a','','serv',1141,285,30,80],['p4_s131a','Studio 131a','131a','studio',1171,285,46,80],
+  ['p4_b132','Aula SEAS IV','Aula|SEAS IV','aula',1217,272,80,135]],
+ p5:[['p5_s115','Studio 115-116','115|116','studio',165,340,68,85],
+  ['p5_s117','Studio 117','117','studio',233,340,70,85],['p5_s118','Studio 118','118','studio',303,340,72,85],['p5_s119','Studio 119','119','studio',375,340,72,85],
+  ['p5_s120','Studio 120','120','studio',447,340,73,85],['p5_s121','Studio 121','121','studio',520,340,77,85],['p5_s122','Studio 122','122','studio',597,340,73,85],
+  ['p5_wc124','WC 124','WC','serv',705,345,45,40],['p5_123','Locale 123','123','serv',710,385,40,45],['p5_123a','Locale 123a','123a','serv',778,405,42,60],
+  ['p5_s125','Studio 125','125','studio',705,272,73,93],['p5_s126','Studio 126','126','studio',778,272,74,93],['p5_s127','Studio 127','127','studio',852,272,70,93],
+  ['p5_s128','Studio 128','128','studio',922,272,76,93],['p5_s129','Studio 129','129','studio',998,272,73,93],['p5_s130','Studio 130','130','studio',1071,272,70,93],
+  ['p5_132','Locale 132','132','serv',1141,285,30,80],['p5_seas5','Auletta SEAS 5','Auletta|SEAS 5','aula',1171,272,126,135]]
+};
+const wingBase=f=>[[f+'_cor','Corridoio','Corridoio','corr',35,425,670,40],[f+'_corR','Corridoio','','corr',705,365,515,40],
+ [f+'_scA','Scala A','Scala A','scala',35,335,130,67],[f+'_ascA','Ascensori Scala A','','scala',95,402,70,23],
+ [f+'_ascB','Ascensore presso Scala B','','scala',820,405,35,30],[f+'_scB','Scala B','Scala B','scala',855,405,145,60]];
+const R3=[...wingBase('p3'),...WING.p3],R4=[...wingBase('p4'),...WING.p4],R5=[...wingBase('p5'),...WING.p5];
+const POLY={am_aula:[[775,212],[862,212],[1000,330],[1000,450],[878,578],[758,578],[636,450],[636,330]]};
+
+const OCC={p1_s40d:'Prof. Tumminello',p1_s46:'Prof. Attanasio',p1_s41:'Prof. Consiglio',p1_s48:'Prof.ssa Giambalvo',p1_s49:'Prof. La Cagnina',p2_s72:"Prof. Abbruzzo",p2_s73:"Prof. Boscaino, Prof. Genova",p2_s74:"Prof. Augugliaro",p2_s75:"Prof.ssa Sciandra",p2_s75a:"Prof.ssa Adelfio",p2_s76:"Prof.ssa Romeo",p2_s76a:"Prof. Parla",p2_s77:"Prof. Sottile",p2_s77d:"Dottorandi",p2_s77a:"Prof. Albano, Prof. D'Angelo, Prof. Di Maria",p2_s70a:"Prof. Chiodi",p2_s70:"Prof. Mineo",p2_s69:"Prof.ssa Plaia",p2_s68:"Prof. Muggeo",p2_s67:"Prof.ssa Russino",p2_s66:"Prof.ssa Ruggieri"};
+const E0=[['Ingresso A',62,312,-90],['Ingresso C',185,770,0],['Ingresso B',650,778,0],['Ingresso B',857,778,0]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let D={};try{D=JSON.parse(localStorage.getItem('mappaPT')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('mappaPT',JSON.stringify(D))}catch(e){}};
+const on=new Set(Object.keys(T));let sel=null,mode='3d';
+const svg=document.getElementById('m');
+const OUT0=[[88,165],[230,165],[230,228],[610,228],[610,200],[1103,200],[1103,348],[1080,348],[1080,800],[48,800],[48,393],[88,393]];
+const OUT1=[[88,165],[236,165],[236,222],[610,222],[610,200],[1103,200],[1103,348],[1080,348],[1080,752],[88,752]];
+const FL={sm:['piano seminterrato',RS,ES,null,'seminterrato','Seminterrato'],pt:['piano terra',R0,E0,OUT0,'piano-terra','Terra'],p1:['primo piano',R1,[],OUT1,'primo-piano','1°'],p2:['secondo piano',R2,[],null,'secondo-piano','2°'],p3:['terzo piano',R3,[],null,'terzo-piano','3°'],p4:['quarto piano',R4,[],null,'quarto-piano','4°'],p5:['quinto piano',R5,[],null,'quinto-piano','5°'],am:['Aula Magna Li Donni',RM,EM,null,'aula-magna','Aula Magna']};
+const bb=()=>{let a=1e9,b=1e9,c=-1e9,d=-1e9;for(const r of R){a=Math.min(a,r[4]);b=Math.min(b,r[5]);c=Math.max(c,r[4]+r[6]);d=Math.max(d,r[5]+r[7])}return [a,b,c,d]};
+const ALL=Object.entries(FL).flatMap(([f,v])=>v[1].map(r=>[...r,f]));
+let floor='pt',R=R0,E=E0,OUT=OUT0;
+const C=.866,S=.5;
+const P=(x,y,z=0)=>[((x-y)*C).toFixed(1),((x+y)*S-z).toFixed(1)];
+const pts=a=>a.map(p=>P(...p).join(',')).join(' ');
+const shade=(c,k)=>`color-mix(in oklab, ${c} ${100-k}%, #1d2633)`;
+const lines=l=>l.split('|');
+function label(id,l,cx,cy,w,h,cls,max,ms=1){
+ if(!l)return'';const L=lines(l),n=Math.max(...L.map(x=>x.length)),m=Math.min(w,h)*ms;
+ const f0=Math.min(max,1.73*m/(n*.62+1.73*L.length)),fx=Math.min(max,.9*w/(n*.62),.69*h/(L.length*1.15)),fy=Math.min(max,.9*h/(n*.62),.69*w/(L.length*1.15));
+ let f=f0,a=0;if(w>=1.6*h&&fx>f*1.1){f=fx;a=30}if(h>=1.6*w&&fy>f*1.1){f=fy;a=-30}
+ if(f<8.5)return'';
+ const tx=`<text class="lb ${cls}" data-id="${id}" x="${cx}" y="${cy}" font-size="${f.toFixed(1)}">${L.map((t,i,a)=>`<tspan x="${cx}" dy="${i?1.1:-(a.length-1)*.55}em">${esc(t)}</tspan>`).join('')}</text>`;
+ return a?`<g transform="rotate(${a} ${cx} ${cy})">${tx}</g>`:tx}
+function tree(x,y,s=1){const [bx,by]=P(x,y).map(Number);
+ return `<g pointer-events="none"><ellipse cx="${bx}" cy="${by}" rx="${9*s}" ry="${4.5*s}" fill="rgba(30,60,30,.18)"/><rect x="${bx-1.6*s}" y="${by-12*s}" width="${3.2*s}" height="${12*s}" rx="1" fill="#8a6a4a"/><circle cx="${bx}" cy="${by-19*s}" r="${10*s}" fill="#5ea85a"/><circle cx="${bx-3*s}" cy="${by-22*s}" r="${5*s}" fill="#86c873"/></g>`}
+function pillar(x,y){const h=22,w=4;return `<g pointer-events="none"><polygon points="${pts([[x,y+w,0],[x+w,y+w,0],[x+w,y+w,h],[x,y+w,h]])}" fill="#d9d2c3"/><polygon points="${pts([[x+w,y,0],[x+w,y+w,0],[x+w,y+w,h],[x+w,y,h]])}" fill="#bdb5a5"/><polygon points="${pts([[x,y,h],[x+w,y,h],[x+w,y+w,h],[x,y+w,h]])}" fill="#f1ece1"/></g>`}
+function draw3d(){
+ const [a,b,c,d]=bb(),gx0=a-35,gy0=b-35,gx1=c+35,gy1=d+35,th=16;
+ let s=`<polygon points="${pts([[gx0,gy1,0],[gx1,gy1,0],[gx1,gy1,-th],[gx0,gy1,-th]])}" fill="${shade('var(--ground2)',15)}"/>`
+  +`<polygon points="${pts([[gx1,gy0,0],[gx1,gy1,0],[gx1,gy1,-th],[gx1,gy0,-th]])}" fill="${shade('var(--ground2)',30)}"/>`
+  +`<polygon points="${pts([[gx0,gy0],[gx1,gy0],[gx1,gy1],[gx0,gy1]])}" fill="var(--ground)"/>`
+  +(floor==='pt'?`<polygon points="${pts([[40,805],[1110,805],[1110,830],[40,830]])}" style="fill:light-dark(#d8d3c8,#2e343c)" opacity=".8"/>`:'')
+  +(OUT?`<polygon points="${pts(OUT)}" fill="var(--floor)" stroke="${shade('var(--floor)',25)}" stroke-width="2"/>`:'');
+ let flat='',lab='',objs=[];
+ for(const [id,n,l,t,x,y,w,h] of R){
+  const H=HT[t];const c=T[t][1];
+  if(!H){
+   flat+=`<g class="r ${t}" data-id="${id}" tabindex="0" role="button" aria-label="${esc(n)}"><title>${esc(n)}</title><polygon class="top" points="${pts([[x,y,1],[x+w,y,1],[x+w,y+h,1],[x,y+h,1]])}" fill="${t==='verde'?c:'var(--corr)'}" stroke="${shade(t==='verde'?c:'var(--floor)',t==='verde'?20:12)}" stroke-width="1"/></g>`;
+   const [cx,cy]=P(x+w/2,y+h/2,1);
+   if(t==='corr'){if(Math.min(w,h)>=36)lab+=label(id,l,cx,cy,w,h,'flat',13)}
+   else{lab+=label(id,l,cx,cy,w,h,'',16,1.6);
+    if(id.startsWith('villa')){for(let i=x+22;i<x+w-10;i+=40)for(let j=y+22;j<y+h-10;j+=42){if(Math.abs(i-(x+w/2))<30&&Math.abs(j-(y+h/2))<26)continue;objs.push([i+j,tree(i,j,id==='villa2'?.9:1)])}}
+    if(id==='portico')for(let i=x+8;i<x+w;i+=40)objs.push([i+y+h,pillar(i,y+h-6)]);
+    if(id==='cest')for(let j=y+10;j<y+h;j+=44)objs.push([x+j,pillar(x+2,j)]);
+   }
+   continue}
+  const pp=POLY[id];let body;
+  if(pp){body='';for(let i=0;i<pp.length;i++){const [px,py]=pp[i],[qx,qy]=pp[(i+1)%pp.length];const nx=qy-py,ny=px-qx;if(nx+ny<=0)continue;
+    const k=22+16*nx/(Math.abs(nx)+Math.abs(ny));body+=`<polygon points="${pts([[px,py,0],[qx,qy,0],[qx,qy,H],[px,py,H]])}" fill="${shade(c,k)}"/>`}
+   body+=`<polygon class="top" points="${pts(pp.map(([u,v])=>[u,v,H]))}" fill="${c}" stroke="${shade(c,10)}" stroke-width="1"/>`}
+  else body=`<polygon points="${pts([[x,y+h,0],[x+w,y+h,0],[x+w,y+h,H],[x,y+h,H]])}" fill="${shade(c,22)}"/>`
+   +`<polygon points="${pts([[x+w,y,0],[x+w,y+h,0],[x+w,y+h,H],[x+w,y,H]])}" fill="${shade(c,38)}"/>`
+   +`<polygon class="top" points="${pts([[x,y,H],[x+w,y,H],[x+w,y+h,H],[x,y+h,H]])}" fill="${c}" stroke="${shade(c,10)}" stroke-width="1"/>`
+   +(t==='scala'?stairs(x,y,w,h,H):'')+(t==='aula'&&w*h>8000?desks(x,y,w,h,H):'');
+  const g=`<g class="r ${t}" data-id="${id}" tabindex="0" role="button" aria-label="${esc(n)}"><title>${esc(n)}</title>`+body
+   +`</g>`;
+  objs.push([x+w/2+y+h/2,g]);
+  const [cx,cy]=P(x+w/2,y+h/2,H);lab+=label(id,l,cx,cy,w,h,'',t==='aula'?24:20);
+ }
+ objs.sort((a,b)=>a[0]-b[0]);
+ s+=flat+objs.map(o=>o[1]).join('')+lab;
+ s+=E.map(([n,x,y])=>{const [bx,by]=P(x,y).map(Number);const tw=n.length*7.6+18;
+  return `<g class="ent" pointer-events="none"><line x1="${bx}" y1="${by}" x2="${bx}" y2="${by-34}" stroke="#7a3b2e" stroke-width="2"/><circle cx="${bx}" cy="${by}" r="3" fill="#7a3b2e"/><rect x="${bx-tw/2}" y="${by-56}" width="${tw}" height="24" rx="12" fill="var(--acc)"/><text x="${bx}" y="${by-44}" font-size="13">${n}</text></g>`}).join('');
+ const vx=(gx0-gy1)*C-10,vy=(gx0+gy0)*S-75;svg.setAttribute('viewBox',`${vx.toFixed(0)} ${vy.toFixed(0)} ${((gx1-gy0)*C+10-vx).toFixed(0)} ${((gx1+gy1)*S+th+12-vy).toFixed(0)}`);svg.innerHTML=s;
+}
+function stairs(x,y,w,h,H){let s='';const n=6;const along=w>=h;
+ for(let i=1;i<n;i++){const a=along?[[x+w*i/n,y+4,H],[x+w*i/n,y+h-4,H]]:[[x+4,y+h*i/n,H],[x+w-4,y+h*i/n,H]];s+=`<polyline points="${pts(a)}" stroke="rgba(0,0,0,.22)" stroke-width="1.5" fill="none"/>`}return s}
+function desks(x,y,w,h,H){let s='';for(let i=x+18;i<x+w-14;i+=24)for(let j=y+26;j<y+h-14;j+=22)s+=`<polygon points="${pts([[i,j,H],[i+14,j,H],[i+14,j+6,H],[i,j+6,H]])}" fill="rgba(255,255,255,.45)"/>`;return s}
+function draw2d(){
+ const fs=(w,h,t)=>{const L=lines(t);return Math.max(7,Math.min(16,h*.32/L.length*1.3,(w-4)/(Math.max(...L.map(x=>x.length))*.68)))};
+ const [a,b,c,d]=bb();let s=`<rect x="${a-30}" y="${b-30}" width="${c-a+60}" height="${d-b+60}" rx="18" fill="var(--ground)"/>`+(OUT?`<polygon points="${OUT.map(p=>p.join(',')).join(' ')}" fill="var(--floor)" stroke="#b9b1a2" stroke-width="2"/>`:'');
+ s+=R.map(([id,n,l,t,x,y,w,h])=>{const c=t==='corr'?'var(--corr)':T[t][1];const vert=h>w*2.2&&l.length>5;const f=fs(vert?h:w,vert?w:h,l);const cx=x+w/2,cy=y+h/2;
+  return `<g class="r ${t}" data-id="${id}" tabindex="0" role="button" aria-label="${esc(n)}"><title>${esc(n)}</title>${POLY[id]?`<polygon class="top" points="${POLY[id].map(p=>p.join(',')).join(' ')}" fill="${c}" stroke="${shade(c,30)}" stroke-width="1.2"/>`:`<rect class="top" x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="${c}" stroke="${shade(c,30)}" stroke-width="1.2"/>`}${l?`<text class="lb${t==='corr'?' flat':''}" data-id="${id}" x="${cx}" y="${cy}" font-size="${f.toFixed(1)}"${vert?` transform="rotate(-90 ${cx} ${cy})"`:''}>${lines(l).map((t,i,a)=>`<tspan x="${cx}" dy="${i?1.1:-(a.length-1)*.55}em">${esc(t)}</tspan>`).join('')}</text>`:''}</g>`}).join('');
+ s+=E.map(([n,x,y,r])=>{const tw=n.length*7.4+18;if(!r)x=Math.max(x,a-26+tw/2);const yy=r?y:y+22;return `<g class="ent" pointer-events="none" transform="rotate(${r||0} ${x} ${yy})"><rect x="${x-tw/2}" y="${yy-12}" width="${tw}" height="24" rx="12" fill="var(--acc)"/><text x="${x}" y="${yy}" font-size="13">${n}</text></g>`}).join('');
+ svg.setAttribute('viewBox',`${a-30} ${b-30} ${c-a+60} ${d-b+60}`);
+ svg.innerHTML=s;
+}
+const draw=()=>{mode==='3d'?draw3d():draw2d();svg.classList.toggle('m3',mode==='3d');initView();paint()};
+let VB=[0,0,1,1],z=1,vc=[0,0],moved=false;const zi=document.getElementById('zi'),zo=document.getElementById('zo'),zr=document.getElementById('zr');
+const RM_=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function initView(){const v=svg.viewBox.baseVal;VB=[v.x,v.y,v.width,v.height];z=1;vc=[v.x+v.width/2,v.y+v.height/2];apply()}
+function apply(){const W=svg.clientWidth||1,H=svg.clientHeight||1;let vw=VB[2]/z,vh=VB[3]/z;if(vw/vh>W/H)vh=vw*H/W;else vw=vh*W/H;
+ const cl=(c,o,s,v)=>v>=s?o+s/2:Math.min(Math.max(c,o+v/2),o+s-v/2);vc[0]=cl(vc[0],VB[0],VB[2],vw);vc[1]=cl(vc[1],VB[1],VB[3],vh);
+ svg.setAttribute('viewBox',`${(vc[0]-vw/2).toFixed(1)} ${(vc[1]-vh/2).toFixed(1)} ${vw.toFixed(1)} ${vh.toFixed(1)}`);zr.disabled=zo.disabled=z<=1.01;zi.disabled=z>=7.99;pinPos()}
+function toSvg(px,py){const m=svg.getScreenCTM();if(!m)return vc.slice();const q=new DOMPoint(px,py).matrixTransform(m.inverse());return [q.x,q.y]}
+function zoomAt(f,px,py){const [sx,sy]=toSvg(px,py);const nz=Math.min(8,Math.max(1,z*f));f=nz/z;if(f===1)return;vc=[sx+(vc[0]-sx)/f,sy+(vc[1]-sy)/f];z=nz;apply()}
+const kpx=()=>svg.clientWidth/svg.viewBox.baseVal.width;
+addEventListener('resize',()=>apply());
+function midBox(){const b=svg.getBoundingClientRect();return [b.left+b.width/2,b.top+b.height/2]}
+function animTo(z1,c1){const z0=z,c0=vc.slice();if(RM_){z=z1;vc=c1;apply();return}const t0=performance.now();
+ const st=n=>{const k=Math.min(1,(n-t0)/320),e=1-(1-k)**3;z=z0+(z1-z0)*e;vc=[c0[0]+(c1[0]-c0[0])*e,c0[1]+(c1[1]-c0[1])*e];apply();if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)}
+function focusRoom(id){const r=R.find(x=>x[0]===id);if(!r)return;const [,,,t,x,y,w,h]=r;const c=mode==='3d'?P(x+w/2,y+h/2,HT[t]).map(Number):[x+w/2,y+h/2];animTo(Math.max(z,2.6),c)}
+zi.addEventListener('click',()=>{const [x,y]=midBox();zoomAt(1.6,x,y)});zo.addEventListener('click',()=>{const [x,y]=midBox();zoomAt(1/1.6,x,y)});
+zr.addEventListener('click',()=>animTo(1,[VB[0]+VB[2]/2,VB[1]+VB[3]/2]));
+const ptr=new Map();let p0=null;
+svg.addEventListener('pointerdown',e=>{ptr.set(e.pointerId,[e.clientX,e.clientY]);if(ptr.size===1){p0=[e.clientX,e.clientY];moved=false}});
+addEventListener('pointermove',e=>{if(!ptr.has(e.pointerId))return;const before=[...ptr.values()];ptr.set(e.pointerId,[e.clientX,e.clientY]);const after=[...ptr.values()];
+ if(after.length===1){if(!moved&&Math.hypot(e.clientX-p0[0],e.clientY-p0[1])>6)moved=true;if(moved&&z>1){const k=kpx();vc[0]-=(after[0][0]-before[0][0])/k;vc[1]-=(after[0][1]-before[0][1])/k;apply();svg.classList.add('drag')}}
+ else if(after.length===2){moved=true;const d=a=>Math.hypot(a[0][0]-a[1][0],a[0][1]-a[1][1]),m=a=>[(a[0][0]+a[1][0])/2,(a[0][1]+a[1][1])/2];
+  const m0=m(before),m1=m(after),k=kpx();vc[0]-=(m1[0]-m0[0])/k;vc[1]-=(m1[1]-m0[1])/k;zoomAt(d(after)/Math.max(1,d(before)),m1[0],m1[1])}});
+const up=e=>{ptr.delete(e.pointerId);if(!ptr.size)svg.classList.remove('drag')};addEventListener('pointerup',up);addEventListener('pointercancel',up);
+svg.addEventListener('wheel',e=>{e.preventDefault();zoomAt(Math.exp(-e.deltaY*(e.ctrlKey?.01:.0015)),e.clientX,e.clientY)},{passive:false});
+svg.addEventListener('dblclick',e=>{e.preventDefault();zoomAt(2,e.clientX,e.clientY)});
+let lastQ='';
+document.getElementById('chips').innerHTML=Object.entries(T).map(([k,[n,c]])=>`<button class="chip" data-k="${k}" aria-pressed="true"><i style="background:${c};border:1px solid rgba(0,0,0,.15)"></i>${n}</button>`).join('');
+const q=document.getElementById('q'),ls=document.getElementById('ls');
+function txt(r){const d=D[r[0]]||{};return (r[1]+' '+r[2].replace(/\|/g,' ')+' '+(OCC[r[0]]||'')+' '+(d.w||'')+' '+(d.n||'')).toLowerCase()}
+let pinXY=null;
+function pinSel(){svg.querySelectorAll('.pin').forEach(n=>n.remove());pinXY=null;if(!sel)return;const r=R.find(x=>x[0]===sel);if(!r)return;
+ const [,n,,t,x,y,w,h]=r;pinXY=mode==='3d'?P(x+w/2,y+h/2,(HT[t]||0)+10).map(Number):[x+w/2,y+h/2];const tw=n.length*8.4+28;
+ const g=document.createElementNS('http://www.w3.org/2000/svg','g');g.setAttribute('class','ent pin');g.setAttribute('pointer-events','none');
+ g.innerHTML=`<g class="pinb"><line x1="0" y1="0" x2="0" y2="-32" stroke="#7a3b2e" stroke-width="2.5"/><circle r="5" fill="var(--acc)" stroke="#fff" stroke-width="2"/><path d="M-8 -34 L8 -34 L0 -24 Z" fill="var(--acc)"/><rect x="${-tw/2}" y="-66" width="${tw}" height="34" rx="17" fill="var(--acc)" stroke="#fff" stroke-width="2"/><text y="-49" font-size="16">${esc(n)}</text></g>`;
+ svg.appendChild(g);pinPos()}
+function pinPos(){const g=svg.querySelector('.pin');if(!g||!pinXY)return;const k=1/(kpx()||1);g.setAttribute('transform',`translate(${pinXY[0].toFixed(1)} ${pinXY[1].toFixed(1)}) scale(${k.toFixed(3)})`)}
+function paint(){
+ const s=q.value.trim().toLowerCase();
+ const cnt={};if(s)ALL.forEach(r=>{if(on.has(r[3])&&txt(r).includes(s))cnt[r[8]]=(cnt[r[8]]||0)+1});
+ document.querySelectorAll('#fl button').forEach(b=>{const n=cnt[b.dataset.f]||0;b.classList.toggle('has',n>0);b.dataset.n=n||''});
+ if(s&&!cnt[floor]){const f=Object.keys(cnt)[0];if(f){setFloor(f);return}}
+ if(s&&s!==lastQ){const m=ALL.filter(r=>on.has(r[3])&&txt(r).includes(s)&&r[3]!=='corr');if(m.length===1&&m[0][0]!==sel){lastQ=s;pick(m[0][0]);focusRoom(m[0][0]);return}}
+ const vis=(s?ALL:ALL.filter(r=>r[8]===floor)).filter(r=>on.has(r[3])&&(!s||txt(r).includes(s)));const V=new Set(vis.map(r=>r[0]));
+ svg.querySelectorAll('[data-id]').forEach(g=>{const id=g.dataset.id;g.classList.toggle('dim',!V.has(id));g.classList.toggle('hit',!!s&&V.has(id));g.classList.toggle('sel',id===sel&&mode==='3d')});
+ svg.querySelectorAll('.r').forEach(g=>{if(mode==='2d')g.querySelector('.top').setAttribute('stroke-width',g.dataset.id===sel?4:1.2)});
+ ls.innerHTML=vis.filter(r=>r[3]!=='corr'||s).map(r=>{const d=D[r[0]]||{};const w=d.w||OCC[r[0]];return `<button data-id="${r[0]}">${esc(r[1])}${w?` <small>· ${esc(w)}</small>`:''}${s?` <small>· ${FL[r[8]][0]}</small>`:''}</button>`}).join('')||'<p class="note">Nessun locale trovato.</p>';
+ pinSel();
+}
+const pn=document.getElementById('pn'),pt=document.getElementById('pt'),pf=document.getElementById('pf'),who=document.getElementById('who'),nt=document.getElementById('nt');
+function pick(id){const r=ALL.find(x=>x[0]===id);if(!r)return;if(r[8]!==floor){sel=id;setFloor(r[8]);return}sel=id;const d=D[id]||{};
+ pn.textContent=r[1];pt.innerHTML=`<i style="background:${T[r[3]][1]};border:1px solid rgba(0,0,0,.15)"></i>${esc(N[r[3]])}, ${FL[r[8]][0]}`;pf.hidden=false;who.value=d.w||OCC[id]||'';nt.value=d.n||'';paint();
+ document.getElementById('in').textContent=r[1];document.getElementById('it').textContent=N[r[3]]+', '+FL[r[8]][0];document.getElementById('io').textContent=who.value===r[1]?'':who.value;document.getElementById('info').hidden=false;
+ if(mode==='2d'){const g=svg.querySelector(`.r[data-id="${id}"] .top`);if(g){g.setAttribute('stroke','var(--acc)')}}}
+document.getElementById('ix').addEventListener('click',()=>{sel=null;document.getElementById('info').hidden=true;draw()});
+function upd(){if(!sel)return;D[sel]={w:who.value.trim(),n:nt.value.trim()};if(!D[sel].w&&!D[sel].n)delete D[sel];save();paint()}
+who.addEventListener('input',upd);nt.addEventListener('input',upd);
+svg.addEventListener('click',e=>{if(moved){moved=false;return}const g=e.target.closest('.r');if(g)pick(g.dataset.id)});
+svg.addEventListener('keydown',e=>{const g=e.target.closest('.r');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(g.dataset.id)}});
+ls.addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(b.dataset.id)});
+document.getElementById('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const k=b.dataset.k;
+ on.has(k)?on.delete(k):on.add(k);b.setAttribute('aria-pressed',on.has(k));paint()});
+q.addEventListener('input',paint);
+const v3=document.getElementById('v3'),v2=document.getElementById('v2');
+const setMode=m=>{mode=m;v3.setAttribute('aria-pressed',m==='3d');v2.setAttribute('aria-pressed',m==='2d');try{localStorage.setItem('mappaPTv',m)}catch(e){}draw();if(sel)pick(sel)};
+v3.addEventListener('click',()=>setMode('3d'));v2.addEventListener('click',()=>setMode('2d'));
+document.getElementById('cp').addEventListener('click',async()=>{
+ const out=ALL.filter(r=>D[r[0]]).map(r=>`${r[1]} (${FL[r[8]][0]}): ${D[r[0]].w||OCC[r[0]]||''}${D[r[0]].n?' ('+D[r[0]].n+')':''}`).join('\n')||'Nessuna annotazione.';
+ const m=document.getElementById('cpm');
+ try{await navigator.clipboard.writeText(out);m.textContent='Annotazioni copiate. Incollale in chat per renderle permanenti sulla mappa.'}catch(e){m.textContent='Copia non riuscita in questo browser.'}});
+const fl=document.getElementById('fl'),h1=document.getElementById('h1');
+fl.innerHTML=Object.entries(FL).map(([k,v])=>`<button data-f="${k}" aria-pressed="false" title="${v[0]}">${v[5]}</button>`).join('');
+function setFloor(f){floor=f;[,R,E,OUT]=FL[f];h1.textContent='Facoltà di Economia, '+FL[f][0];
+ fl.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));
+ if(location.hash!=='#'+FL[f][4]){try{history.replaceState(null,'','#'+FL[f][4])}catch(e){}}
+ if(sel&&!R.some(r=>r[0]===sel)){sel=null;pn.textContent='Nessun locale selezionato';pt.textContent="Scegli un locale sulla mappa o dall'elenco.";pf.hidden=true;document.getElementById('info').hidden=true}
+ draw();if(sel)pick(sel)}
+fl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setFloor(b.dataset.f)});
+const fromHash=()=>(Object.entries(FL).find(([k,v])=>'#'+v[4]===location.hash)||['pt'])[0];
+addEventListener('hashchange',()=>{const f=fromHash();if(f!==floor)setFloor(f)});
+const th=document.getElementById('th');const syncTh=()=>th.setAttribute('aria-checked',document.documentElement.dataset.mode==='dark');syncTh();
+th.addEventListener('click',()=>{const d=document.documentElement.dataset.mode==='dark'?'light':'dark';document.documentElement.dataset.mode=d;try{localStorage.setItem('mappaTema',d)}catch(e){}syncTh()});
+let sv='3d';try{sv=localStorage.getItem('mappaPTv')||'3d'}catch(e){}
+mode=sv==='2d'?'2d':'3d';v3.setAttribute('aria-pressed',mode==='3d');v2.setAttribute('aria-pressed',mode==='2d');
+const emb=/^#l-/.test(location.hash);if(emb)document.documentElement.classList.add('emb');
+function vaiA(){const id=location.hash.slice(3),r=ALL.find(x=>x[0]===id);if(!r)return false;sel=id;setFloor(r[8]);
+ requestAnimationFrame(()=>focusRoom(id));return true}
+if(!(emb&&vaiA()))setFloor(fromHash());
+addEventListener('hashchange',()=>{if(/^#l-/.test(location.hash))vaiA()});
+}
+</script>
+</body>
+</html>

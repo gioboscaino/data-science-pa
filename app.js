@@ -138,6 +138,47 @@
     return OFFWEB + "?aa=" + aa + "&cc=" + cc + "&aci=" + aci;
   }
 
+
+  /* ---------- collegamento aule -> mappa dSEAS ---------- */
+  const LOCALI = {
+    sm_S7: "Nuova Aula Informatica, seminterrato",
+    sm_S22: "Aula informatica, seminterrato",
+    sm_S19: "Aula B-1, seminterrato",
+    colletti: "Aula Colletti, piano terra",
+    aula1: "Aula I, piano terra",
+    aula3: "Aula III, piano terra",
+    p1_aula2: "Aula II, primo piano",
+    p1_aula5: "Aula 5, primo piano",
+    p2_seas: "Aula Informatica ex DSSM, secondo piano"
+  };
+  function locMappa(nome) {
+    const n = String(nome || "").toLowerCase().replace(/\s+/g, " ");
+    if (/colletti/.test(n)) return "colletti";
+    if (!/\be(d)?\. ?13\b/.test(n)) return "";
+    if (/nuova aula informatica/.test(n)) return "sm_S7";
+    if (/ex dssm/.test(n)) return "p2_seas";
+    if (/^aula informatica\b/.test(n)) return "sm_S22";
+    if (/^aula b ?-1\b/.test(n)) return "sm_S19";
+    if (/^aula 5\b/.test(n)) return "p1_aula5";
+    if (/^aula 2\b/.test(n)) return "p1_aula2";
+    if (/^aula 1\b/.test(n)) return "aula1";
+    if (/^aula 3\b/.test(n)) return "aula3";
+    return "";
+  }
+  function aulaMeta(nome) {
+    const id = locMappa(nome);
+    return id
+      ? '<a class="aula-map" href="#/mappa/' + id + '" title="Vedi sulla mappa">' + I.pin + esc(nome) + "</a>"
+      : "<span>" + I.pin + esc(nome) + "</span>";
+  }
+  function vistaMappa(id) {
+    const nome = LOCALI[id];
+    return '<header class="top"><a class="back" href="#/aule" data-indietro aria-label="Indietro">' + I.left + "</a>" +
+      '<div><div class="eyebrow">Mappa dSEAS</div><h1>' + esc(nome ? nome.split(",")[0] : "Il dipartimento") + "</h1></div></header>" +
+      (nome ? '<p class="mappa-dove">' + esc(nome) + "</p>" : "") +
+      '<iframe class="mappa" src="mappa.html' + (nome ? "#l-" + id : "") + '" title="Mappa del dipartimento" loading="eager"></iframe>';
+  }
+
   /* ---------- pezzi di interfaccia ---------- */
   function testata(eyebrow, titolo, indietro) {
     return '<header class="top">' +
@@ -159,7 +200,7 @@
       "<div>" + (conData ? '<div class="ci">' + esc(dataLunga(l.data)) + "</div>" : "") +
       "<h3>" + esc(l.insegnamento) + "</h3>" +
       (l.corso_integrato ? '<div class="ci">Modulo di ' + esc(l.corso_integrato) + "</div>" : "") +
-      '<div class="meta"><span>' + I.pin + esc(l.aula) + "</span>" +
+      '<div class="meta">' + aulaMeta(l.aula) +
       (l.docenti && l.docenti.length ? "<span>" + I.user + esc(l.docenti.map(nomeDocente).join(", ")) + "</span>" : "") +
       "</div></div>" +
       '<button class="star' + (pref ? " on" : "") + '" data-star="' + esc(l.insegnamento) + '" aria-label="' + (pref ? "Togli dai preferiti" : "Aggiungi ai preferiti") + '">' + I.star + "</button>" +
@@ -173,7 +214,7 @@
       '<span class="date">' + (e.anno ? e.anno + "° anno" : e.corso === "2131" ? "Corso 2131" : "") + "</span></div>" +
       "<h3>" + esc(e.insegnamento) + (e.cfu ? ' <span class="date">· ' + e.cfu + " CFU</span>" : "") + "</h3>" +
       '<div class="meta"><span>' + I.cal + esc(dataLunga(e.data)) + (e.ora ? ", ore " + esc(e.ora) : "") + "</span></div>" +
-      '<div class="meta">' + (e.aula ? "<span>" + I.pin + esc(e.aula) + "</span>" : "") +
+      '<div class="meta">' + (e.aula ? aulaMeta(e.aula) : "") +
       (e.presidente ? "<span>" + I.user + esc(e.presidente) + "</span>" : "") + "</div>" +
       (pren ? '<div class="meta"><span>' + I.clock + "Prenotazione: " + esc(pren) + "</span></div>" : "") +
       (e.note ? '<p style="margin-top:8px">' + esc(e.note) + "</p>" : "") +
@@ -273,6 +314,7 @@
     const voci = [
       ["#/docenti", I.cap, "Docenti", "Contatti, ricevimento e insegnamenti"],
       ["#/aule", I.pin, "Aule", "Edifici e laboratori"],
+      ["#/mappa", I.pin, "Mappa dSEAS", "Piani, aule e studi dei docenti"],
       ["#/esami", I.doc, "Esami", "Calendario appelli"],
       ["#/tirocinio", I.brief, "Tirocinio", "Guida e procedure"],
       ["#/organigramma", I.org, "Organigramma", "Coordinamento, commissioni e referenti"],
@@ -374,7 +416,7 @@
       (info.pagina ? '<a class="btn" href="' + esc(info.pagina) + '" target="_blank" rel="noopener">' + I.ext + "Scheda del docente su unipa.it (prenotazione ricevimento)</a>" : "") +
       "</div></section>" +
       (orario.length ? '<section class="section"><div class="section-head"><h2>Orario di lezione</h2></div><div class="list">' +
-      orario.map((o) => '<div class="card"><div class="row"><b>' + GIORNI[o.g] + " " + esc(o.l.inizio + "-" + o.l.fine) + "</b></div><p>" + esc(o.l.insegnamento) + '</p><div class="meta"><span>' + I.pin + esc(o.l.aula) + "</span></div></div>").join("")
+      orario.map((o) => '<div class="card"><div class="row"><b>' + GIORNI[o.g] + " " + esc(o.l.inizio + "-" + o.l.fine) + "</b></div><p>" + esc(o.l.insegnamento) + '</p><div class="meta">' + aulaMeta(o.l.aula) + "</div></div>").join("")
         + "</div></section>" : "") + piede();
   }
 
@@ -393,6 +435,7 @@
         return '<div class="card"><h3 style="margin-top:0">' + esc(n) + "</h3>" +
           (a.note ? "<p>" + esc(a.note) + "</p>" : "") +
           '<div class="meta">' + (indirizzo ? "<span>" + I.pin + esc(indirizzo) + "</span>" : "") + (n7 ? "<span>" + I.cal + n7 + " lezioni nei prossimi 7 giorni</span>" : "") + "</div>" +
+          (locMappa(n) ? '<a class="btn" style="margin-top:10px" href="#/mappa/' + locMappa(n) + '">' + I.pin + "Vedi sulla mappa del dipartimento</a>" : "") +
           (indirizzo ? '<a class="btn" style="margin-top:10px" href="https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(indirizzo) + '" target="_blank" rel="noopener">' + I.ext + "Apri in Maps</a>" : "") +
           "</div>";
       }).join("") +
@@ -490,6 +533,7 @@
       case "docenti": html = vistaDocenti(); tab = "esplora"; break;
       case "docente": html = vistaDocente(parti[1]); tab = "esplora"; break;
       case "aule": html = vistaAule(); tab = "esplora"; break;
+      case "mappa": html = vistaMappa(parti[1]); tab = "esplora"; break;
       case "social": case "avvisi": html = vistaSocial(); tab = "esplora"; break;
       case "organigramma": html = vistaOrganigramma(); tab = "esplora"; break;
       case "rappresentanti": html = vistaRappresentanti(); tab = "esplora"; break;
@@ -516,6 +560,8 @@
   }
 
   view.addEventListener("click", (ev) => {
+    const ind = ev.target.closest("[data-indietro]");
+    if (ind && history.length > 1) { ev.preventDefault(); history.back(); return; }
     const b = ev.target.closest("[data-anno],[data-giorno],[data-sett],[data-star],[data-passati]");
     if (!b) return;
     ev.preventDefault();
