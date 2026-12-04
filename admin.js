@@ -181,7 +181,8 @@
       const runs = (r.workflow_runs || []);
       if (!runs.length) { box.innerHTML = '<p class="muted">Nessuna esecuzione recente.</p>'; return; }
       box.innerHTML = runs.map((x) => {
-        const stato = x.status !== "completed" ? ["in corso", "run"] : x.conclusion === "success" ? ["riuscito", "ok"] : ["non riuscito", "err"];
+        const stato = x.status !== "completed" ? ["in corso", "run"] : x.conclusion === "success" ? ["riuscito", "ok"]
+          : x.conclusion === "cancelled" || x.conclusion === "skipped" ? ["sostituito dal successivo", "off"] : ["non riuscito", "err"];
         const quando = new Date(x.created_at).toLocaleString("it-IT", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
         return '<a class="run" href="' + esc(x.html_url) + '" target="_blank" rel="noopener"><span>' + esc(NOMI[x.name] || x.name) + "<small>" + esc(quando) + '</small></span><span class="st ' + stato[1] + '">' + stato[0] + "</span></a>";
       }).join("");
