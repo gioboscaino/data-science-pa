@@ -663,4 +663,21 @@
 
   view.innerHTML = '<div class="empty-msg" style="padding-top:80px">Caricamento…</div>';
   caricaTutto().then(() => disegna(true));
+
+  /* Quando l'app torna in primo piano (anche dopo giorni a schermo intero) ricarica i dati;
+     se nel frattempo è uscita una nuova versione dell'app, ricarica tutta la pagina. */
+  const VERSIONE = (document.querySelector('script[src*="app.js"]') || {}).src || "";
+  let nascostaDal = 0;
+  document.addEventListener("visibilitychange", async () => {
+    if (document.hidden) { nascostaDal = Date.now(); return; }
+    if (!nascostaDal || Date.now() - nascostaDal < 60000) return;
+    nascostaDal = 0;
+    try {
+      const html = await (await fetch("./?nv=" + Date.now(), { cache: "no-store" })).text();
+      const m = html.match(/app\.js\?v=\d+/);
+      if (m && VERSIONE && !VERSIONE.includes(m[0])) { location.reload(); return; }
+    } catch (e) { /* niente */ }
+    await caricaTutto();
+    disegna(false);
+  });
 })();
