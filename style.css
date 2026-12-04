@@ -158,3 +158,9 @@ iframe.mappa { display: block; width: calc(100% - 24px); margin: 0 12px; height:
 .card.avviso { border-left: 4px solid var(--brand); }
 .card.avviso p a { color: var(--brand); text-decoration: underline; word-break: break-all; }
 .foot .riservata { display: inline-block; margin-top: 10px; color: var(--ink-3); font-size: 11px; text-decoration: underline; }
+
+/* pulsante per ricaricare, in alto a destra nella Home */
+.top .ricarica { margin-left: auto; width: 40px; height: 40px; border-radius: 50%; background: var(--bg-2); color: var(--ink-2); display: grid; place-items: center; margin-bottom: 2px; flex: none; }
+.top .ricarica svg { width: 20px; height: 20px; }
+.top .ricarica.gira svg { animation: gira .8s linear infinite; }
+@keyframes gira { to { transform: rotate(360deg); } }

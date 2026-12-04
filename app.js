@@ -38,6 +38,7 @@
     lin: '<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>',
     share: '<svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8.2 10.8 7.6-3.6M8.2 13.2l7.6 3.6"/></svg>',
     org: '<svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-2h12v2"/></svg>',
+    refresh: '<svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg>',
     dl: '<svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>',
     iosShare: '<svg viewBox="0 0 24 24"><path d="M12 3v12M8 7l4-4 4 4M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/></svg>',
     plusSq: '<svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8M8 12h8"/></svg>',
@@ -326,7 +327,7 @@
 
     const links = (D.info.link_utili || []);
 
-    return '<header class="top"><div><div class="eyebrow">L-41 · Statistica e Data Science</div><h1>' + saluto + "</h1></div></header>" +
+    return '<header class="top"><div><div class="eyebrow">L-41 · Statistica e Data Science</div><h1>' + saluto + '</h1></div><button class="ricarica" data-ricarica aria-label="Ricarica la pagina" title="Ricarica">' + I.refresh + "</button></header>" +
       chipsAnno(anno) + hero +
       '<div class="tiles">' +
       '<a class="tile" href="#/docenti"><span class="ic">' + I.cap + "</span>Docenti</a>" +
@@ -636,6 +637,8 @@
     const ind = ev.target.closest("[data-indietro]");
     if (ind && history.length > 1) { ev.preventDefault(); history.back(); return; }
     if (ev.target.closest("[data-installa]")) { ev.preventDefault(); installa(); return; }
+    const ric = ev.target.closest("[data-ricarica]");
+    if (ric) { ev.preventDefault(); ric.classList.add("gira"); location.reload(); return; }
     const b = ev.target.closest("[data-anno],[data-giorno],[data-sett],[data-star],[data-passati]");
     if (!b) return;
     ev.preventDefault();
