@@ -81,6 +81,8 @@
     D.organigramma = org || {};
     D.info = info || {};
     D.agg = { lezioni: lez && lez.aggiornato, esami: esa && esa.aggiornato };
+    const avv = await carica("avvisi");
+    D.avvisi = (avv && avv.avvisi) || [];
   }
 
   /* ---------- utilità ---------- */
@@ -242,7 +244,7 @@
     return '<div class="foot">' +
       (a ? "Orari ed esami aggiornati il " + esc(dataBreve(a.slice(0, 10))) + " dalle pagine ufficiali UniPa.<br>" : "") +
       "In caso di dubbio fa fede il sito dell'Università." +
-      (conFirma ? '<div class="by">Created by Giovanni Boscaino</div>' : "") + "</div>";
+      (conFirma ? '<div class="by">Created by Giovanni Boscaino</div><a class="riservata" href="admin.html">Area riservata</a>' : "") + "</div>";
   }
 
   function vuoto(msg) { return '<div class="empty-msg">' + msg + "</div>"; }
@@ -291,6 +293,18 @@
     }
   }
 
+
+  function bloccoAvvisi() {
+    const oggiS = iso(oggi());
+    const vivi = (D.avvisi || []).filter((a) => a && a.titolo && (!a.scadenza || a.scadenza > oggiS))
+      .sort((a, b) => String(b.pubblicato).localeCompare(String(a.pubblicato)));
+    if (!vivi.length) return "";
+    const testo = (t) => esc(t).replace(/(https?:\/\/[^\s<]+[^\s<.,;:!?)])/g, '<a href="$1" target="_blank" rel="noopener">$1</a>').replace(/\n/g, "<br>");
+    return '<section class="section"><div class="section-head"><h2>Avvisi</h2></div><div class="list">' +
+      vivi.map((a) => '<div class="card avviso"><span class="date">' + esc(dataBreve(a.pubblicato.slice(0, 10))) + "</span><h3>" + esc(a.titolo) + "</h3><p>" + testo(a.testo) + "</p></div>").join("") +
+      "</div></section>";
+  }
+
   /* ---------- schermate ---------- */
   function vistaHome() {
     const anno = annoScelto();
@@ -319,7 +333,7 @@
       '<a class="tile" href="#/aule"><span class="ic">' + I.pin + "</span>Aule</a>" +
       '<a class="tile" href="#/esami"><span class="ic">' + I.doc + "</span>Esami</a>" +
       '<a class="tile" href="#/rappresentanti"><span class="ic">' + I.people + "</span>Rappr.</a>" +
-      "</div>" + bloccoInstalla() +
+      "</div>" + bloccoInstalla() + bloccoAvvisi() +
       '<section class="section"><div class="section-head"><h2>Link utili</h2></div><div class="list">' +
       links.map((l) => '<a class="card linkrow" href="' + esc(l.url) + '" target="_blank" rel="noopener"><span class="ic">' + I.globe + "</span><div><b>" + esc(l.titolo) + "</b>" + (l.nascondi_url ? "" : "<small>" + esc(l.url.replace(/^https?:\/\/(www\.)?/, "")) + "</small>") + '</div><span class="go">' + I.ext + "</span></a>").join("") +
       "</div></section>" + piede();

@@ -153,3 +153,8 @@ iframe.mappa { display: block; width: calc(100% - 24px); margin: 0 12px; height:
 .sheet p { margin: 0 0 14px; color: var(--ink-2); font-size: 14px; line-height: 1.45; }
 .sheet ol { margin: 0 0 18px; padding-left: 20px; font-size: 15px; line-height: 1.6; }
 .sheet ol svg { width: 18px; height: 18px; vertical-align: -3px; color: var(--brand); }
+
+/* avvisi in Home e accesso all'area riservata */
+.card.avviso { border-left: 4px solid var(--brand); }
+.card.avviso p a { color: var(--brand); text-decoration: underline; word-break: break-all; }
+.foot .riservata { display: inline-block; margin-top: 10px; color: var(--ink-3); font-size: 11px; text-decoration: underline; }

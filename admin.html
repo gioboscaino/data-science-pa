@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Area riservata · L-41</title>
+  <meta name="theme-color" content="#7a1f3d">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=11">
+  <style>
+    .adm { max-width: 640px; margin: 0 auto; padding-bottom: 40px; }
+    .adm .section { padding-top: 22px; }
+    .adm label.f { display: block; font-size: 13px; font-weight: 700; color: var(--ink-2); margin: 12px 0 6px; }
+    .adm input[type=text], .adm input[type=password], .adm input[type=date], .adm textarea { width: 100%; font: inherit; font-size: 15px; padding: 11px 12px; border: 1px solid var(--line); border-radius: 12px; background: #fff; color: var(--ink); }
+    .adm textarea { min-height: 110px; resize: vertical; }
+    .adm .btn.pieno { background: var(--brand); color: #fff; margin-top: 14px; }
+    .adm .btn.piccolo { width: auto; padding: 8px 12px; font-size: 13px; }
+    .adm .btn.rosso { background: #fdecec; color: #a32020; }
+    .adm .btn:disabled { opacity: .5; }
+    .adm .chk { display: flex; gap: 10px; flex-wrap: wrap; }
+    .adm .chk label { display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; font-weight: 600; font-size: 15px; flex: 1; min-width: 130px; }
+    .adm .chk input { width: 18px; height: 18px; accent-color: var(--brand); }
+    .adm .msg { font-size: 14px; margin: 10px 0 0; line-height: 1.45; }
+    .adm .msg:empty { display: none; }
+    .adm .msg.ok { color: var(--ok); }
+    .adm .msg.err { color: #a32020; }
+    .adm .muted, .adm .nota { color: var(--ink-3); font-size: 13px; line-height: 1.5; }
+    .adm ol { padding-left: 20px; line-height: 1.6; font-size: 15px; margin: 8px 0; }
+    .adm .bm { display: inline-block; background: var(--brand); color: #fff; font-weight: 700; padding: 8px 14px; border-radius: 10px; cursor: grab; }
+    .adm .run { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14px; font-weight: 600; }
+    .adm .run small { display: block; font-weight: 400; color: var(--ink-3); font-size: 12px; }
+    .adm .st { font-size: 12px; font-weight: 700; padding: 3px 8px; border-radius: 6px; }
+    .adm .st.ok { background: #e6f3ec; color: var(--ok); }
+    .adm .st.err { background: #fdecec; color: #a32020; }
+    .adm .st.run { background: #fff4d6; color: #8a5a00; }
+    .adm .avv { margin-bottom: 10px; }
+    .adm .avv.scaduto { opacity: .55; }
+    .adm .azioni { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 12px; font-size: 13px; color: var(--ink-2); }
+    .adm .azioni input { width: auto; padding: 6px 8px; font-size: 14px; margin-left: 6px; }
+    .adm details { margin-top: 12px; font-size: 14px; }
+    .adm summary { cursor: pointer; color: var(--brand); font-weight: 700; }
+  </style>
+</head>
+<body data-repo="gioboscaino/data-science-pa" data-sigla="L-41" data-corsi='[[1,"2467",1],[2,"2467",2],[3,"2131",3]]' data-offweb="https://offweb.unipa.it/offweb/public/aula/weekCalendar.seam">
+  <div class="adm">
+    <header class="top"><a class="back" href="./#/esplora" aria-label="Torna all'app"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></a><div><div class="eyebrow">L-41 · gestione</div><h1>Area riservata</h1></div></header>
+
+    <section class="section" id="login">
+      <div class="card">
+        <p>Per entrare serve il token personale di GitHub con i permessi su questa app. Resta salvato solo in questo browser.</p>
+        <label class="f" for="token">Token</label>
+        <input type="password" id="token" autocomplete="off" spellcheck="false" placeholder="github_pat_…">
+        <button class="btn pieno" id="entra">Entra</button>
+        <p class="msg" id="msg-login"></p>
+      </div>
+    </section>
+
+    <div id="pannello" hidden>
+      <section class="section">
+        <div class="section-head"><h2>Aggiorna l'app</h2></div>
+        <div class="card">
+          <div class="chk">
+            <label><input type="checkbox" id="chk-orari"> Orari</label>
+            <label><input type="checkbox" id="chk-esami"> Esami</label>
+          </div>
+          <button class="btn pieno" id="avvia">Avvia aggiornamento</button>
+          <p class="msg" id="msg-agg"></p>
+
+          <div id="orari-passi" hidden>
+            <p class="nota" style="margin-top:16px">Offweb non accetta richieste dai server di GitHub, quindi gli orari si leggono dal tuo browser con un segnalibro.</p>
+            <ol>
+              <li>Si è aperta una scheda con il calendario di Offweb. Se compare il controllo di sicurezza, superalo.</li>
+              <li>In quella scheda tocca il segnalibro <b>Orari L-41</b>.</li>
+              <li>Torna qui e premi <b>Pubblica le lezioni</b>.</li>
+            </ol>
+            <p class="nota">Il segnalibro si installa una volta sola: trascina questo pulsante nella barra dei preferiti.</p>
+            <p><a class="bm" id="segnalibro" href="#">Orari L-41</a></p>
+            <details>
+              <summary>Su telefono o se il trascinamento non funziona</summary>
+              <p class="nota">Crea un preferito qualsiasi, modificalo, chiamalo «Orari L-41» e al posto dell'indirizzo incolla il codice copiato con questo pulsante.</p>
+              <button class="btn piccolo" id="copia-segnalibro">Copia il codice del segnalibro</button>
+              <p class="nota" style="margin-top:12px">Se il segnalibro non riesce a tornare qui da solo, copia il testo delle lezioni negli appunti: incollalo sotto.</p>
+              <textarea id="incolla" placeholder="#T …"></textarea>
+              <button class="btn piccolo" id="usa-incollato" style="margin-top:8px">Usa il testo incollato</button>
+            </details>
+            <div id="ricevute" hidden style="margin-top:16px">
+              <p id="riepilogo"></p>
+              <button class="btn pieno" id="pubblica-lezioni">Pubblica le lezioni</button>
+            </div>
+            <p class="msg" id="msg-orari"></p>
+          </div>
+        </div>
+        <div class="card" style="margin-top:12px">
+          <div class="row" style="display:flex;justify-content:space-between;align-items:center"><b>Ultimi aggiornamenti</b><button class="btn piccolo" id="ricarica-esecuzioni">Ricarica</button></div>
+          <div id="esecuzioni"><p class="muted">Caricamento…</p></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head"><h2>Nuovo avviso</h2></div>
+        <div class="card">
+          <label class="f" for="av-titolo">Titolo</label>
+          <input type="text" id="av-titolo" maxlength="120">
+          <label class="f" for="av-testo">Testo</label>
+          <textarea id="av-testo" maxlength="2000"></textarea>
+          <label class="f" for="av-scadenza">Cancella automaticamente il (facoltativo)</label>
+          <input type="date" id="av-scadenza">
+          <p class="nota">Dal giorno indicato l'avviso non compare più nell'app.</p>
+          <button class="btn pieno" id="pubblica-avviso">Pubblica avviso</button>
+          <p class="msg" id="msg-avviso"></p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head"><h2>Avvisi pubblicati</h2></div>
+        <div id="lista-avvisi"></div>
+      </section>
+
+      <section class="section">
+        <button class="btn" id="esci">Esci e dimentica il token su questo dispositivo</button>
+      </section>
+    </div>
+  </div>
+  <script src="admin.js?v=1"></script>
+</body>
+</html>
