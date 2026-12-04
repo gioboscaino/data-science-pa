@@ -38,6 +38,10 @@
     lin: '<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>',
     share: '<svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8.2 10.8 7.6-3.6M8.2 13.2l7.6 3.6"/></svg>',
     org: '<svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-2h12v2"/></svg>',
+    dl: '<svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>',
+    iosShare: '<svg viewBox="0 0 24 24"><path d="M12 3v12M8 7l4-4 4 4M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/></svg>',
+    plusSq: '<svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8M8 12h8"/></svg>',
+    dots: '<svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="19" r="1.6"/></svg>',
     mail: '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
   };
 
@@ -243,6 +247,50 @@
 
   function vuoto(msg) { return '<div class="empty-msg">' + msg + "</div>"; }
 
+
+  /* ---------- installazione sul telefono (PWA) ---------- */
+  let promptInstalla = null;
+  const installata = () => window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
+  const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  const isMobile = () => isIOS() || /android|mobile/i.test(navigator.userAgent);
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault(); promptInstalla = e;
+    if (!(location.hash || "#/").replace(/^#\/?/, "")) disegna(false);
+  });
+  window.addEventListener("appinstalled", () => { promptInstalla = null; disegna(false); });
+
+  function bloccoInstalla() {
+    if (installata() || (!promptInstalla && !isMobile())) return "";
+    return '<button class="install" data-installa><img src="icon-192.png" alt="">' +
+      "<div><b>Installa l'app sul telefono</b><small>Un'icona nella schermata Home, senza digitare l'indirizzo</small></div>" +
+      '<span class="go">' + I.dl + "</span></button>";
+  }
+
+  function istruzioniInstalla() {
+    const ios = isIOS();
+    const passi = ios
+      ? "<li>Apri questa pagina con <b>Safari</b>.</li><li>Tocca " + I.iosShare + " <b>Condividi</b> nella barra in basso.</li><li>Scorri e scegli " + I.plusSq + " <b>Aggiungi alla schermata Home</b>, poi <b>Aggiungi</b>.</li>"
+      : "<li>Apri questa pagina con <b>Chrome</b>.</li><li>Tocca " + I.dots + " il menu in alto a destra.</li><li>Scegli <b>Installa app</b> oppure <b>Aggiungi a schermata Home</b>.</li>";
+    const bg = document.createElement("div");
+    bg.className = "sheet-bg";
+    bg.innerHTML = '<div class="sheet" role="dialog" aria-modal="true" aria-label="Installa l\'app"><h2>Installa l\'app</h2>' +
+      "<p>Bastano tre passaggi. Poi l'app si apre dall'icona, come le altre.</p><ol>" + passi + "</ol>" +
+      '<button class="btn" data-chiudi>Ho capito</button></div>';
+    bg.addEventListener("click", (e) => { if (e.target === bg || e.target.closest("[data-chiudi]")) bg.remove(); });
+    document.body.appendChild(bg);
+  }
+
+  async function installa() {
+    if (promptInstalla) {
+      const p = promptInstalla; promptInstalla = null;
+      p.prompt();
+      try { await p.userChoice; } catch (e) { /* niente */ }
+      disegna(false);
+    } else {
+      istruzioniInstalla();
+    }
+  }
+
   /* ---------- schermate ---------- */
   function vistaHome() {
     const anno = annoScelto();
@@ -271,7 +319,7 @@
       '<a class="tile" href="#/aule"><span class="ic">' + I.pin + "</span>Aule</a>" +
       '<a class="tile" href="#/esami"><span class="ic">' + I.doc + "</span>Esami</a>" +
       '<a class="tile" href="#/rappresentanti"><span class="ic">' + I.people + "</span>Rappr.</a>" +
-      "</div>" +
+      "</div>" + bloccoInstalla() +
       '<section class="section"><div class="section-head"><h2>Link utili</h2></div><div class="list">' +
       links.map((l) => '<a class="card linkrow" href="' + esc(l.url) + '" target="_blank" rel="noopener"><span class="ic">' + I.globe + "</span><div><b>" + esc(l.titolo) + "</b>" + (l.nascondi_url ? "" : "<small>" + esc(l.url.replace(/^https?:\/\/(www\.)?/, "")) + "</small>") + '</div><span class="go">' + I.ext + "</span></a>").join("") +
       "</div></section>" + piede();
@@ -573,6 +621,7 @@
   view.addEventListener("click", (ev) => {
     const ind = ev.target.closest("[data-indietro]");
     if (ind && history.length > 1) { ev.preventDefault(); history.back(); return; }
+    if (ev.target.closest("[data-installa]")) { ev.preventDefault(); installa(); return; }
     const b = ev.target.closest("[data-anno],[data-giorno],[data-sett],[data-star],[data-passati]");
     if (!b) return;
     ev.preventDefault();

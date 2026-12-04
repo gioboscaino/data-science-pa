@@ -139,3 +139,17 @@ a.card:active, button.card:active { background: var(--brand-softer); }
 .meta a.aula-map { display: inline-flex; align-items: center; gap: 6px; color: var(--brand); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 .mappa-dove { margin: 0; padding: 12px 20px 10px; color: var(--ink-2); font-size: 14px; }
 iframe.mappa { display: block; width: calc(100% - 24px); margin: 0 12px; height: calc(100dvh - 190px); min-height: 460px; border: 0; border-radius: 16px; background: #eef3f6; }
+
+/* installazione sul telefono */
+.install { margin: 16px 20px 0; display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: var(--radius); background: var(--brand-softer); border: 1px solid var(--brand-soft); width: calc(100% - 40px); text-align: left; }
+.install img { width: 44px; height: 44px; border-radius: 11px; flex: none; }
+.install b { display: block; font-size: 15px; color: var(--ink); }
+.install small { display: block; color: var(--ink-3); font-size: 13px; }
+.install .go { margin-left: auto; color: var(--brand); }
+.install .go svg { width: 20px; height: 20px; }
+.sheet-bg { position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 50; display: flex; align-items: flex-end; justify-content: center; }
+.sheet { background: #fff; width: 100%; max-width: 520px; border-radius: 22px 22px 0 0; padding: 22px 22px calc(22px + env(safe-area-inset-bottom)); }
+.sheet h2 { margin: 0 0 4px; }
+.sheet p { margin: 0 0 14px; color: var(--ink-2); font-size: 14px; line-height: 1.45; }
+.sheet ol { margin: 0 0 18px; padding-left: 20px; font-size: 15px; line-height: 1.6; }
+.sheet ol svg { width: 18px; height: 18px; vertical-align: -3px; color: var(--brand); }
