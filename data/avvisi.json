@@ -1,6 +1,13 @@
 {
  "avvisi": [
   {
+   "id": "20261204162055",
+   "titolo": "Avviso - prova 2",
+   "testo": "Questo è un secondo avviso",
+   "pubblicato": "2026-12-04T16:20:55",
+   "scadenza": null
+  },
+  {
    "id": "20261204162037",
    "titolo": "Avviso - prova",
    "testo": "Questa è una prova di un avviso",
