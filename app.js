@@ -84,6 +84,7 @@
     D.agg = { lezioni: lez && lez.aggiornato, esami: esa && esa.aggiornato };
     const avv = await carica("avvisi");
     D.avvisi = (avv && avv.avvisi) || [];
+    await caricaUffici();
   }
 
   /* ---------- utilità ---------- */
@@ -146,6 +147,37 @@
   }
 
 
+  /* ---------- studi dei docenti: letti dalla mappa (mappa.html) ---------- */
+  const PIANI = { sm: "seminterrato", p1: "primo piano", p2: "secondo piano", p3: "terzo piano", p4: "quarto piano", p5: "quinto piano", am: "Aula Magna" };
+  const normNome = (n) => String(n || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[\u2019`]/g, "'").toLowerCase().replace(/\s+/g, " ").trim();
+  D.uffici = []; D.locali = {};
+  async function caricaUffici() {
+    try {
+      const r = await fetch("mappa.html?v=" + Date.now().toString().slice(0, -5), { cache: "no-cache" });
+      if (!r.ok) return;
+      const t = await r.text();
+      const occ = (t.match(/const OCC=\{([^}]*)\}/) || [])[1];
+      if (!occ) return;
+      const locali = {};
+      for (const m of t.matchAll(/\['(\w+)','((?:[^'\\]|\\.)*)'/g)) locali[m[1]] = m[2].replace(/\\'/g, "'");
+      const uffici = [];
+      for (const m of occ.matchAll(/(\w+):(['"])((?:(?!\2).)*)\2/g)) {
+        const id = m[1], pre = id.split("_")[0];
+        if (!locali[id]) continue;
+        const num = (id.match(/_s(\w+)$/) || [])[1];
+        D.locali[id] = (num ? "Studio " + num : locali[id]) + ", " + (PIANI[pre] || "piano terra");
+        const cognomi = m[3].split(",").map((x) => normNome(x.replace(/^\s*(prof\.ssa|prof\.|dott\.ssa|dott\.|dr\.)\s*/i, ""))).filter(Boolean);
+        uffici.push({ id, cognomi });
+      }
+      D.uffici = uffici;
+    } catch (e) { /* senza mappa la scheda docente resta com'è */ }
+  }
+  function ufficioDocente(nome) {
+    const n = normNome(nome);
+    const u = D.uffici.find((x) => x.cognomi.some((c) => n === c || n.endsWith(" " + c)));
+    return u ? u.id : "";
+  }
+
   /* ---------- collegamento aule -> mappa dSEAS ---------- */
   const LOCALI = {
     sm_S7: "Nuova Aula Informatica, seminterrato",
@@ -191,7 +223,7 @@
       : "<span>" + I.pin + esc(nome) + "</span>";
   }
   function vistaMappa(id) {
-    const nome = LOCALI[id];
+    const nome = LOCALI[id] || D.locali[id];
     return '<header class="top"><a class="back" href="#/esplora" data-indietro aria-label="Indietro">' + I.left + "</a>" +
       '<div><div class="eyebrow">' + (nome ? "Mappa del dSEAS" : "Aule e Uffici del Dipartimento") + "</div><h1>" + esc(nome ? nome.split(",")[0] : "Mappa del dSEAS") + "</h1></div></header>" +
       (nome ? '<p class="mappa-dove">' + esc(nome) + "</p>" : "") +
@@ -479,6 +511,8 @@
     if (info.email) kv.push(["Email", '<a href="mailto:' + esc(info.email) + '" style="color:var(--brand)">' + esc(info.email) + "</a>"]);
     if (info.telefono) kv.push(["Telefono", '<a href="tel:' + esc(info.telefono.replace(/\s/g, "")) + '" style="color:var(--brand)">' + esc(info.telefono) + "</a>"]);
     if (info.ufficio) kv.push(["Ufficio", esc(info.ufficio)]);
+    const uff = ufficioDocente(d.nome);
+    if (uff) kv.push(["Studio", '<a class="aula-map" href="#/mappa/' + uff + '">' + I.pin + esc(D.locali[uff]) + "</a>"]);
     const ric = Array.isArray(info.ricevimento) ? info.ricevimento : (info.ricevimento ? [info.ricevimento] : []);
     return testata("Docente", d.nome, "#/docenti") +
       (d.corsi.size ? '<section class="section"><div class="section-head"><h2>Insegnamenti in calendario</h2></div><div class="list">' : "") +
