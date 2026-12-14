@@ -5218,7 +5218,7 @@
    "anno": 2,
    "data": "2026-12-09",
    "inizio": "14:00",
-   "fine": "17:00",
+   "fine": "16:00",
    "insegnamento": "Python per Data Science",
    "corso_integrato": null,
    "cfu": 6,
@@ -5382,19 +5382,6 @@
     "F. Di Salvo"
    ],
    "aula": "Aula Informatica - E.13"
-  },
-  {
-   "anno": 2,
-   "data": "2026-12-11",
-   "inizio": "12:00",
-   "fine": "14:00",
-   "insegnamento": "Python per Data Science",
-   "corso_integrato": null,
-   "cfu": 6,
-   "docenti": [
-    "C. Di Maria"
-   ],
-   "aula": "Nuova Aula Informatica - E.13"
   },
   {
    "anno": 3,
@@ -5709,19 +5696,6 @@
    "aula": "Aula Informatica - E.13"
   },
   {
-   "anno": 2,
-   "data": "2026-12-16",
-   "inizio": "14:00",
-   "fine": "17:00",
-   "insegnamento": "Python per Data Science",
-   "corso_integrato": null,
-   "cfu": 6,
-   "docenti": [
-    "C. Di Maria"
-   ],
-   "aula": "Nuova Aula Informatica - E.13"
-  },
-  {
    "anno": 1,
    "data": "2026-12-16",
    "inizio": "15:00",
@@ -5746,19 +5720,6 @@
     "G. Cervone"
    ],
    "aula": "Aula Informatica - E.13"
-  },
-  {
-   "anno": 2,
-   "data": "2026-12-17",
-   "inizio": "08:00",
-   "fine": "10:00",
-   "insegnamento": "Python per Data Science",
-   "corso_integrato": null,
-   "cfu": 6,
-   "docenti": [
-    "C. Di Maria"
-   ],
-   "aula": "Nuova Aula Informatica - E.13"
   },
   {
    "anno": 1,
@@ -5889,19 +5850,6 @@
     "F. Di Salvo"
    ],
    "aula": "Aula Informatica - E.13"
-  },
-  {
-   "anno": 2,
-   "data": "2026-12-18",
-   "inizio": "12:00",
-   "fine": "14:00",
-   "insegnamento": "Python per Data Science",
-   "corso_integrato": null,
-   "cfu": 6,
-   "docenti": [
-    "C. Di Maria"
-   ],
-   "aula": "Nuova Aula Informatica - E.13"
   },
   {
    "anno": 3,
@@ -6086,5 +6034,5 @@
    "aula": "Aula Informatica - E.13"
   }
  ],
- "aggiornato": "2026-12-10 12:31"
+ "aggiornato": "2026-12-14 14:15"
 }
