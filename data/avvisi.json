@@ -1,11 +1,11 @@
 {
  "avvisi": [
   {
-   "id": "20261204162037",
-   "titolo": "Avviso - prova",
-   "testo": "Questa è una prova di un avviso",
-   "pubblicato": "2026-12-04T16:20:37",
-   "scadenza": "2026-12-05"
+   "id": "20261217083643",
+   "titolo": "Laboratorio R",
+   "testo": "Come già annunciato durante le lezioni, la lezione di Laboratorio di R di oggi 17/12 è rinviata al pomeriggio, ore 15:00, aula NAI",
+   "pubblicato": "2026-12-17T08:36:43",
+   "scadenza": "2026-12-18"
   }
  ]
 }
