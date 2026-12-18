@@ -126,7 +126,7 @@ const R0=[
 ['salaB','Sala comune','Sala comune','sala',285,400,35,120],['corB','Corridoio B','Corr. B','corr',285,520,35,128],['corPRC','Corridoio PRC','Cor. PRC','corr',670,372,55,276],
 ['corC','Corridoio C','Corridoio C','corr',118,648,170,30],['corPRA','Corridoio PRA','Cor. PRA','corr',288,648,329,30],
 ['corPRB','Corridoio PRB','Cor. PRB','corr',617,648,385,28],['a30','Disimpegno presso Scala B','Disimpegno','corr',722,322,138,78],
-['ingA','Ingresso A','Ingr. A','corr',88,280,52,62],
+['ingA','Ingresso A','','corr',88,280,52,62],
 ['villa1','Giardino ovest','Giardino','verde',322,372,195,276],['villa2','Giardino est','Giardino','verde',725,400,140,248],
 ['portico','Portico','Portico','verde',617,676,328,66],['cest','Portico (lato ovest)','Portico','verde',48,393,40,350],
 ['colletti','Aula Colletti','Aula Colletti','aula',88,400,197,248],['aula1','Aula I','Aula I','aula',520,415,150,145],
@@ -283,7 +283,7 @@ const R3=[...wingBase('p3'),...WING.p3],R4=[...wingBase('p4'),...WING.p4],R5=[..
 const POLY={am_aula:[[775,212],[862,212],[1000,330],[1000,450],[878,578],[758,578],[636,450],[636,330]]};
 
 const OCC={p1_s40d:'Prof. Tumminello',p1_s46:'Prof. Attanasio',p1_s41:'Prof. Consiglio',p1_s48:'Prof.ssa Giambalvo',p1_s49:'Prof. La Cagnina',p2_s72:"Prof. Abbruzzo",p2_s73:"Prof. Boscaino, Prof. Genova",p2_s74:"Prof. Augugliaro",p2_s75:"Prof.ssa Sciandra",p2_s75a:"Prof.ssa Adelfio",p2_s76:"Prof.ssa Romeo",p2_s76a:"Prof. Parla",p2_s77:"Prof. Sottile",p2_s77d:"Dottorandi",p2_s77a:"Prof. Albano, Prof. D'Angelo, Prof. Di Maria",p2_s70a:"Prof. Chiodi",p2_s70:"Prof. Mineo",p2_s69:"Prof.ssa Plaia",p2_s68:"Prof. Muggeo",p2_s67:"Prof.ssa Russino",p2_s66:"Prof.ssa Ruggieri"};
-const E0=[['Ingresso A',62,312,-90],['Ingresso C',185,770,0],['Ingresso B',650,778,0],['Ingresso B',857,778,0]];
+const E0=[['Ingresso 13 B',185,770,0],['Ingresso 13 A',650,778,0]];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let D={};try{D=JSON.parse(localStorage.getItem('mappaPT')||'{}')}catch(e){}
 const save=()=>{try{localStorage.setItem('mappaPT',JSON.stringify(D))}catch(e){}};
