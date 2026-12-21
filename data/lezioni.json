@@ -5670,19 +5670,6 @@
    "aula": "Aula 5 \"Miranda Cuffaro\" - E.13"
   },
   {
-   "anno": 1,
-   "data": "2026-12-16",
-   "inizio": "12:00",
-   "fine": "14:00",
-   "insegnamento": "Statistica Esplorativa",
-   "corso_integrato": "Statistica Esplorativa con Laboratorio C.I.",
-   "cfu": 6,
-   "docenti": [
-    "A. Plaia"
-   ],
-   "aula": "Aula 2 - E.13"
-  },
-  {
    "anno": 3,
    "data": "2026-12-16",
    "inizio": "12:00",
@@ -5824,6 +5811,19 @@
     "E. Vassallo"
    ],
    "aula": "Nuova Aula Informatica - E.13"
+  },
+  {
+   "anno": 1,
+   "data": "2026-12-18",
+   "inizio": "09:00",
+   "fine": "12:00",
+   "insegnamento": "Programmazione e Basi di Dati",
+   "corso_integrato": null,
+   "cfu": 6,
+   "docenti": [
+    "G. Cervone"
+   ],
+   "aula": "Aula 2 - E.13"
   },
   {
    "anno": 2,
@@ -6034,5 +6034,5 @@
    "aula": "Aula Informatica - E.13"
   }
  ],
- "aggiornato": "2026-12-14 14:15"
+ "aggiornato": "2026-12-21 13:03"
 }
